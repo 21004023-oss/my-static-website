@@ -21033,8 +21033,8 @@
         "name": "Express VPN 3 Ngày BHF",
         "price": 40000,
         "cost_price": 15000,
-        "stock": 17,
-        "stock_text": "Còn 17",
+        "stock": 20,
+        "stock_text": "Còn 20",
         "duration": "3 Ngày",
         "detail": "Hỗ trợ điện thoại iOS, Android, PC\nĐịnh dạng: email|pass|activation key\nWeb mail: https://tinyhost.shop hoặc https://get-opt.phh.info.vn/\n✏️",
         "sources": {
@@ -21045,10 +21045,10 @@
             "updated": "22:07 28/11/2026"
           },
           "taphoathomap_bot": {
-            "stock": 4,
+            "stock": 7,
             "cost_price": 15000,
             "selling_price": 25000,
-            "updated": "22:15 28/11/2026"
+            "updated": "00:21 29/11/2026"
           },
           "ntnshopre_bot": {
             "stock": 5,
@@ -21062,7 +21062,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 15000,
-          "stock": 4
+          "stock": 7
         },
         "import_note": "Nhập: @taphoathomap_bot"
       },
@@ -30241,6 +30241,17 @@
   },
   "_history": [
     {
+      "id": "hist-1795886460084",
+      "time": "00:21 - 29/11/2026",
+      "name": "Express VPN 3 Ngày BHF",
+      "bot": "taphoathomap_bot",
+      "price": 25000,
+      "costPrice": 15000,
+      "stockAfter": 20,
+      "catKey": "expressvpn",
+      "msgKey": "🚚ExpressVPN3NgàyBHF➕Thêm:7📦Tồnkhohiệntại:7💰Giá:15.000đ"
+    },
+    {
       "id": "hist-1795886450365",
       "time": "00:20 - 29/11/2026",
       "name": "ChatGPT Plus GGPay 30D BH 24H",
@@ -31328,17 +31339,6 @@
       "stockAfter": 23,
       "catKey": "surfshark",
       "msgKey": "🦈SurfsharkVPNOne7NgàyBHF➕Thêm:5📦Tồnkhohiệntại:6💰Giá:15.000đ"
-    },
-    {
-      "id": "hist-1795878798732",
-      "time": "22:13 - 28/11/2026",
-      "name": "TikTok Japan (JP) - Aged Over 20 Days - Hotmail Live OAuth2 (Nov 2026)",
-      "bot": "sieuthistore_bot",
-      "price": 60000,
-      "costPrice": 50000,
-      "stockAfter": 100,
-      "catKey": "hotmail",
-      "msgKey": "🎵TikTokJapan(JP)-AgedOver20Days-HotmailLiveOAuth2(Nov2026)➕Thêm:100📦Tồnkhohiệntạ"
     }
   ],
   "vidiq": {
