@@ -30236,10 +30236,47 @@
         "import_note": "Nhập: @piggyai99_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1795888497455",
+        "name": "Crunchyroll Premium 1 Tháng BHF",
+        "price": 30000,
+        "cost_price": 20000,
+        "stock": 9,
+        "stock_text": "Còn 9",
+        "duration": "1 Tháng",
+        "detail": "📌 THÔNG TIN GÓI\n• Sử dụng Crunchyroll Premium trong 1 tháng.\n• Xem anime không quảng cáo.\n• Cập nhật tập mới chỉ sau 1 giờ phát sóng tại Nhật Bản.\n• Tải anime về xem ngoại tuyến trên điện thoại.\n• Truy cập thư viện manga.\n⚡ HƯỚNG DẪN KÍCH HOẠT\n• Mở link kích hoạt bằng Chrome.\n• Đăng nhập hoặc tạo tài khoản Crunchyroll mới.\n• Thiết lập phương thức thanh toán và xác nhận kích hoạt.\n• Link được giao tự động ngay sau khi thanh toán.\n⚠️ LƯU Ý\n• Có thể cần VPN Ấn Độ nếu gặp giới hạn khu vực.\n• Khuyến nghị tài khoản chưa từng sử dụng Premium hoặc dùng thử.\n• Không tắt tự động gia hạn ngay, nên đợi 4–5 ngày sau khi kích hoạt và hủy trước kỳ thanh toán tiếp theo nếu không muốn mất phí.\n✏️",
+        "sources": {
+          "taphoathomap_bot": {
+            "stock": 9,
+            "cost_price": 20000,
+            "selling_price": 30000,
+            "updated": "00:54 29/11/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@taphoathomap_bot",
+          "cost_price": 20000,
+          "stock": 9
+        },
+        "import_note": "Nhập: @taphoathomap_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
   "_history": [
+    {
+      "id": "hist-1795888497455",
+      "time": "00:54 - 29/11/2026",
+      "name": "Crunchyroll Premium 1 Tháng BHF",
+      "bot": "taphoathomap_bot",
+      "price": 30000,
+      "costPrice": 20000,
+      "stockAfter": 9,
+      "catKey": "khac",
+      "msgKey": "⭐CrunchyrollPremium1ThángBHF➕Thêm:5📦Tồnkhohiệntại:9💰Giá:20.000đ"
+    },
     {
       "id": "hist-1795888275353",
       "time": "00:51 - 29/11/2026",
@@ -31328,17 +31365,6 @@
       "stockAfter": 14,
       "catKey": "figma",
       "msgKey": "⭐FigmaProEdu1năm(BH30D)➕Thêm:1📦Tồnkhohiệntại:7💰Giá:100.000đ"
-    },
-    {
-      "id": "hist-1795878843589",
-      "time": "22:14 - 28/11/2026",
-      "name": "⚡️ Grok Plus 1 tháng - BH 24H",
-      "bot": "piggyai99_bot",
-      "price": 105000,
-      "costPrice": 95000,
-      "stockAfter": 12,
-      "catKey": "grok",
-      "msgKey": "⚡⚡️GrokPlus1tháng-BH24H➕Thêm:20📦Tồnkhohiệntại:8💰Giá:95.000đ"
     }
   ],
   "vidiq": {
