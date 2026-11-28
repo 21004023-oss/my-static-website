@@ -2198,22 +2198,22 @@
         "name": "Spotify Premium cấp sẵn 3 tháng BHF",
         "price": 100000,
         "cost_price": 90000,
-        "stock": 11,
-        "stock_text": "Còn 11",
+        "stock": 20,
+        "stock_text": "Còn 20",
         "duration": "3 Tháng",
-        "detail": "Gói Spotify Premium cấp sẵn 3 tháng BHF bảo hành uy tín.",
+        "detail": "📦 Hình thức nhận hàng:\nTài khoản | Mật khẩu Spotify | Mật khẩu Hotmail\nℹ️ Sau thanh toán nhận tài khoản trong vòng 30 phút Đăng nhập trực tiếp trên spotify\n- vui lòng đổi email để bảo quản tài khoản !\n✏️",
         "sources": {
           "taphoathomap_bot": {
-            "stock": 11,
+            "stock": 20,
             "cost_price": 90000,
             "selling_price": 100000,
-            "updated": "22:12 28/11/2026"
+            "updated": "01:14 29/11/2026"
           }
         },
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 90000,
-          "stock": 11
+          "stock": 20
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -30267,6 +30267,17 @@
   },
   "_history": [
     {
+      "id": "hist-1795889663619",
+      "time": "01:14 - 29/11/2026",
+      "name": "Spotify Premium cấp sẵn 3 tháng BHF",
+      "bot": "taphoathomap_bot",
+      "price": 100000,
+      "costPrice": 90000,
+      "stockAfter": 20,
+      "catKey": "spotify",
+      "msgKey": "⭐SpotifyPremiumcấpsẵn3thángBHF➕Thêm:9📦Tồnkhohiệntại:20💰Giá:90.000đ"
+    },
+    {
       "id": "hist-1795889521554",
       "time": "01:12 - 29/11/2026",
       "name": "ZOOM PRO 28 NGÀY BẢO HÀNH FULL",
@@ -31354,17 +31365,6 @@
       "stockAfter": 4,
       "catKey": "kling",
       "msgKey": "🎬KlingStandard700-1000credit30NgàyBHF➕Thêm:4📦Tồnkhohiệntại:4💰Giá:199.000đ"
-    },
-    {
-      "id": "hist-1795878895640",
-      "time": "22:14 - 28/11/2026",
-      "name": "Slot Antigravity Ultra x20 + Gemini Ultra 1 tháng KBH",
-      "bot": "sieuthistore_bot",
-      "price": 270000,
-      "costPrice": 240000,
-      "stockAfter": 1,
-      "catKey": "google-veo",
-      "msgKey": "🚀SlotAntigravityUltrax20+GeminiUltra1thángKBH➕Thêm:1📦Tồnkhohiệntại:1💰Giá:240.000"
     }
   ],
   "vidiq": {
