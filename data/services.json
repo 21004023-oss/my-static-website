@@ -2364,7 +2364,7 @@
         "stock_text": "Vô cực (∞)",
         "duration": "1 Tháng",
         "source": "Workspace Dùng Chung",
-        "detail": "👉 Fam ổn định, có thể gia hạn hàng tháng không mất dữ liệu\n👉 Các bạn nên note lại nhớ lịch gia hạn gói, nên gia hạn trước 1 hôm để tránh hệ thống lọc tự động (shop sẽ không nhắc gia hạn)\n👉 Mua xong có thể gửi gmail qua cho Ad để xử lý đơn hàng nhanh hơn nha (Thời gian từ 5'-30')",
+        "detail": "📌 THÔNG TIN DỊCH VỤ\n• Khách đặt hàng chỉ cần cung cấp email ChatGPT.\n• Thời gian hoàn tất: 24 giờ\n• Sử dụng trên Workspace/Team riêng, không gian làm việc hoàn toàn mới.\n• Dữ liệu sử dụng riêng tư trong không gian mới.\n🔥⚠️ QUY ĐỊNH ĐỔI TÀI KHOẢN & HOÀN TIỀN ⚠️🔥\nNhằm đảm bảo Workspace/Team hoạt động ổn định, Shop hạn chế việc thêm – xóa – thay đổi thành viên liên tục.\nSeller vui lòng xác nhận chính xác email ChatGPT của khách trước khi mua.\n1. ĐỔI EMAIL & HOÀN TIỀN\n⏰ Thời gian hỗ trợ: Trong vòng 24 kể từ khi mua thành công. Nếu online thì shop sẽ cố gắng nhanh nhất có thể.\n👉 Nhập nhầm email: Hỗ trợ đổi sang email chính xác.\n👉 Khách không chuyển tiền, không muốn sử dụng gói hoặc giao dịch không thành công: Báo Shop để kích tài khoản và hoàn tiền về ví.\n👉 Nếu Shop đang offline: Seller chỉ cần báo lại trường hợp cần xử lý và mua đơn mới để giao khách ngay, không cần chờ. Khi online, Shop sẽ kiểm tra và hoàn tiền đơn cũ nếu đủ điều kiện.\n2. CÁC TRƯỜNG HỢP KHÔNG HỖ TRỢ ĐỔI TÀI KHOẢN\n❌ Không hỗ trợ đổi tài khoản vì lý do chủ quan hoặc nhằm tiếp tục sử dụng giới hạn tính năng.\nKhông chấp nhận trường hợp khách đã sử dụng các tính năng nâng cao đến giới hạn rồi yêu cầu chuyển sang tài khoản khác thay vì chờ giới hạn được thiết lập lại.\nShop có quyền từ chối nếu xác định yêu cầu đổi nhằm né giới hạn sử dụng, kể cả khi khách đưa ra lý do khác.\n3. TRƯỜNG HỢP LỖI TÀI KHOẢN THỰC TẾ\nNếu tài khoản ChatGPT/Gmail bị vô hiệu hóa hoặc phát sinh lỗi thực tế, Seller vui lòng gửi thông tin và hình ảnh lỗi để Shop kiểm tra, xử lý theo chính sách bảo hành.\n⚠️ LƯU Ý QUAN TRỌNG\nBẢO HÀNH ĐẦY ĐỦ ≠ ĐỔI TÀI KHOẢN TÙY Ý\nQuy định này nhằm hạn chế lạm dụng chính sách, giảm thao tác thành viên bất thường và giúp Workspace hoạt động ổn định lâu dài cho tất cả Seller.\n👉 VUI LÒNG XÁC NHẬN CHÍNH XÁC EMAIL CHATGPT CỦA KHÁCH TRƯỚC KHI MUA HÀNG!\nCảm ơn mọi người đã hợp tác và đồng hành cùng Shop ❤️\n📨 Vui lòng kiểm tra kỹ email trước khi gửi. Nếu cần đổi email do lỗi từ phía bạn, phí hỗ trợ là 20.000 VND/lần yêu cầu.",
         "cost_price": 300000,
         "sources": {
           "ntnshopre_bot": {
@@ -2374,10 +2374,10 @@
             "updated": "22:30 04/11/2026"
           },
           "taphoathomap_bot": {
-            "stock": 7,
+            "stock": 8,
             "cost_price": 300000,
             "selling_price": 330000,
-            "updated": "22:15 28/11/2026"
+            "updated": "01:50 29/11/2026"
           }
         },
         "needs_review": false,
@@ -2386,7 +2386,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 300000,
-          "stock": 7
+          "stock": 8
         }
       },
       {
@@ -30293,6 +30293,17 @@
   },
   "_history": [
     {
+      "id": "hist-1795891829771",
+      "time": "01:50 - 29/11/2026",
+      "name": "Chatgpt Business Slot (Chính Chủ) 1 THÁNG - BHF",
+      "bot": "taphoathomap_bot",
+      "price": 330000,
+      "costPrice": 300000,
+      "stockAfter": -1,
+      "catKey": "chatgpt",
+      "msgKey": "🤖ChatgptBusinessSlot(ChínhChủ)1THÁNG-BHF➕Thêm:1📦Tồnkhohiệntại:8💰Giá:300.000đ"
+    },
+    {
       "id": "hist-1795891809961",
       "time": "01:50 - 29/11/2026",
       "name": "(💚So Beautiful) Chatgpt Plus Apple Pay 1 tháng BHF",
@@ -31380,17 +31391,6 @@
       "stockAfter": 264,
       "catKey": "higgsfield",
       "msgKey": "🎬HiggsfieldGenjutsuhạn1tháng-BH24h➕Thêm:30📦Tồnkhohiệntại:63💰Giá:45.000đ"
-    },
-    {
-      "id": "hist-1795878959587",
-      "time": "22:15 - 28/11/2026",
-      "name": "Gmail Random 200X~2025 Có 2FA",
-      "bot": "taphoathomap_bot",
-      "price": 45000,
-      "costPrice": 35000,
-      "stockAfter": 502,
-      "catKey": "gmail",
-      "msgKey": "📧GmailRandom200X~2025Có2FA➕Thêm:505📦Tồnkhohiệntại:502💰Giá:35.000đ"
     }
   ],
   "vidiq": {
