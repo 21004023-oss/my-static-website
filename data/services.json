@@ -7090,6 +7090,32 @@
         "import_note": "Nhập: @ntnshopre_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796020628767",
+        "name": "Credit Claude & Codex 100$ 7 ngày BHF",
+        "price": 100000,
+        "cost_price": 90000,
+        "stock": 20,
+        "stock_text": "Còn 20",
+        "duration": "7 Ngày",
+        "detail": "Credit Claude & Codex 100$-Hàng lấy từ OpenAI  - Giá Token được tính theo giá tại https://zendigikey.shop/pricing -Hạn gói nào sài hết thì thôi\n✏️",
+        "sources": {
+          "piggyai99_bot": {
+            "stock": 20,
+            "cost_price": 90000,
+            "selling_price": 100000,
+            "updated": "13:37 30/11/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@piggyai99_bot",
+          "cost_price": 90000,
+          "stock": 20
+        },
+        "import_note": "Nhập: @piggyai99_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30441,6 +30467,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796020628767",
+      "time": "13:37 - 30/11/2026",
+      "name": "Credit Claude & Codex 100$ 7 ngày BHF",
+      "bot": "piggyai99_bot",
+      "price": 100000,
+      "costPrice": 90000,
+      "stockAfter": 20,
+      "catKey": "chatgpt",
+      "msgKey": "🧠CreditClaude&Codex100$7ngàyBHF➕Thêm:20📦Tồnkhohiệntại:20💰Giá:90.000đ"
+    },
+    {
       "id": "hist-1796020608155",
       "time": "13:36 - 30/11/2026",
       "name": "Gmail USA new login phone",
@@ -31528,17 +31565,6 @@
       "stockAfter": 1,
       "catKey": "figma",
       "msgKey": "⭐FigmaProEdu2năm(BH30D)➕Thêm:1📦Tồnkhohiệntại:1💰Giá:170.000đ"
-    },
-    {
-      "id": "hist-1796008335188",
-      "time": "10:12 - 30/11/2026",
-      "name": "Dreamina 22k900 credit 1 th bh 2d",
-      "bot": "taphoathomap_bot",
-      "price": 1400000,
-      "costPrice": 1200000,
-      "stockAfter": 0,
-      "catKey": "khac",
-      "msgKey": "⭐Dreamina22k900credit1thbh2d➕Thêm:1📦Tồnkhohiệntại:0💰Giá:1.200.000đ"
     }
   ],
   "vidiq": {
