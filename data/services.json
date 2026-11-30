@@ -7200,6 +7200,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796071857916",
+        "name": "API Codex Astra 1000$ 1 tháng BHF",
+        "price": 1700000,
+        "cost_price": 1500000,
+        "stock": 100,
+        "stock_text": "Còn 100",
+        "duration": "1 Tháng",
+        "detail": "⚡ Vibi · Nhà phân phối API All-in-One\n🛠️ Dùng GPT với Codex để đọc dự án, viết tính năng, sửa lỗi và rà soát code.\n✳️ Model nổi bật · GPT-6.2 Astra, GPT-6.2 Sol, GPT-5.6 Terra. Có thể đổi sang model GPT tương thích đang khả dụng.\n🎟️ Nhận hàng · Mã đổi thưởng dùng một lần trên tài khoản Vibi của bạn.\n🌐 Website · https://vibi.top\n📣 Kênh thông báo · https://t.me/vibiapi\n📖 Cài đặt Codex · https://api.vibi.top/docs#vibi-key-tool\n📊 Hạn mức · https://api.vibi.top/wallet → Gói dịch vụ để xem hạn còn lại nếu gói có thời hạn.\n💬 Hỗ trợ · Bấm Hỗ trợ trong bot và gửi mã đơn.\n✏️",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 100,
+            "cost_price": 1500000,
+            "selling_price": 1700000,
+            "updated": "03:50 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 1500000,
+          "stock": 100
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30791,6 +30817,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796071857916",
+      "time": "03:50 - 01/12/2026",
+      "name": "API Codex Astra 1000$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 1700000,
+      "costPrice": 1500000,
+      "stockAfter": 100,
+      "catKey": "chatgpt",
+      "msgKey": "⭐APICodexAstra1000$1thángBHF➕Thêm:100📦Tồnkhohiệntại:100💰Giá:1.500.000đ"
+    },
+    {
       "id": "hist-1796071766575",
       "time": "03:49 - 01/12/2026",
       "name": "API Codex Astra 300$ 1 tháng BHF",
@@ -31878,17 +31915,6 @@
       "stockAfter": 365,
       "catKey": "chatgpt",
       "msgKey": "🤖CHATGPTPLUS1THÁNGBẢOHÀNHFULL➕Thêm:8📦Tồnkhohiệntại:104💰Giá:145.000đ"
-    },
-    {
-      "id": "hist-1796046728387",
-      "time": "20:52 - 30/11/2026",
-      "name": "Gmail Ngâm 6T Có Trial YTB",
-      "bot": "taphoathomap_bot",
-      "price": 42000,
-      "costPrice": 32000,
-      "stockAfter": 4,
-      "catKey": "youtube",
-      "msgKey": "📧GmailNgâm6TCóTrialYTB➕Thêm:2📦Tồnkhohiệntại:2💰Giá:32.000đ"
     }
   ],
   "vidiq": {
