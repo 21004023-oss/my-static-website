@@ -21794,16 +21794,16 @@
         "name": "VPN HMA log IOS/android/PC 1 tháng",
         "price": 45000,
         "cost_price": 30000,
-        "stock": 46,
-        "stock_text": "Còn 46",
+        "stock": 32,
+        "stock_text": "Còn 32",
         "duration": "1 Tháng",
         "detail": "mail|pass|key\n✏️",
         "sources": {
           "taphoathomap_bot": {
-            "stock": 30,
+            "stock": 16,
             "cost_price": 30000,
             "selling_price": 40000,
-            "updated": "12:15 24/11/2026"
+            "updated": "11:23 30/11/2026"
           },
           "sieuthistore_bot": {
             "stock": 16,
@@ -21815,7 +21815,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 30000,
-          "stock": 30
+          "stock": 16
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -30377,6 +30377,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796012617679",
+      "time": "11:23 - 30/11/2026",
+      "name": "VPN HMA log IOS/android/PC 1 tháng",
+      "bot": "taphoathomap_bot",
+      "price": 40000,
+      "costPrice": 30000,
+      "stockAfter": 32,
+      "catKey": "hma-vpn",
+      "msgKey": "⭐VPNHMAlogIOS/android/PC1tháng➕Thêm:15📦Tồnkhohiệntại:16💰Giá:30.000đ"
+    },
+    {
       "id": "hist-1796012606792",
       "time": "11:23 - 30/11/2026",
       "name": "Dreamina 22k900 credit 1 th bh 2d",
@@ -31464,17 +31475,6 @@
       "stockAfter": 56,
       "catKey": "khac",
       "msgKey": "⭐MiniMaxRedeem100KCredit➕Thêm:10📦Tồnkhohiệntại:28💰Giá:40.000đ"
-    },
-    {
-      "id": "hist-1795885469700",
-      "time": "00:04 - 29/11/2026",
-      "name": "MiniMax Redeem 100K Credit",
-      "bot": "sieuthistore_bot",
-      "price": 90000,
-      "costPrice": 80000,
-      "stockAfter": 47,
-      "catKey": "khac",
-      "msgKey": "⭐MiniMaxRedeem100KCredit➕Thêm:10📦Tồnkhohiệntại:28💰Giá:80.000đ"
     }
   ],
   "vidiq": {
