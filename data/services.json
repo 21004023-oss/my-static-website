@@ -22725,16 +22725,16 @@
         "id": "p-1792268569370",
         "name": "Admin Microsoft 365 Family 1 Tháng BHF",
         "price": 55000,
-        "stock": 8,
-        "stock_text": "Còn 8",
+        "stock": 2,
+        "stock_text": "Còn 2",
         "duration": "1 Tháng",
         "detail": "Office 365 Admin Family 1 Tháng, có thể add thêm được 5 thành viên vào Family\n・ĐỊnh dạng: Email|Pass|Token|Email khôi phục\n・Web mail khôi phục: https://fviainboxes.com\n✏️",
         "sources": {
           "sieuthistore_bot": {
-            "stock": 8,
+            "stock": 2,
             "cost_price": 45000,
             "selling_price": 55000,
-            "updated": "15:58 22/11/2026"
+            "updated": "22:41 30/11/2026"
           }
         },
         "hidden": false,
@@ -22742,7 +22742,7 @@
         "cheapest_source": {
           "bot": "@sieuthistore_bot",
           "cost_price": 45000,
-          "stock": 8
+          "stock": 2
         },
         "import_note": "Nhập: @sieuthistore_bot",
         "needs_review": false
@@ -30687,6 +30687,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796053283228",
+      "time": "22:41 - 30/11/2026",
+      "name": "Admin Microsoft 365 Family 1 Tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 55000,
+      "costPrice": 45000,
+      "stockAfter": 2,
+      "catKey": "microsoft",
+      "msgKey": "⭐AdminMicrosoft365Family1ThángBHF➕Thêm:2📦Tồnkhohiệntại:2💰Giá:45.000đ"
+    },
+    {
       "id": "hist-1796052542035",
       "time": "22:29 - 30/11/2026",
       "name": "CAPCUT PRO CÁ NHÂN  30 Ngày BHF",
@@ -31774,17 +31785,6 @@
       "stockAfter": 11,
       "catKey": "spotify",
       "msgKey": "🛍️SpotifyPremium3Tháng(BH15Ngày)💲Giá:30.000VND💚Tồnkho:11tàikhoản📊Đãbán:94tàikhoả"
-    },
-    {
-      "id": "hist-1796032306724",
-      "time": "16:51 - 30/11/2026",
-      "name": "HMA VPN Androi/PC/IOS 30 ngày BHF",
-      "bot": "sieuthistore_bot",
-      "price": 45000,
-      "costPrice": 35000,
-      "stockAfter": 21,
-      "catKey": "hma-vpn",
-      "msgKey": "⭐HMAVPNAndroi/PC/IOS30ngàyBHF➕Thêm:21📦Tồnkhohiệntại:21💰Giá:35.000đ"
     }
   ],
   "vidiq": {
