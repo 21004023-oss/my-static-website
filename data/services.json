@@ -11585,11 +11585,11 @@
       {
         "id": "p-lovable-1793122767",
         "name": "Lovable Pro 20 Ngày (Bảo Hành 10 Ngày)",
-        "price": 200000,
+        "price": 260000,
         "original_price": 600000,
         "cost_price": 100000,
-        "stock": 43,
-        "stock_text": "Còn 43",
+        "stock": 56,
+        "stock_text": "Còn 56",
         "duration": "1 Tháng",
         "detail": "Radom date 25 - 30 day\nLovable Pro có 105 credit, mỗi ngày cộng thêm 5 credit\n✏️",
         "sources": {
@@ -11609,6 +11609,12 @@
             "cost_price": 110000,
             "selling_price": 130000,
             "updated": "10:34 29/10/2026"
+          },
+          "sieuthistore_bot": {
+            "stock": 13,
+            "cost_price": 230000,
+            "selling_price": 260000,
+            "updated": "04:26 01/12/2026"
           }
         },
         "cheapest_source": {
@@ -30843,6 +30849,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796073963815",
+      "time": "04:26 - 01/12/2026",
+      "name": "Lovable Pro 1 Tháng BH 10 Ngày",
+      "bot": "sieuthistore_bot",
+      "price": 260000,
+      "costPrice": 230000,
+      "stockAfter": 56,
+      "catKey": "lovable",
+      "msgKey": "⭐LovablePro1ThángBH10Ngày➕Thêm:14📦Tồnkhohiệntại:13💰Giá:230.000đ"
+    },
+    {
       "id": "hist-1796073368254",
       "time": "04:16 - 01/12/2026",
       "name": "Lovable Pro 30D BH 10D",
@@ -31930,17 +31947,6 @@
       "stockAfter": 11,
       "catKey": "chatgpt",
       "msgKey": "🧠APICodex/ClaudeAI10$Credit7NgàyBHF➕Thêm:10📦Tồnkhohiệntại:11💰Giá:65.000đ"
-    },
-    {
-      "id": "hist-1796048691257",
-      "time": "21:24 - 30/11/2026",
-      "name": "Elevenlabs Creator 3 tháng BH 3 ngày",
-      "bot": "piggyai99_bot",
-      "price": 200000,
-      "costPrice": 180000,
-      "stockAfter": 8,
-      "catKey": "elevenlabs",
-      "msgKey": "🎙️ElevenlabsCreator3thángBH3ngày➕Thêm:6📦Tồnkhohiệntại:8💰Giá:180.000đ"
     }
   ],
   "vidiq": {
