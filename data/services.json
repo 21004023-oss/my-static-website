@@ -8449,6 +8449,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796075602250",
+        "name": "API Claude 100$ 1 tháng BHF",
+        "price": 210000,
+        "cost_price": 190000,
+        "stock": 399,
+        "stock_text": "Còn 399",
+        "duration": "1 Tháng",
+        "detail": "⚡ Vibi · Nhà phân phối API All-in-One\n🧠 Claude API dành cho phân tích chuyên sâu, đọc tài liệu dài và làm việc với mã nguồn.\n✳️ Model nổi bật · Opus 5.5, Sonnet 5.5, Haiku 5.5. Có thể đổi model đang khả dụng trong nhóm khi một tuyến bận.\n🎟️ Nhận hàng · Mã đổi thưởng dùng một lần trên tài khoản Vibi của bạn.\n🌐 Website · https://vibi.top\n📣 Kênh thông báo · https://t.me/vibiapi\n📖 Cài đặt · https://api.vibi.top/docs\n📊 Hạn mức · https://api.vibi.top/wallet → Gói dịch vụ để xem hạn còn lại nếu gói có thời hạn.\n💬 Hỗ trợ · Bấm Hỗ trợ trong bot và gửi mã đơn.\n✏️",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 399,
+            "cost_price": 190000,
+            "selling_price": 210000,
+            "updated": "04:53 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 190000,
+          "stock": 399
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30927,6 +30953,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796075602250",
+      "time": "04:53 - 01/12/2026",
+      "name": "API Claude 100$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 210000,
+      "costPrice": 190000,
+      "stockAfter": 399,
+      "catKey": "claude",
+      "msgKey": "🧠APIClaude100$1thángBHF➕Thêm:500📦Tồnkhohiệntại:399💰Giá:190.000đ"
+    },
+    {
       "id": "hist-1796074952993",
       "time": "04:42 - 01/12/2026",
       "name": "API Claude 200$ 1 tháng BHF",
@@ -32014,17 +32051,6 @@
       "stockAfter": 232,
       "catKey": "chatgpt",
       "msgKey": "🤖(💚SoBeautiful)ChatgptPlusApplePay1thángBHF➕Thêm:1📦Tồnkhohiệntại:232💰Giá:145.000"
-    },
-    {
-      "id": "hist-1796050100151",
-      "time": "21:48 - 30/11/2026",
-      "name": "CAPCUT PRO 30D BHF",
-      "bot": "sieuthistore_bot",
-      "price": 75000,
-      "costPrice": 65000,
-      "stockAfter": 129,
-      "catKey": "capcut",
-      "msgKey": "✂️CAPCUTPRO30DBHF➕Thêm:1📦Tồnkhohiệntại:1💰Giá:65.000đ"
     }
   ],
   "vidiq": {
