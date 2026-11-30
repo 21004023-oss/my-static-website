@@ -7226,6 +7226,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796072338502",
+        "name": "API Codex Astra 500$ 1 tháng BHF",
+        "price": 930000,
+        "cost_price": 830000,
+        "stock": 100,
+        "stock_text": "Còn 100",
+        "duration": "1 Tháng",
+        "detail": "⚡ Vibi · Nhà phân phối API All-in-One\n🛠️ Dùng GPT với Codex để đọc dự án, viết tính năng, sửa lỗi và rà soát code.\n✳️ Model nổi bật · GPT-6.2 Astra, GPT-6.2 Sol, GPT-5.6 Terra. Có thể đổi sang model GPT tương thích đang khả dụng.\n🎟️ Nhận hàng · Mã đổi thưởng dùng một lần trên tài khoản Vibi của bạn.\n🌐 Website · https://vibi.top\n📣 Kênh thông báo · https://t.me/vibiapi\n📖 Cài đặt Codex · https://api.vibi.top/docs#vibi-key-tool\n📊 Hạn mức · https://api.vibi.top/wallet → Gói dịch vụ để xem hạn còn lại nếu gói có thời hạn.\n💬 Hỗ trợ · Bấm Hỗ trợ trong bot và gửi mã đơn.\n✏️",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 100,
+            "cost_price": 830000,
+            "selling_price": 930000,
+            "updated": "03:58 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 830000,
+          "stock": 100
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30817,6 +30843,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796072338503",
+      "time": "03:58 - 01/12/2026",
+      "name": "API Codex Astra 500$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 930000,
+      "costPrice": 830000,
+      "stockAfter": 100,
+      "catKey": "chatgpt",
+      "msgKey": "⭐APICodexAstra500$1thángBHF➕Thêm:100📦Tồnkhohiệntại:100💰Giá:830.000đ"
+    },
+    {
       "id": "hist-1796072178963",
       "time": "03:56 - 01/12/2026",
       "name": "Grammarly AI Pro 1 Tháng BHF",
@@ -31904,17 +31941,6 @@
       "stockAfter": 1007,
       "catKey": "youtube",
       "msgKey": "▶️SlotYoutubePremium6ThángBHF➕Thêm:2📦Tồnkhohiệntại:1007💰Giá:165.000đ"
-    },
-    {
-      "id": "hist-1796047484279",
-      "time": "21:04 - 30/11/2026",
-      "name": "Gmail Random 200X~2025 Có 2FA",
-      "bot": "sieuthistore_bot",
-      "price": 55000,
-      "costPrice": 45000,
-      "stockAfter": 0,
-      "catKey": "gmail",
-      "msgKey": "📧GmailRandom200X~2025Có2FA➕Thêm:93📦Tồnkhohiệntại:0💰Giá:45.000đ"
     }
   ],
   "vidiq": {
