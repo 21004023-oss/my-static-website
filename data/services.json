@@ -24214,8 +24214,8 @@
         "name": "Apple ID 2FA Gmail",
         "price": 60000,
         "cost_price": 45000,
-        "stock": 153,
-        "stock_text": "Còn 153",
+        "stock": 108,
+        "stock_text": "Còn 108",
         "duration": "1 Tháng",
         "detail": "- Tài khoản chưa qua dịch vụ\n- Khu vực mặc định là United States.\n- Tất cả sử dụng emai là Gmail.\n- Tất cả đã check live và ngâm kĩ trước.\n- Bảo hành 24h, login hết bảo hành.\n- ID 2FA đảm bảo tất cả sẽ nhận được mã OTP code với công nghệ riêng, thời gian sử dụng được lâu.\n✏️",
         "sources": {
@@ -24226,10 +24226,10 @@
             "updated": "05:43 01/12/2026"
           },
           "taphoathomap_bot": {
-            "stock": 81,
+            "stock": 36,
             "cost_price": 45000,
             "selling_price": 55000,
-            "updated": "03:34 28/11/2026"
+            "updated": "05:44 01/12/2026"
           },
           "piggyai99_bot": {
             "stock": 36,
@@ -24243,7 +24243,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 45000,
-          "stock": 81
+          "stock": 36
         },
         "import_note": "Nhập: @taphoathomap_bot"
       },
@@ -30990,6 +30990,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796078642835",
+      "time": "05:44 - 01/12/2026",
+      "name": "Apple ID 2FA Gmail",
+      "bot": "taphoathomap_bot",
+      "price": 55000,
+      "costPrice": 45000,
+      "stockAfter": 108,
+      "catKey": "gmail",
+      "msgKey": "⭐AppleID2FAGmail➕Thêm:31📦Tồnkhohiệntại:36💰Giá:45.000đ"
+    },
+    {
       "id": "hist-1796078632682",
       "time": "05:43 - 01/12/2026",
       "name": "Apple ID 2FA Gmail",
@@ -32077,17 +32088,6 @@
       "stockAfter": 36,
       "catKey": "meitu",
       "msgKey": "✨MeituVip+1ThángBHF➕Thêm:10📦Tồnkhohiệntại:9💰Giá:70.000đ"
-    },
-    {
-      "id": "hist-1796053310960",
-      "time": "22:41 - 30/11/2026",
-      "name": "Microsoft Copilot 1 Tháng BHF",
-      "bot": "taphoathomap_bot",
-      "price": 85000,
-      "costPrice": 75000,
-      "stockAfter": 10,
-      "catKey": "microsoft",
-      "msgKey": "⭐MicrosoftCopilot1ThángBHF➕Thêm:7📦Tồnkhohiệntại:5💰Giá:75.000đ"
     }
   ],
   "vidiq": {
