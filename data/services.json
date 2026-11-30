@@ -1856,6 +1856,32 @@
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796078858594",
+        "name": "Gmail có trial YTB - Bảo hành 24h login",
+        "price": 33000,
+        "cost_price": 23000,
+        "stock": 247,
+        "stock_text": "Còn 247",
+        "duration": "1 Ngày",
+        "detail": "📂 Format: Gmail|Pass\nĐây là tài khoản gmail reg tay ngâm 7-15 ngày có trial YouTuBe\n⚠️ Hỗ trợ vấn đề trong 24H đầu. Sau 24H shop không hỗ trợ\n⚠️Đăng nhập xong hết bảo hành ( chỉ bảo hành login)\n⚠️Có thể đổi pass sau 24h hoặc 7 ngày\n✏️",
+        "sources": {
+          "taphoathomap_bot": {
+            "stock": 247,
+            "cost_price": 23000,
+            "selling_price": 33000,
+            "updated": "05:47 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@taphoathomap_bot",
+          "cost_price": 23000,
+          "stock": 247
+        },
+        "import_note": "Nhập: @taphoathomap_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30990,6 +31016,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796078858594",
+      "time": "05:47 - 01/12/2026",
+      "name": "Gmail có trial YTB - Bảo hành 24h login",
+      "bot": "taphoathomap_bot",
+      "price": 33000,
+      "costPrice": 23000,
+      "stockAfter": 247,
+      "catKey": "youtube",
+      "msgKey": "📧GmailcótrialYTB-Bảohành24hlogin➕Thêm:50📦Tồnkhohiệntại:247💰Giá:23.000đ"
+    },
+    {
       "id": "hist-1796078642835",
       "time": "05:44 - 01/12/2026",
       "name": "Apple ID 2FA Gmail",
@@ -32077,17 +32114,6 @@
       "stockAfter": 27,
       "catKey": "meitu",
       "msgKey": "✨MeituVip+30DBHF➕Thêm:10📦Tồnkhohiệntại:9💰Giá:59.000đ"
-    },
-    {
-      "id": "hist-1796053318763",
-      "time": "22:41 - 30/11/2026",
-      "name": "Meitu Vip+ 1 Tháng BHF",
-      "bot": "sieuthistore_bot",
-      "price": 80000,
-      "costPrice": 70000,
-      "stockAfter": 36,
-      "catKey": "meitu",
-      "msgKey": "✨MeituVip+1ThángBHF➕Thêm:10📦Tồnkhohiệntại:9💰Giá:70.000đ"
     }
   ],
   "vidiq": {
