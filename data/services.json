@@ -15878,6 +15878,32 @@
         "import_note": "Nhập: @ntnshopre_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796054936934",
+        "name": "Higgsfield Ultra 3k Credit 1 tháng (BH 24H)",
+        "price": 1600000,
+        "cost_price": 1400000,
+        "stock": 3,
+        "stock_text": "Còn 3",
+        "duration": "1 Tháng",
+        "detail": "Higgsfield Ultra 3k Credit (KBH) - Order không sẵn\n📦 Hàng live tốt đã kiểm chứng\n📦 Định dạng: Mail|Pass|Pass mail\n_ 📦: Sẵn hàng\n- Bảo hành 24h\n⏳ Giao tài khoản thủ công: Sau khi thanh toán, vui lòng chờ seller xử lý. Tài khoản sẽ được gửi qua bot này khi đơn hoàn tất. Bạn có thể kiểm tra trạng thái đơn tại Lịch sử mua hàng.\n✏️",
+        "sources": {
+          "taphoathomap_bot": {
+            "stock": 3,
+            "cost_price": 1400000,
+            "selling_price": 1600000,
+            "updated": "23:08 30/11/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@taphoathomap_bot",
+          "cost_price": 1400000,
+          "stock": 3
+        },
+        "import_note": "Nhập: @taphoathomap_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30687,6 +30713,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796054936934",
+      "time": "23:08 - 30/11/2026",
+      "name": "Higgsfield Ultra 3k Credit 1 tháng (BH 24H)",
+      "bot": "taphoathomap_bot",
+      "price": 1600000,
+      "costPrice": 1400000,
+      "stockAfter": 3,
+      "catKey": "higgsfield",
+      "msgKey": "🎬HiggsfieldUltra3kCredit1tháng(BH24H)➕Thêm:3📦Tồnkhohiệntại:3💰Giá:1.400.000đ"
+    },
+    {
       "id": "hist-1796054583308",
       "time": "23:03 - 30/11/2026",
       "name": "Chatgpt Plus 1 Tháng GG Pay  Acc Cấp - Bảo hành 24H",
@@ -31774,17 +31811,6 @@
       "stockAfter": 39,
       "catKey": "meitu",
       "msgKey": "✨MeituVip+30DBHF➕Thêm:21📦Tồnkhohiệntại:21💰Giá:59.000đ"
-    },
-    {
-      "id": "hist-1796033309386",
-      "time": "17:08 - 30/11/2026",
-      "name": "Meitu Vip+ 1 Tháng BHF",
-      "bot": "sieuthistore_bot",
-      "price": 80000,
-      "costPrice": 70000,
-      "stockAfter": 48,
-      "catKey": "meitu",
-      "msgKey": "✨MeituVip+1ThángBHF➕Thêm:21📦Tồnkhohiệntại:21💰Giá:70.000đ"
     }
   ],
   "vidiq": {
