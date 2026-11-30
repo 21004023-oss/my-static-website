@@ -20345,8 +20345,8 @@
         "id": "p-1791925999209",
         "name": "Meitu Vip+ 30D BHF",
         "price": 90000,
-        "stock": 43,
-        "stock_text": "Còn 43",
+        "stock": 27,
+        "stock_text": "Còn 27",
         "duration": "1 Tháng",
         "detail": "Mở khóa full kho Filter VIP, công cụ AI, xóa vật thể, xuất file HD/4K không logo.\nLưu ý:\n- Đăng nhập ngay sau khi nhận tài khoản bằng SĐT và mật khẩu (nhớ đổi mã vùng mặc định +86/+852 sang đúng mã vùng shop gửi; nếu lỗi mật khẩu hãy xóa khoảng trắng và nhập tay). Quá hạn sẽ không thể đăng nhập.\n-Mỗi tài khoản chỉ đăng nhập 01 lần trên 01 thiết bị cố định — tuyệt đối không đổi thiết bị hay đăng nhập lại nhiều lần, nếu vi phạm sẽ mất quyền sử dụng và không hỗ trợ bảo hành.\n✏️",
         "cost_price": 59000,
@@ -20354,14 +20354,14 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 59000,
-          "stock": 25
+          "stock": 9
         },
         "sources": {
           "taphoathomap_bot": {
-            "stock": 25,
+            "stock": 9,
             "cost_price": 59000,
             "selling_price": 69000,
-            "updated": "19:24 30/11/2026"
+            "updated": "22:43 30/11/2026"
           },
           "piggyai99_bot": {
             "stock": 18,
@@ -30687,6 +30687,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796053398506",
+      "time": "22:43 - 30/11/2026",
+      "name": "Meitu Vip+ 30D BHF",
+      "bot": "taphoathomap_bot",
+      "price": 69000,
+      "costPrice": 59000,
+      "stockAfter": 27,
+      "catKey": "meitu",
+      "msgKey": "✨MeituVip+30DBHF➕Thêm:10📦Tồnkhohiệntại:9💰Giá:59.000đ"
+    },
+    {
       "id": "hist-1796053318763",
       "time": "22:41 - 30/11/2026",
       "name": "Meitu Vip+ 1 Tháng BHF",
@@ -31774,17 +31785,6 @@
       "stockAfter": 62,
       "catKey": "capcut",
       "msgKey": "📦CapcutProCapcutPro6Tháng(BảoHànhFull)💲Giá:300.000VND(~$11.5385)📦Tồnkhohiệntại:6"
-    },
-    {
-      "id": "hist-1796033052468",
-      "time": "17:04 - 30/11/2026",
-      "name": "Meitu Vip+ 3 Tháng BHF",
-      "bot": "sieuthistore_bot",
-      "price": 240000,
-      "costPrice": 210000,
-      "stockAfter": 10,
-      "catKey": "meitu",
-      "msgKey": "✨MeituVip+3ThángBHF➕Thêm:1📦Tồnkhohiệntại:1💰Giá:210.000đ"
     }
   ],
   "vidiq": {
