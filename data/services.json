@@ -23306,18 +23306,18 @@
         "id": "p-1791873309021",
         "name": "Gmail Random ip 2020-2024",
         "price": 55000,
-        "stock": 100,
-        "stock_text": "Còn 100",
+        "stock": 227,
+        "stock_text": "Còn 227",
         "duration": "1 Tháng",
         "detail": "Định dạng username|pass|2FA\nKhách lấy mail về vui lòng tự bảo mật tài khoản của mình để tránh những phát sinh không cần thiết\nBảo hành 24h login hết bảo hành\n✏️",
         "price_verified": true,
         "cost_price": 35000,
         "sources": {
           "sieuthistore_bot": {
-            "stock": 0,
+            "stock": 127,
             "cost_price": 35000,
             "selling_price": 45000,
-            "updated": "21:51 28/11/2026"
+            "updated": "21:27 30/11/2026"
           },
           "taphoathomap_bot": {
             "stock": 100,
@@ -23329,11 +23329,11 @@
         "needs_review": false,
         "hidden": false,
         "cheapest_source": {
-          "bot": "@taphoathomap_bot",
+          "bot": "@sieuthistore_bot",
           "cost_price": 35000,
-          "stock": 100
+          "stock": 127
         },
-        "import_note": "Nhập: @taphoathomap_bot"
+        "import_note": "Nhập: @sieuthistore_bot"
       },
       {
         "id": "p-1791927012624",
@@ -30687,6 +30687,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796048853933",
+      "time": "21:27 - 30/11/2026",
+      "name": "Gmail Random ip 2020-2024",
+      "bot": "sieuthistore_bot",
+      "price": 45000,
+      "costPrice": 35000,
+      "stockAfter": 227,
+      "catKey": "gmail",
+      "msgKey": "📧GmailRandomip2020-2024➕Thêm:127📦Tồnkhohiệntại:127💰Giá:35.000đ"
+    },
+    {
       "id": "hist-1796048817158",
       "time": "21:26 - 30/11/2026",
       "name": "API Codex/Claude AI 10$ Credit 7 Ngày BHF",
@@ -31774,17 +31785,6 @@
       "stockAfter": 5,
       "catKey": "spotify",
       "msgKey": "SpotifyPremium3Tháng(BH15Ngày)💲Giá:30.000VND(~$1.1538)📦Tồnkhohiệntại:5"
-    },
-    {
-      "id": "hist-1796027368487",
-      "time": "15:29 - 30/11/2026",
-      "name": "Capcut Pro Team 7 Ngày (650 Credit)",
-      "bot": "khommo_market_bot",
-      "price": 20000,
-      "costPrice": 10000,
-      "stockAfter": 15,
-      "catKey": "capcut",
-      "msgKey": "CapcutProTeam7Ngày(650Credit)💲Giá:10.000VND(~$0.3846)➕Thêm:13📦Tồnkhohiệntại:15"
     }
   ],
   "vidiq": {
