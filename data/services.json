@@ -27354,8 +27354,8 @@
         "name": "PIA VPN 7 Ngày BHF",
         "price": 45000,
         "cost_price": 15000,
-        "stock": 16,
-        "stock_text": "Còn 16",
+        "stock": 20,
+        "stock_text": "Còn 20",
         "duration": "7 Ngày",
         "detail": "Định dạng: Username|Pass\n✏️",
         "sources": {
@@ -27366,16 +27366,16 @@
             "updated": "23:47 30/11/2026"
           },
           "taphoathomap_bot": {
-            "stock": 6,
+            "stock": 10,
             "cost_price": 15000,
             "selling_price": 25000,
-            "updated": "22:05 28/11/2026"
+            "updated": "23:47 30/11/2026"
           }
         },
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 15000,
-          "stock": 6
+          "stock": 10
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -30713,6 +30713,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796057263331",
+      "time": "23:47 - 30/11/2026",
+      "name": "PIA VPN 7 Ngày BHF",
+      "bot": "taphoathomap_bot",
+      "price": 25000,
+      "costPrice": 15000,
+      "stockAfter": 20,
+      "catKey": "khac",
+      "msgKey": "⭐PIAVPN7NgàyBHF➕Thêm:10📦Tồnkhohiệntại:10💰Giá:15.000đ"
+    },
+    {
       "id": "hist-1796057256699",
       "time": "23:47 - 30/11/2026",
       "name": "PIA VPN 7 Ngày BHF",
@@ -31800,17 +31811,6 @@
       "stockAfter": 53,
       "catKey": "google-veo",
       "msgKey": "☁️LinkGeminiPlus12THKBH➕Thêm:30📦Tồnkhohiệntại:31💰Giá:33.000đ"
-    },
-    {
-      "id": "hist-1796034623531",
-      "time": "17:30 - 30/11/2026",
-      "name": "Suno Pro 1 tháng BH 1 Ngày",
-      "bot": "taphoathomap_bot",
-      "price": 140000,
-      "costPrice": 120000,
-      "stockAfter": 48,
-      "catKey": "suno",
-      "msgKey": "🎵SunoPro1thángBH1Ngày➕Thêm:4📦Tồnkhohiệntại:5💰Giá:120.000đ"
     }
   ],
   "vidiq": {
