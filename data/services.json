@@ -7278,6 +7278,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796074749586",
+        "name": "API Codex Astra 30$ 1 tháng BHF",
+        "price": 170000,
+        "cost_price": 150000,
+        "stock": 99,
+        "stock_text": "Còn 99",
+        "duration": "1 Tháng",
+        "detail": "⚡ Vibi · Nhà phân phối API All-in-One\n🛠️ Dùng GPT với Codex để đọc dự án, viết tính năng, sửa lỗi và rà soát code.\n✳️ Model nổi bật · GPT-6.2 Astra, GPT-6.2 Sol, GPT-5.6 Terra. Có thể đổi sang model GPT tương thích đang khả dụng.\n🎟️ Nhận hàng · Mã đổi thưởng dùng một lần trên tài khoản Vibi của bạn.\n🌐 Website · https://vibi.top\n📣 Kênh thông báo · https://t.me/vibiapi\n📖 Cài đặt Codex · https://api.vibi.top/docs#vibi-key-tool\n📊 Hạn mức · https://api.vibi.top/wallet → Gói dịch vụ để xem hạn còn lại nếu gói có thời hạn.\n💬 Hỗ trợ · Bấm Hỗ trợ trong bot và gửi mã đơn.\n✏️",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 99,
+            "cost_price": 150000,
+            "selling_price": 170000,
+            "updated": "04:39 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 150000,
+          "stock": 99
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30875,6 +30901,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796074749586",
+      "time": "04:39 - 01/12/2026",
+      "name": "API Codex Astra 30$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 170000,
+      "costPrice": 150000,
+      "stockAfter": 99,
+      "catKey": "chatgpt",
+      "msgKey": "⭐APICodexAstra30$1thángBHF➕Thêm:100📦Tồnkhohiệntại:99💰Giá:150.000đ"
+    },
+    {
       "id": "hist-1796074507096",
       "time": "04:35 - 01/12/2026",
       "name": "API Codex Astra 100$ 1 tháng BHF",
@@ -31962,17 +31999,6 @@
       "stockAfter": 12,
       "catKey": "chatgpt",
       "msgKey": "🤖ChatGPTPlus1ThángBH20Ngày➕Thêm:6📦Tồnkhohiệntại:2💰Giá:150.000đ"
-    },
-    {
-      "id": "hist-1796049456605",
-      "time": "21:37 - 30/11/2026",
-      "name": "CAPCUT PRO CÁ NHÂN  30 Ngày BHF",
-      "bot": "piggyai99_bot",
-      "price": 60000,
-      "costPrice": 50000,
-      "stockAfter": 63,
-      "catKey": "capcut",
-      "msgKey": "✂️CAPCUTPROCÁNHÂN30NgàyBHF➕Thêm:24📦Tồnkhohiệntại:25💰Giá:50.000đ"
     }
   ],
   "vidiq": {
