@@ -19388,6 +19388,32 @@
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796016213366",
+        "name": "Capcut Pro 6-7 ngày ( BHF )",
+        "price": 25000,
+        "cost_price": 15000,
+        "stock": 196,
+        "stock_text": "Còn 196",
+        "duration": "7 Ngày",
+        "detail": "CAPCUT PRO  CÁ NHÂN 6-7 DAYS - BẢO HÀNH FULL\n-ĐỊNH DANG : TK|MK KBH LỖI TRUY CẬP THƯỜNG XUYÊN LOGIN 2 THIẾT BỊ ( ĐT - PC )\n✏️",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 196,
+            "cost_price": 15000,
+            "selling_price": 25000,
+            "updated": "12:23 30/11/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 15000,
+          "stock": 196
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30383,6 +30409,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796016213366",
+      "time": "12:23 - 30/11/2026",
+      "name": "Capcut Pro 6-7 ngày ( BHF )",
+      "bot": "sieuthistore_bot",
+      "price": 25000,
+      "costPrice": 15000,
+      "stockAfter": 196,
+      "catKey": "capcut",
+      "msgKey": "✂️CapcutPro6-7ngày(BHF)➕Thêm:1📦Tồnkhohiệntại:196💰Giá:15.000đ"
+    },
+    {
       "id": "hist-1796015980661",
       "time": "12:19 - 30/11/2026",
       "name": "[Slot] Netflix 4K Premium 1 tháng Bảo hành full",
@@ -31470,17 +31507,6 @@
       "stockAfter": 100,
       "catKey": "chatgpt",
       "msgKey": "🤖ChatGPTPlusGGPay30DBH24H➕Thêm:31📦Tồnkhohiệntại:74💰Giá:125.000đ"
-    },
-    {
-      "id": "hist-1795886266389",
-      "time": "00:17 - 29/11/2026",
-      "name": "Link Gemini Plus 12 tháng ( BH 24h )",
-      "bot": "taphoathomap_bot",
-      "price": 45000,
-      "costPrice": 35000,
-      "stockAfter": 49,
-      "catKey": "google-veo",
-      "msgKey": "☁️LinkGeminiPlus12tháng(BH24h)➕Thêm:21📦Tồnkhohiệntại:21💰Giá:35.000đ"
     }
   ],
   "vidiq": {
