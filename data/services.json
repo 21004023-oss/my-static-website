@@ -1506,8 +1506,8 @@
         "name": "Gmail Ngâm 6T Có Trial YTB",
         "price": 42000,
         "cost_price": 30000,
-        "stock": 206,
-        "stock_text": "Còn 206",
+        "stock": 106,
+        "stock_text": "Còn 106",
         "duration": "1 Tháng",
         "detail": "Định Dạng : Gmail | Pass | 2FA\nBảo hành login 24h\n-Lưu ý: Gmail phù hợp làm Trial YTB, Nâng link gemini pro…vvv - Hòm thư gmail bị khoá - AE không dùng chức năng hòm thư thì có thể sử dụng Gmail này bình thường.\n-Gmail khá trâu bò\n✏️",
         "sources": {
@@ -1518,16 +1518,16 @@
             "updated": "10:30 30/11/2026"
           },
           "sieuthistore_bot": {
-            "stock": 103,
+            "stock": 3,
             "cost_price": 30000,
             "selling_price": 40000,
-            "updated": "10:30 30/11/2026"
+            "updated": "10:42 30/11/2026"
           }
         },
         "cheapest_source": {
           "bot": "@sieuthistore_bot",
           "cost_price": 30000,
-          "stock": 103
+          "stock": 3
         },
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
@@ -30351,6 +30351,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796010171144",
+      "time": "10:42 - 30/11/2026",
+      "name": "Gmail Ngâm 6T Có Trial YTB",
+      "bot": "sieuthistore_bot",
+      "price": 40000,
+      "costPrice": 30000,
+      "stockAfter": 106,
+      "catKey": "youtube",
+      "msgKey": "📧GmailNgâm6TCóTrialYTB➕Thêm:224📦Tồnkhohiệntại:3💰Giá:30.000đ"
+    },
+    {
       "id": "hist-1796010166315",
       "time": "10:42 - 30/11/2026",
       "name": "Wink Vip 30D BHF",
@@ -31438,17 +31449,6 @@
       "stockAfter": 208,
       "catKey": "chatgpt",
       "msgKey": "🤖(💚SoBeautiful)ChatgptPlusApplePay1thángBHF➕Thêm:34📦Tồnkhohiệntại:208💰Giá:145.00"
-    },
-    {
-      "id": "hist-1795880404493",
-      "time": "22:40 - 28/11/2026",
-      "name": "Capcut Pro TEAM 30D BH 30 ngày",
-      "bot": "taphoathomap_bot",
-      "price": 55000,
-      "costPrice": 45000,
-      "stockAfter": 10,
-      "catKey": "capcut",
-      "msgKey": "✂️CapcutProTEAM30DBH30ngày➕Thêm:5📦Tồnkhohiệntại:5💰Giá:45.000đ"
     }
   ],
   "vidiq": {
