@@ -2406,10 +2406,10 @@
             "updated": "22:30 04/11/2026"
           },
           "taphoathomap_bot": {
-            "stock": 8,
+            "stock": 13,
             "cost_price": 300000,
             "selling_price": 330000,
-            "updated": "01:50 29/11/2026"
+            "updated": "12:13 30/11/2026"
           }
         },
         "needs_review": false,
@@ -2418,7 +2418,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 300000,
-          "stock": 8
+          "stock": 13
         }
       },
       {
@@ -30383,6 +30383,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796015596657",
+      "time": "12:13 - 30/11/2026",
+      "name": "Chatgpt Business Slot (Chính Chủ) 1 THÁNG - BHF",
+      "bot": "taphoathomap_bot",
+      "price": 330000,
+      "costPrice": 300000,
+      "stockAfter": -1,
+      "catKey": "chatgpt",
+      "msgKey": "🤖ChatgptBusinessSlot(ChínhChủ)1THÁNG-BHF➕Thêm:1📦Tồnkhohiệntại:13💰Giá:300.000đ"
+    },
+    {
       "id": "hist-1796014137792",
       "time": "11:48 - 30/11/2026",
       "name": "CAPCUT PRO CÁ NHÂN  30 Ngày BHF",
@@ -31470,17 +31481,6 @@
       "stockAfter": 38,
       "catKey": "elevenlabs",
       "msgKey": "🎙️ElevenLabsRedeem100KCreditBHF➕Thêm:30📦Tồnkhohiệntại:38💰Giá:79.000đ"
-    },
-    {
-      "id": "hist-1795885981006",
-      "time": "00:13 - 29/11/2026",
-      "name": "Grok Plus 1 tháng - BH 24H",
-      "bot": "sieuthistore_bot",
-      "price": 100000,
-      "costPrice": 90000,
-      "stockAfter": 24,
-      "catKey": "grok",
-      "msgKey": "⚡GrokPlus1tháng-BH24H💰Giá:90k📦Tồnkho:10tàikhoản📊Đãbán:297tàikhoản💎Môtả:Địnhdạng:"
     }
   ],
   "vidiq": {
