@@ -8423,6 +8423,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796074952992",
+        "name": "API Claude 200$ 1 tháng BHF",
+        "price": 300000,
+        "cost_price": 270000,
+        "stock": 99,
+        "stock_text": "Còn 99",
+        "duration": "1 Tháng",
+        "detail": "⚡ Vibi · Nhà phân phối API All-in-One\n🧠 Claude API dành cho phân tích chuyên sâu, đọc tài liệu dài và làm việc với mã nguồn.\n✳️ Model nổi bật · Opus 5.5, Sonnet 5.5, Haiku 5.5. Có thể đổi model đang khả dụng trong nhóm khi một tuyến bận.\n🎟️ Nhận hàng · Mã đổi thưởng dùng một lần trên tài khoản Vibi của bạn.\n🌐 Website · https://vibi.top\n📣 Kênh thông báo · https://t.me/vibiapi\n📖 Cài đặt · https://api.vibi.top/docs\n📊 Hạn mức · https://api.vibi.top/wallet → Gói dịch vụ để xem hạn còn lại nếu gói có thời hạn.\n💬 Hỗ trợ · Bấm Hỗ trợ trong bot và gửi mã đơn.\n✏️",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 99,
+            "cost_price": 270000,
+            "selling_price": 300000,
+            "updated": "04:42 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 270000,
+          "stock": 99
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30901,6 +30927,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796074952993",
+      "time": "04:42 - 01/12/2026",
+      "name": "API Claude 200$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 300000,
+      "costPrice": 270000,
+      "stockAfter": 99,
+      "catKey": "claude",
+      "msgKey": "🧠APIClaude200$1thángBHF➕Thêm:200📦Tồnkhohiệntại:99💰Giá:270.000đ"
+    },
+    {
       "id": "hist-1796074818178",
       "time": "04:40 - 01/12/2026",
       "name": "API Codex Astra 10$ 1 tháng BHF",
@@ -31988,17 +32025,6 @@
       "stockAfter": 129,
       "catKey": "capcut",
       "msgKey": "✂️CAPCUTPRO30DBHF➕Thêm:1📦Tồnkhohiệntại:1💰Giá:65.000đ"
-    },
-    {
-      "id": "hist-1796050045778",
-      "time": "21:47 - 30/11/2026",
-      "name": "CAPCUT PRO 30D BHF",
-      "bot": "sieuthistore_bot",
-      "price": 75000,
-      "costPrice": 65000,
-      "stockAfter": 128,
-      "catKey": "capcut",
-      "msgKey": "✂️CAPCUTPRO30DBHF➕Thêm:4📦Tồnkhohiệntại:0💰Giá:65.000đ"
     }
   ],
   "vidiq": {
