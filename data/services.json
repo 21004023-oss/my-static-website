@@ -6927,9 +6927,9 @@
         "id": "p-1795541707249",
         "name": "Code Chatgpt Go 3 tháng BH 24H",
         "price": 130000,
-        "cost_price": 110000,
-        "stock": 15,
-        "stock_text": "Còn 15",
+        "cost_price": 80000,
+        "stock": 30,
+        "stock_text": "Còn 30",
         "duration": "3 Tháng",
         "detail": "Code ip việt dán ra pay là dùng bảo hành active code 24h\nChỉ bảo hành active code, không bảo hành pay\n✏️",
         "sources": {
@@ -6938,14 +6938,20 @@
             "cost_price": 110000,
             "selling_price": 130000,
             "updated": "11:47 30/11/2026"
+          },
+          "piggyai99_bot": {
+            "stock": 15,
+            "cost_price": 80000,
+            "selling_price": 90000,
+            "updated": "11:47 30/11/2026"
           }
         },
         "cheapest_source": {
-          "bot": "@sieuthistore_bot",
-          "cost_price": 110000,
+          "bot": "@piggyai99_bot",
+          "cost_price": 80000,
           "stock": 15
         },
-        "import_note": "Nhập: @sieuthistore_bot",
+        "import_note": "Nhập: @piggyai99_bot",
         "hidden": false,
         "needs_review": false
       },
@@ -30377,6 +30383,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796014041041",
+      "time": "11:47 - 30/11/2026",
+      "name": "Code Chatgpt Go 3 tháng BH 24H",
+      "bot": "piggyai99_bot",
+      "price": 90000,
+      "costPrice": 80000,
+      "stockAfter": 30,
+      "catKey": "chatgpt",
+      "msgKey": "🤖CodeChatgptGo3thángBH24H➕Thêm:1📦Tồnkhohiệntại:15💰Giá:80.000đ"
+    },
+    {
       "id": "hist-1796014032507",
       "time": "11:47 - 30/11/2026",
       "name": "Code Chatgpt Go 3 tháng BH 24H",
@@ -31464,17 +31481,6 @@
       "stockAfter": 24,
       "catKey": "grok",
       "msgKey": "⚡GrokPlus1tháng-BH24H➕Thêm:5📦Tồnkhohiệntại:10💰Giá:90.000đ"
-    },
-    {
-      "id": "hist-1795885967344",
-      "time": "00:12 - 29/11/2026",
-      "name": "⚡️ Grok Plus 1 tháng - BH 24H",
-      "bot": "piggyai99_bot",
-      "price": 105000,
-      "costPrice": 95000,
-      "stockAfter": 14,
-      "catKey": "grok",
-      "msgKey": "⚡⚡️GrokPlus1tháng-BH24H➕Thêm:5📦Tồnkhohiệntại:10💰Giá:95.000đ"
     }
   ],
   "vidiq": {
