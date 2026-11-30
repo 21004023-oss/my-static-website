@@ -3904,17 +3904,17 @@
         "id": "api-codex-10m-2d",
         "name": "10M Credit API Codex 2 Ngày BHF",
         "price": 999000,
-        "stock": 277,
-        "stock_text": "Còn 277",
+        "stock": 2307,
+        "stock_text": "Còn 2307",
         "duration": "1 Tháng",
         "source": "Teamsoclo",
         "detail": "Base URL : https://gpt.teamsoclo.site/v1\nModel : gpt-5.6-sol, gpt-6-sol, gpt-6.1-sol, gpt-6-luna\nHDSD: https://docs.teamsoclo.site/\nVideo: https://tinyurl.com/teamsoclovid\nTrang kiểm tra KEY : https://gpt.teamsoclo.site/check\nĐổi CDK thành Key tại: https://redeem.teamsoclo.site/\nKênh thông báo: https://t.me/teamsoclo\nChế độ bảo hành hoàn tiền trong trường hợp lỗi key ko sài được :\n- Điều kiện : còn trong thời hạn bảo hành\n- Hình thức : Hoàn tiền theo số lượng token khách chưa sử dụng\n✏️",
-        "cost_price": 499000,
-        "import_note": "Nhập: @taphoathomap_bot",
+        "cost_price": 140000,
+        "import_note": "Nhập: @piggyai99_bot",
         "cheapest_source": {
-          "bot": "@taphoathomap_bot",
-          "cost_price": 499000,
-          "stock": 277
+          "bot": "@piggyai99_bot",
+          "cost_price": 140000,
+          "stock": 2030
         },
         "sources": {
           "taphoathomap_bot": {
@@ -3922,6 +3922,12 @@
             "cost_price": 499000,
             "selling_price": 549000,
             "updated": "07:15 31/10/2026"
+          },
+          "piggyai99_bot": {
+            "stock": 2030,
+            "cost_price": 140000,
+            "selling_price": 160000,
+            "updated": "13:00 30/11/2026"
           }
         },
         "hidden": false,
@@ -30435,6 +30441,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796018449074",
+      "time": "13:00 - 30/11/2026",
+      "name": "200M Credit API Codex 5 Ngày - BHF",
+      "bot": "piggyai99_bot",
+      "price": 160000,
+      "costPrice": 140000,
+      "stockAfter": 2307,
+      "catKey": "chatgpt",
+      "msgKey": "⭐200MCreditAPICodex5Ngày-BHF➕Thêm:1000📦Tồnkhohiệntại:2030💰Giá:140.000đ"
+    },
+    {
       "id": "hist-1796018442970",
       "time": "13:00 - 30/11/2026",
       "name": "VIP 3.200M Credit API Codex 5 Ngày - BHF",
@@ -31522,17 +31539,6 @@
       "stockAfter": 15,
       "catKey": "zoom",
       "msgKey": "⭐ZOOMPRO28NGÀYBẢOHÀNHFULL➕Thêm:5📦Tồnkhohiệntại:6💰Giá:45.000đ"
-    },
-    {
-      "id": "hist-1795889488598",
-      "time": "01:11 - 29/11/2026",
-      "name": "Dreamina Basic 4k7 credit 1th BH 3D",
-      "bot": "piggyai99_bot",
-      "price": 160000,
-      "costPrice": 140000,
-      "stockAfter": 3,
-      "catKey": "khac",
-      "msgKey": "⭐DreaminaBasic4k7credit1thBH3D➕Thêm:4📦Tồnkhohiệntại:3💰Giá:140.000đ"
     }
   ],
   "vidiq": {
