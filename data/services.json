@@ -17227,6 +17227,32 @@
         "import_note": "Nhập: @khommo_market_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796035292518",
+        "name": "MUSE AI 1B TOKEN [BH 2H]",
+        "price": 10500,
+        "cost_price": 500,
+        "stock": 4686,
+        "stock_text": "Còn 4686",
+        "duration": "1 Tháng",
+        "detail": "Định dạng: Mail | Pass | 2FA\nKhông bảo hành  tự ý đổi mật khẩu, email, tắt 2FA\n- Hàng gmail nên độ ổn định cao . Trâu bò nhé cả nhà\nHướng dẫn đăng nhập : https://youtu.be/3YaZz95GUFo\nƯu đãi theo số lượng:\n• Mua từ 50 sản phẩm: 450đ/1 (giảm 10%)\nSupport : @khommovn\n✏️ Nhập số lượng muốn mua (1–4671):",
+        "sources": {
+          "khommo_market_bot": {
+            "stock": 4686,
+            "cost_price": 500,
+            "selling_price": 10500,
+            "updated": "17:41 30/11/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@khommo_market_bot",
+          "cost_price": 500,
+          "stock": 4686
+        },
+        "import_note": "Nhập: @khommo_market_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30603,6 +30629,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796035292518",
+      "time": "17:41 - 30/11/2026",
+      "name": "MUSE AI 1B TOKEN [BH 2H]",
+      "bot": "khommo_market_bot",
+      "price": 10500,
+      "costPrice": 500,
+      "stockAfter": 4686,
+      "catKey": "muse-ai",
+      "msgKey": "MUSEAI1BTOKEN[BH2H]💲Giá:500VND(~$0.0192)Ưuđãitheosốlượng:•Muatừ50sảnphẩm:450VND("
+    },
+    {
       "id": "hist-1796035070767",
       "time": "17:37 - 30/11/2026",
       "name": "Link Gemini Plus 12TH KBH",
@@ -31690,17 +31727,6 @@
       "stockAfter": 409,
       "catKey": "chatgpt",
       "msgKey": "🤖CHATGPTPLUS1THÁNGBẢOHÀNHFULL➕Thêm:50📦Tồnkhohiệntại:79💰Giá:120.000đ"
-    },
-    {
-      "id": "hist-1796023632159",
-      "time": "14:27 - 30/11/2026",
-      "name": "CHAT GPT PLUS 1 THÁNG BẢO HÀNH FULL",
-      "bot": "ntnshopre_bot",
-      "price": 140000,
-      "costPrice": 120000,
-      "stockAfter": 361,
-      "catKey": "chatgpt",
-      "msgKey": "🤖CHATGPTPLUS1THÁNGBẢOHÀNHFULL➕Thêm:30📦Tồnkhohiệntại:31💰Giá:120.000đ"
     }
   ],
   "vidiq": {
