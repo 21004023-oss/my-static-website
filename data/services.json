@@ -17149,6 +17149,32 @@
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796031473728",
+        "name": "Muse AI",
+        "price": 10500,
+        "cost_price": 500,
+        "stock": 4727,
+        "stock_text": "Còn 4727",
+        "duration": "1 Tháng",
+        "detail": "Gói Muse AI bảo hành uy tín.",
+        "sources": {
+          "khommo_market_bot": {
+            "stock": 4727,
+            "cost_price": 500,
+            "selling_price": 10500,
+            "updated": "16:37 30/11/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@khommo_market_bot",
+          "cost_price": 500,
+          "stock": 4727
+        },
+        "import_note": "Nhập: @khommo_market_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30499,6 +30525,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796031473728",
+      "time": "16:37 - 30/11/2026",
+      "name": "Muse AI",
+      "bot": "khommo_market_bot",
+      "price": 10500,
+      "costPrice": 500,
+      "stockAfter": 4727,
+      "catKey": "muse-ai",
+      "msgKey": "📦MuseAIMUSEAI1BTOKEN[KBH]💲Giá:500VND(~$0.0192)📦Tồnkhohiệntại:4727MUSEAI2BTOKEN[B"
+    },
+    {
       "id": "hist-1796030862127",
       "time": "16:27 - 30/11/2026",
       "name": "Link Gemini Plus 12TH KBH",
@@ -31586,17 +31623,6 @@
       "stockAfter": 345,
       "catKey": "chatgpt",
       "msgKey": "🤖CHATGPTPLUS1THÁNGBẢOHÀNHFULL💰Giá:120k📦Tồnkho:15tàikhoản📊Đãbán:4.652tàikhoản💎Môt"
-    },
-    {
-      "id": "hist-1796021695583",
-      "time": "13:54 - 30/11/2026",
-      "name": "CHAT GPT PLUS 1 THÁNG BẢO HÀNH FULL",
-      "bot": "ntnshopre_bot",
-      "price": 140000,
-      "costPrice": 120000,
-      "stockAfter": 345,
-      "catKey": "chatgpt",
-      "msgKey": "🤖CHATGPTPLUS1THÁNGBẢOHÀNHFULL➕Thêm:15📦Tồnkhohiệntại:15💰Giá:120.000đ"
     }
   ],
   "vidiq": {
