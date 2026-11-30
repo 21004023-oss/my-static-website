@@ -30158,16 +30158,16 @@
         "name": "Slot] Ultra 20x | 5K Credit | 1 Tháng | KBH",
         "price": 200000,
         "cost_price": 100000,
-        "stock": 9,
-        "stock_text": "Còn 9",
+        "stock": 11,
+        "stock_text": "Còn 11",
         "duration": "1 Tháng",
         "detail": "Gói Slot] Ultra 20x | 5K Credit | 1 Tháng | KBH bảo hành uy tín.",
         "sources": {
           "khommo_market_bot": {
-            "stock": 8,
+            "stock": 10,
             "cost_price": 100000,
             "selling_price": 110000,
-            "updated": "22:18 28/11/2026"
+            "updated": "10:12 30/11/2026"
           },
           "sieuthistore_bot": {
             "stock": 1,
@@ -30179,7 +30179,7 @@
         "cheapest_source": {
           "bot": "@khommo_market_bot",
           "cost_price": 100000,
-          "stock": 8
+          "stock": 10
         },
         "import_note": "Nhập: @khommo_market_bot",
         "hidden": false,
@@ -30318,6 +30318,17 @@
     ]
   },
   "_history": [
+    {
+      "id": "hist-1796008359472",
+      "time": "10:12 - 30/11/2026",
+      "name": "Slot] Ultra 20x | 5K Credit | 1 Tháng | KBH",
+      "bot": "khommo_market_bot",
+      "price": 110000,
+      "costPrice": 100000,
+      "stockAfter": 11,
+      "catKey": "khac",
+      "msgKey": "[Slot]Ultra20x|5KCredit|1Tháng|KBH💲Giá:100.000VND(~$3.8462)➕Thêm:10📦Tồnkhohiệntạ"
+    },
     {
       "id": "hist-1796008353073",
       "time": "10:12 - 30/11/2026",
@@ -31406,17 +31417,6 @@
       "stockAfter": 1798,
       "catKey": "muse-ai",
       "msgKey": "⭐MuseAi1BTokenKBH<3➕Thêm:899📦Tồnkhohiệntại:899💰Giá:20.000đ"
-    },
-    {
-      "id": "hist-1795879142452",
-      "time": "22:19 - 28/11/2026",
-      "name": "ChatGPT Go 1 Tháng BH 28 Ngày",
-      "bot": "sieuthistore_bot",
-      "price": 110000,
-      "costPrice": 100000,
-      "stockAfter": 2,
-      "catKey": "chatgpt",
-      "msgKey": "🤖ChatGPTGo1ThángBH28Ngày➕Thêm:10📦Tồnkhohiệntại:1💰Giá:100.000đ"
     }
   ],
   "vidiq": {
