@@ -21265,16 +21265,16 @@
         "id": "p-1792003618063",
         "name": "NordVPN 3 Ngày BHF",
         "price": 35000,
-        "stock": 22,
-        "stock_text": "Còn 22",
+        "stock": 18,
+        "stock_text": "Còn 18",
         "duration": "3 Ngày",
         "detail": "Định dạng: Email|Pass\n✏️",
         "sources": {
           "taphoathomap_bot": {
-            "stock": 11,
+            "stock": 7,
             "cost_price": 15000,
             "selling_price": 25000,
-            "updated": "03:16 01/12/2026"
+            "updated": "05:59 01/12/2026"
           },
           "sieuthistore_bot": {
             "stock": 11,
@@ -21287,7 +21287,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 15000,
-          "stock": 11
+          "stock": 7
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -31016,6 +31016,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796079570324",
+      "time": "05:59 - 01/12/2026",
+      "name": "NordVPN 3 Ngày BHF",
+      "bot": "taphoathomap_bot",
+      "price": 25000,
+      "costPrice": 15000,
+      "stockAfter": 18,
+      "catKey": "nordvpn",
+      "msgKey": "🛡️NordVPN3NgàyBHF➕Thêm:8📦Tồnkhohiệntại:7💰Giá:15.000đ"
+    },
+    {
       "id": "hist-1796079433639",
       "time": "05:57 - 01/12/2026",
       "name": "MUSE.AI -2 TỶ TOKEN (KBH)",
@@ -32103,17 +32114,6 @@
       "stockAfter": 3,
       "catKey": "higgsfield",
       "msgKey": "🎬HiggsfieldUltra3kCredit1tháng(BH24H)➕Thêm:3📦Tồnkhohiệntại:3💰Giá:1.400.000đ"
-    },
-    {
-      "id": "hist-1796054583308",
-      "time": "23:03 - 30/11/2026",
-      "name": "Chatgpt Plus 1 Tháng GG Pay  Acc Cấp - Bảo hành 24H",
-      "bot": "khommo_market_bot",
-      "price": 100000,
-      "costPrice": 90000,
-      "stockAfter": 30,
-      "catKey": "chatgpt",
-      "msgKey": "ChatgptPlus1ThángGGPayAccCấp-Bảohành24H💲Giá:90.000VND(~$3.4615)Ưuđãitheosốlượng:"
     }
   ],
   "vidiq": {
