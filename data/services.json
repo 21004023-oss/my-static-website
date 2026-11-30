@@ -8241,6 +8241,32 @@
         "import_note": "Nhập: @piggyai99_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796071047072",
+        "name": "API Claude 300$ 1 tháng BHF",
+        "price": 540000,
+        "cost_price": 490000,
+        "stock": 300,
+        "stock_text": "Còn 300",
+        "duration": "1 Tháng",
+        "detail": "⚡ Vibi · Nhà phân phối API All-in-One\n🧠 Claude API dành cho phân tích chuyên sâu, đọc tài liệu dài và làm việc với mã nguồn.\n✳️ Model nổi bật · Opus 5.5, Sonnet 5.5, Haiku 5.5. Có thể đổi model đang khả dụng trong nhóm khi một tuyến bận.\n🎟️ Nhận hàng · Mã đổi thưởng dùng một lần trên tài khoản Vibi của bạn.\n🌐 Website · https://vibi.top\n📣 Kênh thông báo · https://t.me/vibiapi\n📖 Cài đặt · https://api.vibi.top/docs\n📊 Hạn mức · https://api.vibi.top/wallet → Gói dịch vụ để xem hạn còn lại nếu gói có thời hạn.\n💬 Hỗ trợ · Bấm Hỗ trợ trong bot và gửi mã đơn.\n✏️",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 300,
+            "cost_price": 490000,
+            "selling_price": 540000,
+            "updated": "03:37 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 490000,
+          "stock": 300
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30713,6 +30739,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796071047072",
+      "time": "03:37 - 01/12/2026",
+      "name": "API Claude 300$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 540000,
+      "costPrice": 490000,
+      "stockAfter": 300,
+      "catKey": "claude",
+      "msgKey": "🧠APIClaude300$1thángBHF➕Thêm:300📦Tồnkhohiệntại:300💰Giá:490.000đ"
+    },
+    {
       "id": "hist-1796070100753",
       "time": "03:21 - 01/12/2026",
       "name": "Hotspot Shield VPN 7 Ngày BHF",
@@ -31800,17 +31837,6 @@
       "stockAfter": 325,
       "catKey": "chatgpt",
       "msgKey": "🤖CHATGPTPLUS1THÁNGBẢOHÀNHFULL➕Thêm:8📦Tồnkhohiệntại:107💰Giá:120.000đ"
-    },
-    {
-      "id": "hist-1796045816875",
-      "time": "20:36 - 30/11/2026",
-      "name": "Wink Vip 30D BHF",
-      "bot": "taphoathomap_bot",
-      "price": 80000,
-      "costPrice": 70000,
-      "stockAfter": 34,
-      "catKey": "wink",
-      "msgKey": "⭐WinkVip30DBHF➕Thêm:18📦Tồnkhohiệntại:17💰Giá:70.000đ"
     }
   ],
   "vidiq": {
