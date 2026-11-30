@@ -12348,8 +12348,8 @@
         "name": "Grok Plus 30 ngày bh 24h",
         "price": 130000,
         "cost_price": 90000,
-        "stock": 24,
-        "stock_text": "Còn 24",
+        "stock": 53,
+        "stock_text": "Còn 53",
         "duration": "1 Tháng",
         "detail": "Định dạng: Email | pass\nDATE ĐỦ 25-30 NGÀY\n🤖 Đặc quyền AI: Grok Chat, Voice, Imagine (tạo ảnh), Build, hỗ trợ Grok ...\n🔒 Riêng tư 100%: Tài khoản riêng, bảo mật toàn bộ prompt và dữ liệu.\n⚡️ Bàn giao: Kích hoạt nhanh, bảo hành 1 đổi 1 trọn thời gian 24h (Lưu ý: Không bảo hành login Cursor).\n⚠️ Lưu ý quan trọng khi sử dụng:\n• CHỈ ĐƯỢC THAY ĐỔI MẬT KHẨU (Password).\n• Tất cả mọi thông tin khác PHẢI GIỮ NGUYÊN (không đổi mail, username, liên kết X...) để tránh ảnh hưởng tới tài khoản.\n• Khuyến nghị: Nên giữ nguyên mặc định mọi thứ để tài khoản hoạt động ổn định và tốt nhất.\n• Hỗ trợ xử lý nếu gặp lỗi tạo ảnh, video phong cảnh (nhắn tin trực tiếp Admin).\n✏️",
         "sources": {
@@ -12366,16 +12366,16 @@
             "updated": "00:12 29/11/2026"
           },
           "sieuthistore_bot": {
-            "stock": 10,
+            "stock": 39,
             "cost_price": 90000,
             "selling_price": 100000,
-            "updated": "00:13 29/11/2026"
+            "updated": "10:11 30/11/2026"
           }
         },
         "cheapest_source": {
           "bot": "@sieuthistore_bot",
           "cost_price": 90000,
-          "stock": 10
+          "stock": 39
         },
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
@@ -30319,6 +30319,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796008308509",
+      "time": "10:11 - 30/11/2026",
+      "name": "Grok Plus 1 tháng - BH 24H",
+      "bot": "sieuthistore_bot",
+      "price": 100000,
+      "costPrice": 90000,
+      "stockAfter": 53,
+      "catKey": "grok",
+      "msgKey": "⚡GrokPlus1tháng-BH24H➕Thêm:31📦Tồnkhohiệntại:39💰Giá:90.000đ"
+    },
+    {
       "id": "hist-1796008301991",
       "time": "10:11 - 30/11/2026",
       "name": "Youku Vip 30 ngày BHF",
@@ -31406,17 +31417,6 @@
       "stockAfter": 524,
       "catKey": "gmail",
       "msgKey": "📧GmailRandom200X~2025Có2FA➕Thêm:22📦Tồnkhohiệntại:22💰Giá:35.000đ"
-    },
-    {
-      "id": "hist-1795879079208",
-      "time": "22:17 - 28/11/2026",
-      "name": "Gmail random new",
-      "bot": "sieuthistore_bot",
-      "price": 35000,
-      "costPrice": 25000,
-      "stockAfter": 36,
-      "catKey": "gmail",
-      "msgKey": "📧Gmailrandomnew➕Thêm:6📦Tồnkhohiệntại:6💰Giá:25.000đ"
     }
   ],
   "vidiq": {
