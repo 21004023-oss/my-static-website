@@ -22020,16 +22020,16 @@
         "name": "VPN HMA log IOS/android/PC 1 tháng",
         "price": 45000,
         "cost_price": 30000,
-        "stock": 46,
-        "stock_text": "Còn 46",
+        "stock": 60,
+        "stock_text": "Còn 60",
         "duration": "1 Tháng",
         "detail": "mail|pass|key\n✏️",
         "sources": {
           "taphoathomap_bot": {
-            "stock": 16,
+            "stock": 30,
             "cost_price": 30000,
             "selling_price": 40000,
-            "updated": "11:23 30/11/2026"
+            "updated": "21:08 30/11/2026"
           },
           "sieuthistore_bot": {
             "stock": 30,
@@ -22041,7 +22041,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 30000,
-          "stock": 16
+          "stock": 30
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -30687,6 +30687,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796047682221",
+      "time": "21:08 - 30/11/2026",
+      "name": "VPN HMA log IOS/android/PC 1 tháng",
+      "bot": "taphoathomap_bot",
+      "price": 40000,
+      "costPrice": 30000,
+      "stockAfter": 60,
+      "catKey": "hma-vpn",
+      "msgKey": "⭐VPNHMAlogIOS/android/PC1tháng➕Thêm:30📦Tồnkhohiệntại:30💰Giá:30.000đ"
+    },
+    {
       "id": "hist-1796047674573",
       "time": "21:07 - 30/11/2026",
       "name": "VPN HMA log IOS/android/PC 1 tháng",
@@ -31774,17 +31785,6 @@
       "stockAfter": 43,
       "catKey": "grok",
       "msgKey": "⚡GrokPlus1tháng-BH24H💰Giá:90k📦Tồnkho:29tàikhoản📊Đãbán:335tàikhoản💎Môtả:Địnhdạng:"
-    },
-    {
-      "id": "hist-1796027333144",
-      "time": "15:28 - 30/11/2026",
-      "name": "Grok Plus 1 tháng - BH 24H",
-      "bot": "sieuthistore_bot",
-      "price": 100000,
-      "costPrice": 90000,
-      "stockAfter": 43,
-      "catKey": "grok",
-      "msgKey": "⚡GrokPlus1tháng-BH24H➕Thêm:3📦Tồnkhohiệntại:29💰Giá:90.000đ"
     }
   ],
   "vidiq": {
