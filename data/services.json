@@ -23941,16 +23941,16 @@
         "name": "Gmail random new",
         "price": 35000,
         "cost_price": 22000,
-        "stock": 36,
-        "stock_text": "Còn 36",
+        "stock": 50,
+        "stock_text": "Còn 50",
         "duration": "1 Tháng",
-        "detail": "Định dạng username|pass Khách lấy mail về vui lòng tự bảo mật tài khoản của mình để tránh những phát sinh không cần thiết Bảo hành 24h login hết bảo hành\n✏️",
+        "detail": "Định dạng username|pass\nKhách lấy mail về vui lòng tự bảo mật tài khoản của mình để tránh những phát sinh không cần thiết\nBảo hành 24h login hết bảo hành\n✏️",
         "sources": {
           "sieuthistore_bot": {
-            "stock": 6,
+            "stock": 20,
             "cost_price": 25000,
             "selling_price": 35000,
-            "updated": "22:17 28/11/2026"
+            "updated": "15:08 30/11/2026"
           },
           "taphoathomap_bot": {
             "stock": 11,
@@ -30499,6 +30499,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796026080080",
+      "time": "15:08 - 30/11/2026",
+      "name": "Gmail random new",
+      "bot": "sieuthistore_bot",
+      "price": 35000,
+      "costPrice": 25000,
+      "stockAfter": 50,
+      "catKey": "gmail",
+      "msgKey": "📧Gmailrandomnew➕Thêm:18📦Tồnkhohiệntại:20💰Giá:25.000đ"
+    },
+    {
       "id": "hist-1796025686930",
       "time": "15:01 - 30/11/2026",
       "name": "CAPCUT PRO CÁ NHÂN  30 Ngày BHF",
@@ -31586,17 +31597,6 @@
       "stockAfter": 337,
       "catKey": "chatgpt",
       "msgKey": "🤖CHATGPTPLUS1THÁNGBẢOHÀNHFULL➕Thêm:7📦Tồnkhohiệntại:7💰Giá:120.000đ"
-    },
-    {
-      "id": "hist-1796018449074",
-      "time": "13:00 - 30/11/2026",
-      "name": "200M Credit API Codex 5 Ngày - BHF",
-      "bot": "piggyai99_bot",
-      "price": 160000,
-      "costPrice": 140000,
-      "stockAfter": 2307,
-      "catKey": "chatgpt",
-      "msgKey": "⭐200MCreditAPICodex5Ngày-BHF➕Thêm:1000📦Tồnkhohiệntại:2030💰Giá:140.000đ"
     }
   ],
   "vidiq": {
