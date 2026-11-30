@@ -20261,8 +20261,8 @@
         "id": "p-1791925999209",
         "name": "Meitu Vip+ 30D BHF",
         "price": 90000,
-        "stock": 59,
-        "stock_text": "Còn 59",
+        "stock": 39,
+        "stock_text": "Còn 39",
         "duration": "1 Tháng",
         "detail": "Mở khóa full kho Filter VIP, công cụ AI, xóa vật thể, xuất file HD/4K không logo.\nLưu ý:\n- Đăng nhập ngay sau khi nhận tài khoản bằng SĐT và mật khẩu (nhớ đổi mã vùng mặc định +86/+852 sang đúng mã vùng shop gửi; nếu lỗi mật khẩu hãy xóa khoảng trắng và nhập tay). Quá hạn sẽ không thể đăng nhập.\n-Mỗi tài khoản chỉ đăng nhập 01 lần trên 01 thiết bị cố định — tuyệt đối không đổi thiết bị hay đăng nhập lại nhiều lần, nếu vi phạm sẽ mất quyền sử dụng và không hỗ trợ bảo hành.\n✏️",
         "cost_price": 59000,
@@ -20270,14 +20270,14 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 59000,
-          "stock": 41
+          "stock": 21
         },
         "sources": {
           "taphoathomap_bot": {
-            "stock": 41,
+            "stock": 21,
             "cost_price": 59000,
             "selling_price": 69000,
-            "updated": "22:09 28/11/2026"
+            "updated": "17:09 30/11/2026"
           },
           "piggyai99_bot": {
             "stock": 18,
@@ -30525,6 +30525,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796033348922",
+      "time": "17:09 - 30/11/2026",
+      "name": "Meitu Vip+ 30D BHF",
+      "bot": "taphoathomap_bot",
+      "price": 69000,
+      "costPrice": 59000,
+      "stockAfter": 39,
+      "catKey": "meitu",
+      "msgKey": "✨MeituVip+30DBHF➕Thêm:21📦Tồnkhohiệntại:21💰Giá:59.000đ"
+    },
+    {
       "id": "hist-1796033309386",
       "time": "17:08 - 30/11/2026",
       "name": "Meitu Vip+ 1 Tháng BHF",
@@ -31612,17 +31623,6 @@
       "stockAfter": 5,
       "catKey": "spotify",
       "msgKey": "SpotifyPremium3Tháng(BH15Ngày)💲Giá:30.000VND(~$1.1538)📦Tồnkhohiệntại:5"
-    },
-    {
-      "id": "hist-1796021761942",
-      "time": "13:56 - 30/11/2026",
-      "name": "Capcut Pro Team 7 Ngày (650 Credit)",
-      "bot": "khommo_market_bot",
-      "price": 20000,
-      "costPrice": 10000,
-      "stockAfter": 15,
-      "catKey": "capcut",
-      "msgKey": "CapcutProTeam7Ngày(650Credit)💲Giá:10.000VND(~$0.3846)➕Thêm:13📦Tồnkhohiệntại:15"
     }
   ],
   "vidiq": {
