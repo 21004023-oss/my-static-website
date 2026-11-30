@@ -22776,16 +22776,16 @@
         "id": "p-1792268578812",
         "name": "Microsoft 365 Admin Family 1 Tháng BHF",
         "price": 40000,
-        "stock": 8,
-        "stock_text": "Còn 8",
+        "stock": 2,
+        "stock_text": "Còn 2",
         "duration": "1 Tháng",
         "detail": "Office 365 Admin Family 1 Tháng, có thể add thêm được 5 thành viên vào Family\n・ĐỊnh dạng: Email|Pass|Token|Email khôi phục\n・Web mail khôi phục: https://fviainboxes.com\n✏️",
         "sources": {
           "taphoathomap_bot": {
-            "stock": 8,
+            "stock": 2,
             "cost_price": 30000,
             "selling_price": 40000,
-            "updated": "15:58 22/11/2026"
+            "updated": "22:41 30/11/2026"
           }
         },
         "hidden": false,
@@ -22793,7 +22793,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 30000,
-          "stock": 8
+          "stock": 2
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "needs_review": false
@@ -30687,6 +30687,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796053290056",
+      "time": "22:41 - 30/11/2026",
+      "name": "Microsoft 365 Admin Family 1 Tháng BHF",
+      "bot": "taphoathomap_bot",
+      "price": 40000,
+      "costPrice": 30000,
+      "stockAfter": 2,
+      "catKey": "microsoft",
+      "msgKey": "⭐Microsoft365AdminFamily1ThángBHF➕Thêm:2📦Tồnkhohiệntại:2💰Giá:30.000đ"
+    },
+    {
       "id": "hist-1796053283228",
       "time": "22:41 - 30/11/2026",
       "name": "Admin Microsoft 365 Family 1 Tháng BHF",
@@ -31774,17 +31785,6 @@
       "stockAfter": 11,
       "catKey": "spotify",
       "msgKey": "SpotifyPremium3Tháng(BH15Ngày)💲Giá:30.000VND(~$1.1538)➕Thêm:7📦Tồnkhohiệntại:11"
-    },
-    {
-      "id": "hist-1796032312146",
-      "time": "16:51 - 30/11/2026",
-      "name": "Spotify Premium 3 Tháng ( BH 15 Ngày)",
-      "bot": "khommo_market_bot",
-      "price": 40000,
-      "costPrice": 30000,
-      "stockAfter": 11,
-      "catKey": "spotify",
-      "msgKey": "🛍️SpotifyPremium3Tháng(BH15Ngày)💲Giá:30.000VND💚Tồnkho:11tàikhoản📊Đãbán:94tàikhoả"
     }
   ],
   "vidiq": {
