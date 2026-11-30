@@ -17801,6 +17801,32 @@
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796017294318",
+        "name": "SUNO PREMIER 30D BH 4D",
+        "price": 500000,
+        "cost_price": 450000,
+        "stock": 2,
+        "stock_text": "Còn 2",
+        "duration": "1 Tháng",
+        "detail": "Login Microsoft\nbảo hành gói 4 ngày\n✏️",
+        "sources": {
+          "piggyai99_bot": {
+            "stock": 2,
+            "cost_price": 450000,
+            "selling_price": 500000,
+            "updated": "12:41 30/11/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@piggyai99_bot",
+          "cost_price": 450000,
+          "stock": 2
+        },
+        "import_note": "Nhập: @piggyai99_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30409,6 +30435,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796017294318",
+      "time": "12:41 - 30/11/2026",
+      "name": "SUNO PREMIER 30D BH 4D",
+      "bot": "piggyai99_bot",
+      "price": 500000,
+      "costPrice": 450000,
+      "stockAfter": 2,
+      "catKey": "suno",
+      "msgKey": "🎵SUNOPREMIER30DBH4D➕Thêm:2📦Tồnkhohiệntại:2💰Giá:450.000đ"
+    },
+    {
       "id": "hist-1796016586143",
       "time": "12:29 - 30/11/2026",
       "name": "[Slot] Netflix 4K Premium 1 tháng Bảo hành full",
@@ -31496,17 +31533,6 @@
       "stockAfter": 138,
       "catKey": "netflix",
       "msgKey": "🎬NetFlix4KPremiumslot30ngày-Bảohànhfull➕Thêm:1📦Tồnkhohiệntại:3💰Giá:74.000đ"
-    },
-    {
-      "id": "hist-1795886913971",
-      "time": "00:28 - 29/11/2026",
-      "name": "KING STAND 700-850 credit 1 TH - BH 1 ngày",
-      "bot": "taphoathomap_bot",
-      "price": 130000,
-      "costPrice": 110000,
-      "stockAfter": 11,
-      "catKey": "khac",
-      "msgKey": "🎬KINGSTAND700-850credit1TH-BH1ngày➕Thêm:5📦Tồnkhohiệntại:11💰Giá:110.000đ"
     }
   ],
   "vidiq": {
