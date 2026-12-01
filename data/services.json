@@ -2490,10 +2490,10 @@
             "updated": "22:30 04/11/2026"
           },
           "taphoathomap_bot": {
-            "stock": 16,
+            "stock": 19,
             "cost_price": 300000,
             "selling_price": 330000,
-            "updated": "05:20 01/12/2026"
+            "updated": "06:07 02/12/2026"
           }
         },
         "needs_review": false,
@@ -2502,7 +2502,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 300000,
-          "stock": 16
+          "stock": 19
         }
       },
       {
@@ -30927,6 +30927,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796166435964",
+      "time": "06:07 - 02/12/2026",
+      "name": "Chatgpt Business Slot (Chính Chủ) 1 THÁNG - BHF",
+      "bot": "taphoathomap_bot",
+      "price": 330000,
+      "costPrice": 300000,
+      "stockAfter": -1,
+      "catKey": "chatgpt",
+      "msgKey": "🤖ChatgptBusinessSlot(ChínhChủ)1THÁNG-BHF➕Thêm:1📦Tồnkhohiệntại:19💰Giá:300.000đ"
+    },
+    {
       "id": "hist-1796166323541",
       "time": "06:05 - 02/12/2026",
       "name": "[KEY] HMA Android PC 20 30 Ngày BHF",
@@ -32014,17 +32025,6 @@
       "stockAfter": 9,
       "catKey": "zoom",
       "msgKey": "⭐ZOOMPRO28NGÀYBẢOHÀNHFULL➕Thêm:3📦Tồnkhohiệntại:3💰Giá:45.000đ"
-    },
-    {
-      "id": "hist-1796145796375",
-      "time": "00:23 - 02/12/2026",
-      "name": "NordVPN 3 Ngày BHF",
-      "bot": "sieuthistore_bot",
-      "price": 35000,
-      "costPrice": 25000,
-      "stockAfter": 12,
-      "catKey": "nordvpn",
-      "msgKey": "🛡️NordVPN3NgàyBHF💰Giá:25k📦Tồnkho:6tàikhoản📊Đãbán:701tàikhoản💎Môtả:Địnhdạng:Email"
     }
   ],
   "vidiq": {
