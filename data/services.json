@@ -25675,6 +25675,32 @@
         "import_note": "Nhập: @ntnshopre_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796138935406",
+        "name": "Gmail Vip-Hãy đọc mô tả",
+        "price": 47000,
+        "cost_price": 37000,
+        "stock": 632,
+        "stock_text": "Còn 632",
+        "duration": "1 Tháng",
+        "detail": "➕ Thêm: 500\n📦 Tồn kho hiện tại: 632\n💰 Giá: 37.000đ",
+        "sources": {
+          "taphoathomap_bot": {
+            "stock": 632,
+            "cost_price": 37000,
+            "selling_price": 47000,
+            "updated": "22:28 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@taphoathomap_bot",
+          "cost_price": 37000,
+          "stock": 632
+        },
+        "import_note": "Nhập: @taphoathomap_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31146,6 +31172,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796138935406",
+      "time": "22:28 - 01/12/2026",
+      "name": "Gmail Vip-Hãy đọc mô tả",
+      "bot": "taphoathomap_bot",
+      "price": 47000,
+      "costPrice": 37000,
+      "stockAfter": 632,
+      "catKey": "gmail",
+      "msgKey": "📧GmailVip-Hãyđọcmôtả➕Thêm:500📦Tồnkhohiệntại:632💰Giá:37.000đ"
+    },
+    {
       "id": "hist-1796138814678",
       "time": "22:26 - 01/12/2026",
       "name": "CDK Gemini Pro 3 Tháng - BH kích hoạt 24H",
@@ -32233,17 +32270,6 @@
       "stockAfter": 300,
       "catKey": "claude",
       "msgKey": "🧠APIClaude300$1thángBHF➕Thêm:300📦Tồnkhohiệntại:300💰Giá:490.000đ"
-    },
-    {
-      "id": "hist-1796070100753",
-      "time": "03:21 - 01/12/2026",
-      "name": "Hotspot Shield VPN 7 Ngày BHF",
-      "bot": "sieuthistore_bot",
-      "price": 45000,
-      "costPrice": 35000,
-      "stockAfter": 7,
-      "catKey": "khac",
-      "msgKey": "⭐HotspotShieldVPN7NgàyBHF➕Thêm:5📦Tồnkhohiệntại:5💰Giá:35.000đ"
     }
   ],
   "vidiq": {
