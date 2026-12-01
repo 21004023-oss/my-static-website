@@ -1908,6 +1908,32 @@
         "import_note": "Nhập: @ntnshopre_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796135278469",
+        "name": "Youtube",
+        "price": 150000,
+        "cost_price": 130000,
+        "stock": 11,
+        "stock_text": "Còn 11",
+        "duration": "1 Tháng",
+        "detail": "Gói Youtube bảo hành uy tín.",
+        "sources": {
+          "khommo_market_bot": {
+            "stock": 11,
+            "cost_price": 130000,
+            "selling_price": 150000,
+            "updated": "21:27 01/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@khommo_market_bot",
+          "cost_price": 130000,
+          "stock": 11
+        },
+        "import_note": "Nhập: @khommo_market_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31094,6 +31120,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796135278469",
+      "time": "21:27 - 01/12/2026",
+      "name": "Youtube",
+      "bot": "khommo_market_bot",
+      "price": 150000,
+      "costPrice": 130000,
+      "stockAfter": 11,
+      "catKey": "youtube",
+      "msgKey": "📦YoutubeYoutubePremium3Tháng-BảohànhFull💲Giá:130.000VND(~$5)📦Tồnkhohiệntại:11You"
+    },
+    {
       "id": "hist-1796135272443",
       "time": "21:27 - 01/12/2026",
       "name": "Gmail",
@@ -32181,17 +32218,6 @@
       "stockAfter": 14,
       "catKey": "khac",
       "msgKey": "⭐KahootPlusGold7NgàyBHF➕Thêm:7📦Tồnkhohiệntại:7💰Giá:30.000đ"
-    },
-    {
-      "id": "hist-1796063752434",
-      "time": "01:35 - 01/12/2026",
-      "name": "Kahoot Plus Gold 7 Ngày BHF",
-      "bot": "sieuthistore_bot",
-      "price": 55000,
-      "costPrice": 45000,
-      "stockAfter": 13,
-      "catKey": "khac",
-      "msgKey": "⭐KahootPlusGold7NgàyBHF➕Thêm:7📦Tồnkhohiệntại:7💰Giá:45.000đ"
     }
   ],
   "vidiq": {
