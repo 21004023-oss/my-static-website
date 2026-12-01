@@ -21039,16 +21039,16 @@
         "id": "p-1792061006617",
         "name": "Wink VIP 30 ngày BHF",
         "price": 100000,
-        "stock": 17,
-        "stock_text": "Còn 17",
+        "stock": 0,
+        "stock_text": "Hết hàng",
         "duration": "1 Tháng",
         "detail": "Mở khóa full kho công cụ làm đẹp AI, tính năng làm nét video, xóa vật thể nâng cao, hiệu ứng chuyển cảnh VIP, xuất file chất lượng cao không logo\nLưu ý:\n- Tài khoản chỉ dành cho IOS\n- Đăng nhập ngay sau khi nhận tài khoản bằng SĐT và mật khẩu (nhớ đổi mã vùng mặc định +86/+852 sang đúng mã vùng shop gửi; nếu lỗi mật khẩu hãy xóa khoảng trắng và nhập tay). Quá hạn sẽ không thể đăng nhập.\n-Mỗi tài khoản chỉ đăng nhập 01 lần trên 01 thiết bị cố định — tuyệt đối không đổi thiết bị hay đăng nhập lại nhiều lần, nếu vi phạm sẽ mất quyền sử dụng và không hỗ trợ bảo hành.",
         "sources": {
           "sieuthistore_bot": {
-            "stock": 17,
+            "stock": 0,
             "cost_price": 90000,
             "selling_price": 100000,
-            "updated": "20:36 30/11/2026"
+            "updated": "06:32 02/12/2026"
           },
           "taphoathomap_bot": {
             "stock": 0,
@@ -21058,12 +21058,12 @@
           }
         },
         "hidden": false,
-        "cost_price": 90000,
-        "import_note": "Nhập: @sieuthistore_bot",
+        "cost_price": 70000,
+        "import_note": "Nhập: @taphoathomap_bot",
         "cheapest_source": {
-          "bot": "@sieuthistore_bot",
-          "cost_price": 90000,
-          "stock": 17
+          "bot": "@taphoathomap_bot",
+          "cost_price": 70000,
+          "stock": 0
         },
         "needs_review": false
       },
@@ -30953,6 +30953,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796167930000",
+      "time": "06:32 - 02/12/2026",
+      "name": "Wink Vip 30 Ngày BHF",
+      "bot": "sieuthistore_bot",
+      "price": 100000,
+      "costPrice": 90000,
+      "stockAfter": 0,
+      "catKey": "wink",
+      "msgKey": "⭐WinkVip30NgàyBHF➕Thêm:8📦Tồnkhohiệntại:0💰Giá:90.000đ"
+    },
+    {
       "id": "hist-1796167917331",
       "time": "06:31 - 02/12/2026",
       "name": "Wink Vip 30D BHF",
@@ -32040,17 +32051,6 @@
       "stockAfter": 8,
       "catKey": "nordvpn",
       "msgKey": "🛡️NordVPN3NgàyBHF💰Giá:15k📦Tồnkho:4tàikhoản📊Đãbán:703tàikhoản💎Môtả:Địnhdạng:Email"
-    },
-    {
-      "id": "hist-1796146875505",
-      "time": "00:41 - 02/12/2026",
-      "name": "NordVPN 3 Ngày BHF",
-      "bot": "taphoathomap_bot",
-      "price": 25000,
-      "costPrice": 15000,
-      "stockAfter": 8,
-      "catKey": "nordvpn",
-      "msgKey": "🛡️NordVPN3NgàyBHF➕Thêm:6📦Tồnkhohiệntại:4💰Giá:15.000đ"
     }
   ],
   "vidiq": {
