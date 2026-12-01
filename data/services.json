@@ -25171,22 +25171,22 @@
         "name": "Gmail",
         "price": 37500,
         "cost_price": 27500,
-        "stock": 463,
-        "stock_text": "Còn 463",
+        "stock": 225,
+        "stock_text": "Còn 225",
         "duration": "1 Tháng",
         "detail": "Gói Gmail bảo hành uy tín.",
         "sources": {
           "khommo_market_bot": {
-            "stock": 463,
+            "stock": 225,
             "cost_price": 27500,
             "selling_price": 37500,
-            "updated": "18:23 30/11/2026"
+            "updated": "21:27 01/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@khommo_market_bot",
           "cost_price": 27500,
-          "stock": 463
+          "stock": 225
         },
         "import_note": "Nhập: @khommo_market_bot",
         "hidden": false,
@@ -31094,6 +31094,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796135272443",
+      "time": "21:27 - 01/12/2026",
+      "name": "Gmail",
+      "bot": "khommo_market_bot",
+      "price": 37500,
+      "costPrice": 27500,
+      "stockAfter": 225,
+      "catKey": "gmail",
+      "msgKey": "📦GmailGmail6tháng-2FA(khônglogđượchộpthư)-BHlogđầu24h💲Giá:27.500VND(~$1.0577)📦Tồ"
+    },
+    {
       "id": "hist-1796135265303",
       "time": "21:27 - 01/12/2026",
       "name": "Dreamina 22k900 credit 1 th bh 2d",
@@ -32181,17 +32192,6 @@
       "stockAfter": 13,
       "catKey": "khac",
       "msgKey": "⭐KahootPlusGold7NgàyBHF➕Thêm:7📦Tồnkhohiệntại:7💰Giá:45.000đ"
-    },
-    {
-      "id": "hist-1796063307559",
-      "time": "01:28 - 01/12/2026",
-      "name": "(💕LoveV) Capcut Pro cá nhân 3 tháng BHF",
-      "bot": "taphoathomap_bot",
-      "price": 177868,
-      "costPrice": 157868,
-      "stockAfter": 10,
-      "catKey": "capcut",
-      "msgKey": "✂️(💕LoveV)CapcutProcánhân3thángBHF➕Thêm:4📦Tồnkhohiệntại:5💰Giá:157.868đ"
     }
   ],
   "vidiq": {
