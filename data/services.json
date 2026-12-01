@@ -11806,6 +11806,32 @@
           "cost_price": 410000
         },
         "import_note": "🛒 @sieuthistore_bot"
+      },
+      {
+        "id": "p-1796155613425",
+        "name": "Grok + Cursor Premium 14-21 ngày  (BH 24h)",
+        "price": 190000,
+        "cost_price": 170000,
+        "stock": 30,
+        "stock_text": "Còn 30",
+        "duration": "1 Ngày",
+        "detail": "📦 Bàn giao: Mail | Pass (Đổi mail & pass riêng thoải mái).\n🔥 Tính năng Grok Premium:\nDùng model Grok mới nhất, hạn mức cao.\nFull DeepSearch (tìm kiếm sâu), Think (tư duy/code) & dữ liệu Real-time.\nTạo ảnh, tạo video chất lượng cao, ít bị gắt kiểm duyệt.\n🛡️ Bảo hành: 24h kể từ lúc nhận acc (nhớ đăng nhập kiểm tra gói ngay).\n🎬 Tạo Video: Nếu giao diện chưa hiện mục tạo video do Grok đang update, bạn vào thẳng: https://grok.com/imagine/save hoặc tạo trực tiếp tại khung chat..\n✏️",
+        "sources": {
+          "taphoathomap_bot": {
+            "stock": 30,
+            "cost_price": 170000,
+            "selling_price": 190000,
+            "updated": "03:06 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@taphoathomap_bot",
+          "cost_price": 170000,
+          "stock": 30
+        },
+        "import_note": "Nhập: @taphoathomap_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30895,6 +30921,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796155613425",
+      "time": "03:06 - 02/12/2026",
+      "name": "Grok + Cursor Premium 14-21 ngày  (BH 24h)",
+      "bot": "taphoathomap_bot",
+      "price": 190000,
+      "costPrice": 170000,
+      "stockAfter": 30,
+      "catKey": "cursor",
+      "msgKey": "⚡Grok+CursorPremium14-21ngày(BH24h)➕Thêm:14📦Tồnkhohiệntại:30💰Giá:170.000đ"
+    },
+    {
       "id": "hist-1796154997778",
       "time": "02:56 - 02/12/2026",
       "name": "Microsoft 365 Admin Family 1 Tháng BHF",
@@ -31982,17 +32019,6 @@
       "stockAfter": 12,
       "catKey": "capcut",
       "msgKey": "✂️(💕LoveV)CapcutProcánhân6thángBHF💰Giá:231.87k📦Tồnkho:6tàikhoản📊Đãbán:59tàikhoản"
-    },
-    {
-      "id": "hist-1796143857687",
-      "time": "23:50 - 01/12/2026",
-      "name": "⚡️ Grok Plus 3 tháng - BH 24H",
-      "bot": "sieuthistore_bot",
-      "price": 100000,
-      "costPrice": 90000,
-      "stockAfter": 34,
-      "catKey": "grok",
-      "msgKey": "⚡⚡️GrokPlus3tháng-BH24H💰Giá:90k📦Tồnkho:34tàikhoản📊Đãbán:400tàikhoản💎Môtả:Địnhdạn"
     }
   ],
   "vidiq": {
