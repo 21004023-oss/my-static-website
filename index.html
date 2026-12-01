@@ -1718,6 +1718,199 @@
       .cart-fab { left: auto; bottom: 76px; right: 16px; padding: 9px 14px; font-size: 12.5px; }
       .site-footer { padding-bottom: 120px; }
     }
+
+    /* ============================================================ */
+    /* INSTANT SEARCH AUTOCOMPLETE + GỢI Ý TÌM KIẾM + RÚT GỌN 58 MỤC */
+    /* ============================================================ */
+    .search-suggest-box {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: 14px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 18px 42px rgba(15, 23, 42, 0.22);
+      z-index: 200;
+      display: none;
+      max-height: 72vh;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      text-align: left;
+    }
+    .search-suggest-box.open { display: block; }
+    .ss-section {
+      padding: 10px 12px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .ss-section:last-child { border-bottom: none; }
+    .ss-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748b;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .ss-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .ss-chip {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 99px;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .ss-chip:hover {
+      background: var(--primary-light);
+      border-color: var(--primary);
+      color: var(--primary-dark);
+    }
+    .ss-brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 9px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background 0.12s ease;
+    }
+    .ss-brand-row:hover { background: #f1f5f9; }
+    .ss-brand-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .ss-brand-left img {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      object-fit: cover;
+    }
+    .ss-brand-cnt {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--primary-dark);
+      background: var(--primary-light);
+      padding: 2px 8px;
+      border-radius: 99px;
+    }
+    .ss-plan-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 9px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background 0.12s ease;
+    }
+    .ss-plan-row:hover { background: #f8fafc; }
+    .ss-plan-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      flex: 1;
+    }
+    .ss-plan-left img {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      object-fit: cover;
+      border: 1px solid #e2e8f0;
+      padding: 2px;
+      background: #fff;
+      flex-shrink: 0;
+    }
+    .ss-plan-info { min-width: 0; flex: 1; }
+    .ss-plan-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ss-plan-meta {
+      font-size: 11px;
+      color: #64748b;
+      margin-top: 1px;
+    }
+    .ss-plan-price {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ss-footer-btn {
+      width: 100%;
+      padding: 9px 12px;
+      border: none;
+      background: #f8fafc;
+      color: #0284c7;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: background 0.15s ease;
+    }
+    .ss-footer-btn:hover { background: #eff6ff; }
+
+    /* Nút mở rộng / thu gọn 58 danh mục */
+    .btn-expand-cats {
+      width: 100%;
+      margin-top: 6px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px dashed #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+    }
+    .btn-expand-cats:hover {
+      background: var(--primary-light);
+      border-color: var(--primary);
+      color: var(--primary-dark);
+    }
+
+    /* Mobile: Ẩn ô tìm hãng & tab nhóm trùng lặp ở ngoài, chỉ hiện bên trong khi bấm Đổi mục */
+    @media (max-width: 768px) {
+      .col-cats .cat-search-box,
+      .col-cats .cat-group-pills {
+        display: none !important;
+      }
+      .col-cats.mobile-open .cat-search-box {
+        display: block !important;
+        margin-top: 8px;
+      }
+      .col-cats.mobile-open .cat-group-pills {
+        display: flex !important;
+        margin-top: 6px;
+      }
+      .search-suggest-box {
+        max-height: 68vh;
+      }
+    }
 </style>
 </head>
 <body>
@@ -1727,10 +1920,11 @@
     <div class="brand">
       <h1>QUỐC BẢO</h1>
     </div>
-    <div class="search-box">
+    <div class="search-box" id="topSearchBox">
       <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
-      <input id="searchInp" placeholder="Tìm nhanh dịch vụ (gõ có dấu hoặc không dấu)..." autocomplete="off" />
+      <input id="searchInp" placeholder="Gõ tên dịch vụ: Netflix, ChatGPT, Canva, YouTube..." autocomplete="off" />
       <button id="searchClearBtn" class="search-clear-btn" onclick="clearSearch()" title="Xóa tìm kiếm" style="display:none;">✕</button>
+      <div id="searchSuggestBox" class="search-suggest-box"></div>
     </div>
   </div>
 </header>
@@ -1775,10 +1969,10 @@
 
     <div class="mobile-cat-toggle" onclick="toggleMobileCats()">
       <div class="m-cat-left">
-        <span>📂 Mục:</span>
+        <span>📂 Đang xem:</span>
         <strong id="mActiveCatName">Đang tải...</strong>
       </div>
-      <span class="m-toggle-icon" id="mToggleIcon">Đổi mục ▾</span>
+      <span class="m-toggle-icon" id="mToggleIcon">Tất cả 58 mục ▾</span>
     </div>
 
     <div id="catsContainer"></div>
@@ -2151,19 +2345,27 @@ function formatDetail(text) {
 
 function toggleMobileCats() {
   var box = document.getElementById('catsContainer');
+  var aside = document.querySelector('.col-cats');
   var icon = document.getElementById('mToggleIcon');
   if (!box) return;
   var isOpen = box.classList.toggle('show-mobile');
+  if (aside) aside.classList.toggle('mobile-open', isOpen);
   if (icon) {
-    icon.textContent = isOpen ? 'Đóng ▴' : 'Đổi mục ▾';
+    var totalCats = Object.keys(D).filter(function(k){ return k !== '_history'; }).length || 58;
+    icon.textContent = isOpen ? 'Đóng ▴' : ('Tất cả ' + totalCats + ' mục ▾');
   }
 }
 
 function closeMobileCats() {
   var box = document.getElementById('catsContainer');
+  var aside = document.querySelector('.col-cats');
   var icon = document.getElementById('mToggleIcon');
   if (box) box.classList.remove('show-mobile');
-  if (icon) icon.textContent = 'Đổi mục ▾';
+  if (aside) aside.classList.remove('mobile-open');
+  if (icon) {
+    var totalCats = Object.keys(D).filter(function(k){ return k !== '_history'; }).length || 58;
+    icon.textContent = 'Tất cả ' + totalCats + ' mục ▾';
+  }
 }
 
 // ============================================================
@@ -2602,6 +2804,13 @@ function render() {
 
 var curGroup = 'all';
 var catFilterKw = '';
+var showAllCats = false;
+var POPULAR_CATS = ['chatgpt', 'youtube', 'netflix', 'canva', 'capcut', 'google-veo', 'claude', 'spotify', 'microsoft', 'gmail', 'cursor', 'nordvpn'];
+
+function toggleShowAllCats() {
+  showAllCats = !showAllCats;
+  renderCategories();
+}
 
 var CAT_GROUPS = {
   'all': null,
@@ -2653,12 +2862,35 @@ function renderCategories() {
   var countDisplay = document.getElementById('catTotalDisplay');
   if (countDisplay) countDisplay.textContent = validKeys.length;
 
+  var mIcon = document.getElementById('mToggleIcon');
+  var mBox = document.getElementById('catsContainer');
+  if (mIcon && mBox && !mBox.classList.contains('show-mobile')) {
+    var allTotal = Object.keys(D).filter(function(k){ return k !== '_history'; }).length || 58;
+    mIcon.textContent = 'Tất cả ' + allTotal + ' mục ▾';
+  }
+
   if (validKeys.length === 0) {
     c.innerHTML = '<div style="padding:20px 10px;text-align:center;font-size:12.5px;color:#94a3b8">Không tìm thấy hãng phù hợp</div>';
     return;
   }
 
-  validKeys.forEach(k => {
+  // Mặc định chỉ hiện 12 danh mục phổ biến nhất (kèm mục đang chọn) để tránh quá tải 58 mục
+  var isCollapsedMode = (curGroup === 'all' && !catFilterKw && !showAllCats && validKeys.length > 14);
+  var keysToRender = validKeys;
+  if (isCollapsedMode) {
+    var popList = POPULAR_CATS.filter(function(k) { return validKeys.includes(k); });
+    if (curCat && validKeys.includes(curCat) && !popList.includes(curCat)) {
+      popList.unshift(curCat);
+    }
+    keysToRender = popList;
+  } else if (curGroup === 'all' && !catFilterKw) {
+    // Khi mở toàn bộ: vẫn xếp 12 mục phổ biến lên đầu trước cho dễ thấy
+    var popTop = POPULAR_CATS.filter(function(k) { return validKeys.includes(k); });
+    var rest = validKeys.filter(function(k) { return !popTop.includes(k); });
+    keysToRender = popTop.concat(rest);
+  }
+
+  keysToRender.forEach(k => {
     var it = D[k];
     var btn = document.createElement('button');
     btn.className = 'cat-item' + (k === curCat && !kw ? ' active' : '');
@@ -2678,6 +2910,16 @@ function renderCategories() {
     };
     c.appendChild(btn);
   });
+
+  if (curGroup === 'all' && !catFilterKw && validKeys.length > 14) {
+    var toggleBtn = document.createElement('button');
+    toggleBtn.className = 'btn-expand-cats';
+    toggleBtn.textContent = isCollapsedMode
+      ? ('Xem tất cả ' + validKeys.length + ' danh mục ▾')
+      : 'Thu gọn về danh mục phổ biến ▴';
+    toggleBtn.onclick = toggleShowAllCats;
+    c.appendChild(toggleBtn);
+  }
 }
 
 function renderPlans() {
@@ -2686,19 +2928,19 @@ function renderPlans() {
 
   if (kw) {
     renderSubFilters(null);
-    var cleanKw = removeVietnameseTones(kw);
+    var expandedKws = expandSearchKeywords(kw);
     var found = [];
     Object.keys(D).filter(function(k){ return k !== '_history'; }).forEach(k => {
       (D[k].plans || []).filter(function(p) { return !p.hidden; }).forEach(p => {
-        var rawStr = ((p.name || '') + ' ' + (p.detail || '') + ' ' + (p.source || '') + ' ' + (D[k].name || '')).toLowerCase();
-        var cleanStr = removeVietnameseTones(rawStr);
-        if ((rawStr.indexOf(kw) !== -1 || cleanStr.indexOf(cleanKw) !== -1) && (!onlyInStock || isPlanInStock(p))) {
-          found.push({ catKey: k, catName: D[k].name, plan: p });
+        if (onlyInStock && !isPlanInStock(p)) return;
+        var relScore = scorePlanMatch(p, k, D[k].name, expandedKws);
+        if (relScore > 0) {
+          found.push({ catKey: k, catName: D[k].name, plan: p, score: relScore });
         }
       });
     });
 
-    // Sắp xếp kết quả tìm kiếm theo chế độ người dùng chọn
+    // Sắp xếp kết quả tìm kiếm: Ưu tiên khớp TÊN GÓI / TÊN HÃNG trước mô tả phụ
     found.sort(function(a, b) {
       var aStock = isPlanInStock(a.plan) ? 0 : 1;
       var bStock = isPlanInStock(b.plan) ? 0 : 1;
@@ -2712,6 +2954,7 @@ function renderPlans() {
       }
       if (sortMode === 'popular') {
         if (aStock !== bStock) return aStock - bStock;
+        if (b.score !== a.score) return b.score - a.score;
         var aHot = isHotPlan(a.plan.name, a.catName) ? 0 : 1;
         var bHot = isHotPlan(b.plan.name, b.catName) ? 0 : 1;
         if (aHot !== bHot) return aHot - bHot;
@@ -2979,6 +3222,198 @@ window.addEventListener('scroll', function() {
   }
 }, { passive: true });
 
+var TRENDING_SEARCHES = [
+  'Netflix 4K', 'ChatGPT Plus', 'Canva Pro', 'YouTube 1 năm',
+  'CapCut Pro', 'Spotify', 'Gemini Pro', 'Claude AI', 'Office 365', 'NordVPN'
+];
+
+var SEARCH_ALIASES = {
+  'gpt': 'chatgpt', 'chat gpt': 'chatgpt', 'ytb': 'youtube', 'yt': 'youtube',
+  'gg': 'google', 'veo': 'google-veo', 'cap': 'capcut', 'ms365': 'office',
+  'office 365': 'microsoft', 'tele': 'telegram', 'duo': 'duolingo'
+};
+
+function expandSearchKeywords(rawKw) {
+  var k = removeVietnameseTones((rawKw || '').trim().toLowerCase());
+  var list = [k];
+  if (SEARCH_ALIASES[k]) list.push(SEARCH_ALIASES[k]);
+  // Hỗ trợ tìm cụm nhiều từ (VD: "netflix 4k", "youtube 1 nam")
+  var tokens = k.split(/\s+/).filter(Boolean);
+  return { full: list, tokens: tokens };
+}
+
+function scorePlanMatch(p, catKey, catName, expanded) {
+  var titleClean = removeVietnameseTones((p.name || '').toLowerCase());
+  var catClean = removeVietnameseTones((catName || '') + ' ' + (catKey || ''));
+  var detailClean = removeVietnameseTones((p.detail || '').toLowerCase());
+  var fullList = expanded.full;
+  var tokens = expanded.tokens;
+
+  for (var i = 0; i < fullList.length; i++) {
+    var q = fullList[i];
+    if (!q) continue;
+    if (titleClean.indexOf(q) !== -1) return 100;
+    if (catClean.indexOf(q) !== -1) return 80;
+  }
+  if (tokens.length > 1) {
+    var allInTitleOrCat = tokens.every(function(t) {
+      var mapped = SEARCH_ALIASES[t] || t;
+      return titleClean.indexOf(t) !== -1 || titleClean.indexOf(mapped) !== -1 || catClean.indexOf(t) !== -1 || catClean.indexOf(mapped) !== -1;
+    });
+    if (allInTitleOrCat) return 90;
+  }
+  for (var j = 0; j < fullList.length; j++) {
+    if (fullList[j] && detailClean.indexOf(fullList[j]) !== -1) return 20;
+  }
+  return 0;
+}
+
+function closeSearchSuggest() {
+  var box = document.getElementById('searchSuggestBox');
+  if (box) box.classList.remove('open');
+}
+
+function pickSuggestTerm(term) {
+  var inp = document.getElementById('searchInp');
+  if (!inp) return;
+  inp.value = term;
+  kw = term.trim().toLowerCase();
+  var clearBtn = document.getElementById('searchClearBtn');
+  if (clearBtn) clearBtn.style.display = 'flex';
+  closeSearchSuggest();
+  renderPlans();
+}
+
+function pickSuggestBrand(catKey) {
+  closeSearchSuggest();
+  selectCategory(catKey);
+}
+
+function pickSuggestPlan(catKey, planId) {
+  closeSearchSuggest();
+  selectCategory(catKey, planId);
+  setTimeout(function() {
+    var cardEl = document.getElementById('card-' + planId);
+    if (cardEl) {
+      if (window.innerWidth <= 768) {
+        document.querySelectorAll('.plan-card').forEach(function(el) {
+          el.classList.remove('active-mobile');
+          var vb = el.querySelector('.view-btn');
+          if (vb) vb.textContent = 'Chi tiết ▾';
+        });
+        cardEl.classList.add('active-mobile');
+        var vBtn = cardEl.querySelector('.view-btn');
+        if (vBtn) vBtn.textContent = 'Thu gọn ▴';
+      }
+      cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }, 80);
+}
+
+function renderSearchSuggestions(queryStr) {
+  var box = document.getElementById('searchSuggestBox');
+  if (!box) return;
+  var q = (queryStr || '').trim();
+  var html = '';
+
+  if (!q) {
+    // Gợi ý khi vừa bấm vào ô tìm kiếm (chưa gõ)
+    html += '<div class="ss-section"><div class="ss-title"><span>🔥 Gợi ý tìm kiếm nhanh</span></div><div class="ss-chips">';
+    TRENDING_SEARCHES.forEach(function(t) {
+      html += `<button class="ss-chip" onmousedown="event.preventDefault(); pickSuggestTerm('${escapeJsString(t)}')">${t}</button>`;
+    });
+    html += '</div></div>';
+
+    html += '<div class="ss-section"><div class="ss-title"><span>⭐ Danh mục phổ biến</span></div>';
+    POPULAR_CATS.slice(0, 6).forEach(function(ck) {
+      if (!D[ck]) return;
+      var cnt = (D[ck].plans || []).filter(function(p){ return !p.hidden; }).length;
+      var logo = (D[ck].logo && D[ck].logo.indexOf('producthunt.com') === -1) ? D[ck].logo : (LOGO[ck] || OTHER_ICON_SVG);
+      html += `<div class="ss-brand-row" onmousedown="event.preventDefault(); pickSuggestBrand('${ck}')">` +
+              `<div class="ss-brand-left"><img src="${logo}" onerror="this.style.display='none'" /><span>${D[ck].name}</span></div>` +
+              `<span class="ss-brand-cnt">${cnt} gói</span></div>`;
+    });
+    html += '</div>';
+    box.innerHTML = html;
+    box.classList.add('open');
+    return;
+  }
+
+  var expanded = expandSearchKeywords(q);
+  var keys = Object.keys(D).filter(function(k){ return k !== '_history'; });
+
+  // 1. Tìm hãng khớp tên
+  var matchedBrands = [];
+  keys.forEach(function(k) {
+    var cleanBrand = removeVietnameseTones((D[k].name || '') + ' ' + k);
+    var isHit = expanded.full.some(function(term) { return term && cleanBrand.indexOf(term) !== -1; });
+    if (isHit) {
+      var cnt = (D[k].plans || []).filter(function(p){ return !p.hidden; }).length;
+      if (cnt > 0) matchedBrands.push({ key: k, name: D[k].name, cnt: cnt });
+    }
+  });
+  matchedBrands.sort(function(a, b) {
+    var ap = POPULAR_CATS.includes(a.key) ? 0 : 1;
+    var bp = POPULAR_CATS.includes(b.key) ? 0 : 1;
+    return ap - bp || b.cnt - a.cnt;
+  });
+
+  // 2. Tìm top 6 gói khớp nhất
+  var matchedPlans = [];
+  keys.forEach(function(k) {
+    (D[k].plans || []).filter(function(p){ return !p.hidden; }).forEach(function(p) {
+      var sc = scorePlanMatch(p, k, D[k].name, expanded);
+      if (sc > 0) {
+        matchedPlans.push({ catKey: k, catName: D[k].name, plan: p, score: sc });
+      }
+    });
+  });
+  matchedPlans.sort(function(a, b) {
+    var as = isPlanInStock(a.plan) ? 0 : 1;
+    var bs = isPlanInStock(b.plan) ? 0 : 1;
+    if (as !== bs) return as - bs;
+    if (b.score !== a.score) return b.score - a.score;
+    return (Number(a.plan.price) || 0) - (Number(b.plan.price) || 0);
+  });
+
+  if (!matchedBrands.length && !matchedPlans.length) {
+    box.innerHTML = `<div class="ss-section" style="text-align:center;color:#64748b;font-size:12.5px;padding:18px 12px;">Không tìm thấy dịch vụ cho "<b>${q.replace(/</g,'&lt;')}</b>". Thử gõ ngắn hơn (VD: Netflix, ChatGPT, Canva...)</div>`;
+    box.classList.add('open');
+    return;
+  }
+
+  if (matchedBrands.length) {
+    html += '<div class="ss-section"><div class="ss-title"><span>📂 Danh mục khớp nhất</span></div>';
+    matchedBrands.slice(0, 3).forEach(function(b) {
+      var logo = (D[b.key].logo && D[b.key].logo.indexOf('producthunt.com') === -1) ? D[b.key].logo : (LOGO[b.key] || OTHER_ICON_SVG);
+      html += `<div class="ss-brand-row" onmousedown="event.preventDefault(); pickSuggestBrand('${b.key}')">` +
+              `<div class="ss-brand-left"><img src="${logo}" onerror="this.style.display='none'" /><span>${b.name}</span></div>` +
+              `<span class="ss-brand-cnt">${b.cnt} gói →</span></div>`;
+    });
+    html += '</div>';
+  }
+
+  if (matchedPlans.length) {
+    html += `<div class="ss-section"><div class="ss-title"><span>⚡ Gói liên quan</span><span>${matchedPlans.length} gói</span></div>`;
+    matchedPlans.slice(0, 6).forEach(function(item) {
+      var p = item.plan;
+      var logo = getPlanLogo(item.catKey, p.name);
+      var dur = getPlanDuration(p);
+      var stk = getStockInfo(p);
+      html += `<div class="ss-plan-row" onmousedown="event.preventDefault(); pickSuggestPlan('${escapeJsString(item.catKey)}', '${escapeJsString(String(p.id))}')">` +
+              `<div class="ss-plan-left"><img src="${logo}" onerror="this.style.display='none'" /><div class="ss-plan-info">` +
+              `<div class="ss-plan-name">${formatDisplayName(p.name)}</div>` +
+              `<div class="ss-plan-meta">${item.catName} · ${dur} · ${stk.tag}</div>` +
+              `</div></div><div class="ss-plan-price">${money(p.price)}</div></div>`;
+    });
+    html += '</div>';
+    html += `<button class="ss-footer-btn" onmousedown="event.preventDefault(); closeSearchSuggest()">Xem tất cả ${matchedPlans.length} kết quả cho "${q.replace(/</g,'&lt;')}" ↵</button>`;
+  }
+
+  box.innerHTML = html;
+  box.classList.add('open');
+}
+
 function clearSearch() {
   var inp = document.getElementById('searchInp');
   if (inp) {
@@ -2988,9 +3423,14 @@ function clearSearch() {
     if (clearBtn) clearBtn.style.display = 'none';
     syncSelectedPlanToCurrentCat();
     render();
+    renderSearchSuggestions('');
     inp.focus();
   }
 }
+
+document.getElementById('searchInp').addEventListener('focus', function(e) {
+  renderSearchSuggestions(e.target.value);
+});
 
 document.getElementById('searchInp').addEventListener('input', function(e) {
   kw = e.target.value.trim().toLowerCase();
@@ -2998,6 +3438,7 @@ document.getElementById('searchInp').addEventListener('input', function(e) {
   if (clearBtn) {
     clearBtn.style.display = kw.length > 0 ? 'flex' : 'none';
   }
+  renderSearchSuggestions(kw);
   if (!kw) {
     syncSelectedPlanToCurrentCat();
     render();
@@ -3006,10 +3447,24 @@ document.getElementById('searchInp').addEventListener('input', function(e) {
   }
 });
 
-// Phím Escape để xóa nhanh tìm kiếm
+// Phím Escape đóng gợi ý / xóa tìm kiếm, Enter đóng dropdown xem full kết quả
 document.getElementById('searchInp').addEventListener('keydown', function(e) {
   if (e.key === 'Escape') {
-    clearSearch();
+    var box = document.getElementById('searchSuggestBox');
+    if (box && box.classList.contains('open')) {
+      closeSearchSuggest();
+    } else {
+      clearSearch();
+    }
+  } else if (e.key === 'Enter') {
+    closeSearchSuggest();
+  }
+});
+
+document.addEventListener('click', function(e) {
+  var topBox = document.getElementById('topSearchBox');
+  if (topBox && !topBox.contains(e.target)) {
+    closeSearchSuggest();
   }
 });
 
