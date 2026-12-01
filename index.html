@@ -472,7 +472,8 @@
       color: #0284c7;
       font-weight: 700;
       text-decoration: underline;
-      word-break: break-all;
+      overflow-wrap: anywhere;
+      word-break: normal;
     }
 
     .spec-list {
@@ -535,18 +536,23 @@
     /* ============================================================ */
     @media(max-width: 768px) {
       .topbar {
-        padding: 8px 12px;
+        padding: 10px 12px;
         position: sticky;
         top: 0;
       }
       .topbar-content {
-        flex-direction: row;
-        align-items: center;
+        flex-direction: column;
+        align-items: stretch;
         gap: 8px;
       }
-      .brand { flex: 1; min-width: 0; }
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-width: 0;
+      }
       .brand h1 {
-        font-size: 15px;
+        font-size: 16px;
         font-weight: 800;
         white-space: nowrap;
         overflow: hidden;
@@ -555,27 +561,27 @@
       }
 
       .search-box {
-        max-width: 150px;
-        min-width: 130px;
+        max-width: 100%;
+        min-width: 0;
+        width: 100%;
       }
       .search-box input {
-        padding: 6px 10px 6px 28px;
-        font-size: 12px;
-        border-radius: 6px;
+        padding: 8px 34px 8px 34px;
+        font-size: 13px;
+        border-radius: 99px;
       }
-      .search-box svg { left: 8px; width: 12px; height: 12px; }
+      .search-box svg { left: 12px; width: 14px; height: 14px; }
 
       .layout {
         grid-template-columns: 1fr;
-        padding: 0 10px 30px;
-        margin: 8px auto;
-        gap: 8px;
+        padding: 0 10px 36px;
+        margin: 10px auto;
+        gap: 10px;
       }
 
       /* Khung danh mục trên Mobile */
       .col-cats {
-        position: sticky;
-        top: 48px;
+        position: static;
         z-index: 40;
         max-height: none;
         overflow: visible;
@@ -713,13 +719,15 @@
         background: #fbfcfe;
       }
       .plan-card.active-mobile .plan-accordion { display: block; }
+      .plan-card.active-mobile .plan-snippet { display: none; }
       .plan-accordion .desc-wrapper { margin-bottom: 10px; }
       .plan-accordion .desc-label { font-size: 11px; margin-bottom: 6px; }
       .plan-accordion .desc-box {
         padding: 10px 12px;
         font-size: 12.5px;
-        line-height: 1.6;
-        max-height: none;
+        line-height: 1.65;
+        max-height: 230px;
+        overflow-y: auto;
       }
       .plan-accordion .spec-list {
         margin-bottom: 12px;
@@ -851,6 +859,19 @@
         justify-content: space-between;
       }
     }
+    @media (max-width: 768px) {
+      .topbar-content {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .search-box {
+        max-width: 100%;
+        min-width: 0;
+        width: 100%;
+      }
+    }
 
     /* TAG HOT / BÁN CHẠY */
     .tag-hot {
@@ -978,7 +999,6 @@
         font-size: 14px;
         padding: 13px 16px;
       }
-      .plan-accordion 
 
       /* Sticky bottom quick contact pill on mobile */
       .mobile-floating-zalo {
@@ -1088,7 +1108,7 @@
       font-weight: 600;
     }
 
-    /* Col-detail improvements */
+    /* Col-detail improvements: Khung phải flex sạch, chỉ 1 thanh cuộn cho mô tả, ghim cố định nút Mua Zalo */
     .col-detail {
       background: var(--card-bg);
       border-radius: var(--radius);
@@ -1096,10 +1116,20 @@
       padding: 20px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.03);
       position: sticky;
-      top: 96px;
-      max-height: calc(100vh - 120px);
-      overflow-y: auto;
-      scrollbar-width: thin;
+      top: 90px;
+      max-height: calc(100vh - 110px);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    #detailContent {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      min-height: 0;
+    }
+    .detail-header-fixed {
+      flex-shrink: 0;
     }
     .detail-price-val {
       font-size: 24px;
@@ -1108,7 +1138,7 @@
       letter-spacing: -0.02em;
     }
     .detail-price-box {
-      margin: 12px 0 16px;
+      margin: 12px 0 14px;
       padding: 12px 16px;
       background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
       border-radius: 10px;
@@ -1116,6 +1146,23 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .col-detail .desc-wrapper {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 14px;
+    }
+    .col-detail .spec-list {
+      flex-shrink: 0;
+      margin-bottom: 12px;
+      padding-top: 10px;
+    }
+    .col-detail .action-btn-group {
+      flex-shrink: 0;
+      margin-top: 0;
     }
 
     /* Desc-box improvements */
@@ -1125,12 +1172,78 @@
       border-radius: 10px;
       padding: 14px 16px;
       font-size: 13px;
-      line-height: 1.9;
+      line-height: 1.75;
       color: #334155;
       white-space: pre-line;
       word-break: break-word;
-      max-height: 380px;
+      overflow-wrap: break-word;
       overflow-y: auto;
+      scrollbar-width: thin;
+    }
+    .col-detail .desc-box {
+      flex: 1;
+      min-height: 90px;
+      max-height: none;
+    }
+
+    /* Mobile expand indicator on card bottom */
+    .mobile-expand-hint {
+      display: none;
+    }
+    @media (max-width: 768px) {
+      .mobile-expand-hint {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        font-size: 11.5px;
+        font-weight: 700;
+        color: var(--primary-dark);
+        background: var(--primary-light);
+        padding: 3px 9px;
+        border-radius: 99px;
+        border: 1px solid #a7f3d0;
+      }
+    }
+
+    /* Site footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+    .site-footer-inner {
+      max-width: 1600px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .site-footer-brand {
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .site-footer-zalo {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border: 1px solid #a7f3d0;
+      padding: 6px 14px;
+      border-radius: 99px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+    .site-footer-zalo:hover {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
     }
     .desc-box-line {
       display: flex;
@@ -1195,7 +1308,7 @@
     <span class="trust-sep">&#183;</span>
     <span>&#128737;&#65039; B&#7843;o h&#224;nh 100%</span>
     <span class="trust-sep">&#183;</span>
-    <span>&#9889; H&#417;n 400+ g&#243;i d&#7883;ch v&#7909; s&#7889;</span>
+    <span>&#9889; H&#417;n <strong id="trustTotalPlans">1.000+</strong> g&#243;i d&#7883;ch v&#7909; s&#7889;</span>
     <span class="trust-sep">&#183;</span>
     <span>&#128172; H&#7895; tr&#7907; Zalo 24/7</span>
   </div>
@@ -1210,7 +1323,7 @@
     <!-- Ô TÌM NHANH THƯƠNG HIỆU -->
     <div class="cat-search-box">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-      <input type="text" id="catFilterInp" placeholder="🔍 Tìm nhanh hãng (Netflix, AI...)" oninput="onFilterCat(this.value)" />
+      <input type="text" id="catFilterInp" placeholder="Tìm nhanh hãng (Netflix, AI...)" oninput="onFilterCat(this.value)" />
     </div>
 
     <!-- TAB LỌC NHÓM LỚN -->
@@ -1255,9 +1368,18 @@
   </aside>
 </main>
 
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div><span class="site-footer-brand">QUỐC BẢO STORE</span> · Bảng giá dịch vụ số cập nhật tự động · Bảo hành uy tín</div>
+    <a href="https://zalo.me/0373996379" target="_blank" rel="noopener noreferrer" class="site-footer-zalo">💬 Liên hệ Zalo hỗ trợ 24/7: 0373.996.379</a>
+  </div>
+</footer>
+
 <script>
 var ZALO = '0373996379';
 var D = {}, curCat = '', selPlan = null, kw = '';
+
+var OTHER_ICON_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23059669' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='7' height='7' rx='1.5'/%3E%3Crect x='14' y='3' width='7' height='7' rx='1.5'/%3E%3Crect x='14' y='14' width='7' height='7' rx='1.5'/%3E%3Crect x='3' y='14' width='7' height='7' rx='1.5'/%3E%3C/svg%3E";
 
 var LOGO = {
   "netflix": "https://www.google.com/s2/favicons?domain=netflix.com&sz=64",
@@ -1265,6 +1387,7 @@ var LOGO = {
   "amazon-prime": "https://www.google.com/s2/favicons?domain=amazon.com&sz=64",
   "youku": "https://www.google.com/s2/favicons?domain=youku.com&sz=64",
   "youtube": "https://www.google.com/s2/favicons?domain=youtube.com&sz=64",
+  "vidiq": "https://www.google.com/s2/favicons?domain=vidiq.com&sz=64",
   "spotify": "https://www.google.com/s2/favicons?domain=spotify.com&sz=64",
   "chatgpt": "https://www.google.com/s2/favicons?domain=openai.com&sz=64",
   "claude": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=64",
@@ -1316,7 +1439,7 @@ var LOGO = {
   "tiktok": "https://www.google.com/s2/favicons?domain=tiktok.com&sz=64",
   "locket": "https://www.google.com/s2/favicons?domain=locket.camera&sz=64",
   "bot-tele": "https://www.google.com/s2/favicons?domain=telegram.org&sz=64",
-  "khac": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64"
+  "khac": OTHER_ICON_SVG
 };
 
 function getPlanLogo(catKey, planName) {
@@ -1380,9 +1503,53 @@ function getPlanLogo(catKey, planName) {
   if (/beautycam/i.test(name)) return 'https://www.google.com/s2/favicons?domain=meitu.com&sz=64';
   if (/icloud|apple/i.test(name)) return 'https://www.google.com/s2/favicons?domain=apple.com&sz=64';
 
-  if (D[catKey] && D[catKey].logo) return D[catKey].logo;
+  if (D[catKey] && D[catKey].logo && D[catKey].logo.indexOf('producthunt.com') === -1) return D[catKey].logo;
   if (LOGO[catKey]) return LOGO[catKey];
-  return 'https://www.google.com/s2/favicons?domain=producthunt.com&sz=64';
+  return OTHER_ICON_SVG;
+}
+
+function getPlanForm(p) {
+  if (p && p.source && String(p.source).trim()) return String(p.source).trim();
+  var name = ((p && p.name) || '').toLowerCase();
+  if (/\b(slot|profile|dùng chung|dung chung|share|chia sẻ)\b/i.test(name)) return 'Tài khoản dùng chung (Slot)';
+  if (/\b(chính chủ|chinh chu|add mail|nâng mail|nang mail|nâng cấp|nang cap|family|link join|invite|link get|offer)\b/i.test(name)) return 'Nâng cấp chính chủ';
+  if (/\b(api|token|credit|credits)\b/i.test(name)) return 'API Key / Credits';
+  if (/\b(key|cdk|code|redeem|license)\b/i.test(name)) return 'Key / Mã kích hoạt';
+  if (/\btrial\b/i.test(name)) return 'Tài khoản cấp sẵn (Trial)';
+  if (/\b(acc|tài khoản|tai khoan|cấp sẵn|cap san|cấp acc|cap acc|gmail|hotmail|outlook|mail|riêng tư|cá nhân|ca nhan)\b/i.test(name)) return 'Tài khoản cấp sẵn';
+  return 'Theo mô tả gói';
+}
+
+function getPlanDuration(p) {
+  var name = ((p && p.name) || '');
+  // Loại bỏ cụm bảo hành (BH 7 ngày, BH 20D, BH 1 tháng, BH 24h...) trước khi đọc thời hạn sử dụng
+  var cleaned = name.replace(/(?:bảo\s*hành|bao\s*hanh|bh)\s*\d+\s*(?:năm|nam|tháng|thang|th|ngày|ngay|giờ|gio|days?|d|m|y|h)\b/gi, ' ');
+  if (/vĩnh\s*viễn|vinh\s*vien|lifetime/i.test(cleaned)) return 'Vĩnh viễn';
+  var mY = cleaned.match(/\b(\d+)\s*(?:năm|nam|years?|y)\b/i);
+  if (mY) return mY[1] + ' Năm';
+  var mM = cleaned.match(/\b(\d+)\s*(?:tháng|thang|th|months?)\b/i);
+  if (mM) return mM[1] + ' Tháng';
+  var mD = cleaned.match(/\b(\d+)\s*(?:ngày|ngay|days?|d)\b/i);
+  if (mD) {
+    var dNum = parseInt(mD[1], 10);
+    if (dNum === 30) return '1 Tháng';
+    if (dNum === 365) return '1 Năm';
+    return dNum + ' Ngày';
+  }
+  var mH = cleaned.match(/\b(\d+)\s*(?:giờ|gio|hours?|h)\b/i);
+  if (mH) return mH[1] + ' Giờ';
+  return (p && p.duration) ? p.duration : 'Theo gói';
+}
+
+function cleanSnippet(detail) {
+  if (!detail) return '';
+  var s = String(detail)
+    .replace(/✏️/g, '')
+    .replace(/[\*\_\[\]]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!s) return '';
+  return s.length > 65 ? s.substring(0, 65).trim() + '...' : s;
 }
 
 function money(n) {
@@ -1404,7 +1571,13 @@ function getStockInfo(p) {
 
 function formatDetail(text) {
   if (!text) return 'Sản phẩm đang được cập nhật thông tin mô tả chi tiết.';
-  var safe = text
+  var cleaned = String(text)
+    .replace(/✏️\s*$/g, '')
+    .replace(/\s*✏️\s*/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+  if (!cleaned) return 'Sản phẩm đang được cập nhật thông tin mô tả chi tiết.';
+  var safe = cleaned
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;");
@@ -1413,6 +1586,7 @@ function formatDetail(text) {
 
   return safe.replace(urlRegex, function(url) {
     var cleanUrl = url.replace(/[.,;:)\]]+$/, '');
+    if (!cleanUrl) return url;
     var trailing = url.slice(cleanUrl.length);
     var href = cleanUrl;
     if (!/^https?:\/\//i.test(href)) {
@@ -1448,6 +1622,16 @@ function loadData() {
     .then(data => {
       D = data || {};
       var keys = Object.keys(D).filter(function(k){ return k !== '_history'; });
+      // Cập nhật tổng số gói thực tế lên Trust Bar
+      var totalVisible = 0;
+      keys.forEach(function(k) {
+        totalVisible += ((D[k] && D[k].plans) || []).filter(function(p) { return !p.hidden; }).length;
+      });
+      var trustEl = document.getElementById('trustTotalPlans');
+      if (trustEl && totalVisible > 0) {
+        var rounded = totalVisible >= 1000 ? Math.floor(totalVisible / 100) * 100 : Math.floor(totalVisible / 50) * 50;
+        trustEl.textContent = rounded.toLocaleString('vi-VN') + '+';
+      }
       if (keys.length) {
         curCat = keys[0];
         var visiblePlans = (D[curCat].plans || []).filter(p => !p.hidden);
@@ -1534,7 +1718,7 @@ function renderCategories() {
     var it = D[k];
     var btn = document.createElement('button');
     btn.className = 'cat-item' + (k === curCat && !kw ? ' active' : '');
-    var logoUrl = it.logo || LOGO[k] || '';
+    var logoUrl = (it.logo && it.logo.indexOf('producthunt.com') === -1) ? it.logo : (LOGO[k] || OTHER_ICON_SVG);
     
     var imgHtml = logoUrl 
       ? `<img src="${logoUrl}" onerror="this.style.display='none'" />` 
@@ -1548,6 +1732,8 @@ function renderCategories() {
     btn.onclick = () => {
       kw = '';
       document.getElementById('searchInp').value = '';
+      var clearBtn = document.getElementById('searchClearBtn');
+      if (clearBtn) clearBtn.style.display = 'none';
       curCat = k;
       var visibleK = (D[k].plans || []).filter(p => !p.hidden);
       if (visibleK.length) {
@@ -1642,6 +1828,9 @@ function createPlanCard(catName, p, catKey) {
 
   var stock = getStockInfo(p);
   var stockHtml = `<span class="tag ${stock.isOut ? 'out-stock' : 'in-stock'}">${stock.tag}</span>`;
+  var displayDur = getPlanDuration(p);
+  var displayForm = getPlanForm(p);
+  var snippetText = cleanSnippet(p.detail);
   var zaloMsg = encodeURIComponent(`Chào shop, mình muốn mua gói [${catName}] ${p.name} giá ${money(p.price)}. Còn hàng không shop?`);
 
   card.innerHTML = `
@@ -1652,15 +1841,16 @@ function createPlanCard(catName, p, catKey) {
           <div class="plan-title">${p.name}</div>
           <div class="plan-sub">
             ${isHotPlan(p.name, catName) ? '<span class="tag tag-hot">🔥 Hot</span>' : ''}
-            ${p.duration ? `<span class="tag">⏱️ ${p.duration}</span>` : ''}
+            ${displayDur && displayDur !== 'Theo gói' ? `<span class="tag">⏱️ ${displayDur}</span>` : ''}
             ${p.source ? `<span class="tag">🛡️ ${p.source}</span>` : ''}
             ${stockHtml}
           </div>
-          ${p.detail ? "<div class=\"plan-snippet\">" + p.detail.replace(/[\*\_\[\]]/g,'').substring(0,55).trim() + "...</div>" : ''}
+          ${snippetText ? `<div class="plan-snippet">${snippetText}</div>` : ''}
         </div>
       </div>
       <div class="plan-card-bottom">
         <div class="plan-price">${money(p.price)}</div>
+        <span class="mobile-expand-hint view-btn">Chi tiết ▾</span>
       </div>
     </div>
 
@@ -1675,8 +1865,8 @@ function createPlanCard(catName, p, catKey) {
       </div>
 
       <div class="spec-list">
-        <div class="spec-row"><span>Thời hạn:</span><span>${p.duration || 'Theo gói'}</span></div>
-        <div class="spec-row"><span>Hình thức:</span><span>${p.source || 'Chính chủ'}</span></div>
+        <div class="spec-row"><span>Thời hạn:</span><span>${displayDur}</span></div>
+        <div class="spec-row"><span>Hình thức:</span><span>${displayForm}</span></div>
       </div>
 
       <div class="action-btn-group">
@@ -1729,11 +1919,13 @@ function renderDetail(catName) {
   catName = catName || (D[curCat] ? D[curCat].name : '');
   var p = selPlan;
   var stock = getStockInfo(p);
+  var displayDur = getPlanDuration(p);
+  var displayForm = getPlanForm(p);
   var zaloMsg = encodeURIComponent(`Chào shop, mình muốn mua gói [${catName}] ${p.name} giá ${money(p.price)}. Còn hàng không shop?`);
 
   var detailLogo = getPlanLogo(curCat, p.name);
   panel.innerHTML = `
-    <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+    <div class="detail-header-fixed" style="display:flex; align-items:center; gap:12px; margin-bottom:2px;">
       <img src="${detailLogo}" style="width:38px; height:38px; border-radius:10px; object-fit:cover; border:1px solid #e2e8f0; padding:3px; background:#fff; flex-shrink:0; box-shadow:0 2px 6px rgba(0,0,0,0.05);" onerror="this.style.display='none'" />
       <div class="detail-title" style="margin-bottom:0; font-size:17px;">${p.name}</div>
     </div>
@@ -1756,8 +1948,8 @@ function renderDetail(catName) {
 
     <div class="spec-list">
       <div class="spec-row"><span>Danh mục:</span><span>${catName}</span></div>
-      <div class="spec-row"><span>Thời hạn:</span><span>${p.duration || 'Theo gói'}</span></div>
-      <div class="spec-row"><span>Hình thức:</span><span>${p.source || 'Chính chủ'}</span></div>
+      <div class="spec-row"><span>Thời hạn:</span><span>${displayDur}</span></div>
+      <div class="spec-row"><span>Hình thức:</span><span>${displayForm}</span></div>
     </div>
 
     <div class="action-btn-group">
@@ -1784,6 +1976,19 @@ function removeVietnameseTones(str) {
   return str.trim();
 }
 
+function syncSelectedPlanToCurrentCat() {
+  if (!D[curCat]) { selPlan = null; return; }
+  var visiblePlans = (D[curCat].plans || []).filter(function(p) { return !p.hidden; });
+  if (!visiblePlans.length) { selPlan = null; return; }
+  var stillInCat = selPlan && visiblePlans.some(function(p) { return p.id === selPlan.id; });
+  if (!stillInCat) {
+    var sorted = visiblePlans.slice().sort(function(a, b) {
+      return (a.name || '').localeCompare(b.name || '', 'vi', { sensitivity: 'base', numeric: true });
+    });
+    selPlan = sorted[0];
+  }
+}
+
 function clearSearch() {
   var inp = document.getElementById('searchInp');
   if (inp) {
@@ -1791,6 +1996,7 @@ function clearSearch() {
     kw = '';
     var clearBtn = document.getElementById('searchClearBtn');
     if (clearBtn) clearBtn.style.display = 'none';
+    syncSelectedPlanToCurrentCat();
     render();
     inp.focus();
   }
@@ -1802,7 +2008,12 @@ document.getElementById('searchInp').addEventListener('input', function(e) {
   if (clearBtn) {
     clearBtn.style.display = kw.length > 0 ? 'flex' : 'none';
   }
-  renderPlans();
+  if (!kw) {
+    syncSelectedPlanToCurrentCat();
+    render();
+  } else {
+    renderPlans();
+  }
 });
 
 // Phím Escape để xóa nhanh tìm kiếm
