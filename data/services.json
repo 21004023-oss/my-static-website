@@ -5906,7 +5906,7 @@
         "id": "p-1793909191772",
         "name": "VIP 2.API 10M Token Codex 1 Ngày - BHF",
         "price": 139000,
-        "cost_price": 85000,
+        "cost_price": 119000,
         "stock": 50,
         "stock_text": "Còn 50",
         "duration": "1 Ngày",
@@ -5914,14 +5914,14 @@
         "sources": {
           "taphoathomap_bot": {
             "stock": 50,
-            "cost_price": 85000,
-            "selling_price": 95000,
-            "updated": "08:38 17/11/2026"
+            "cost_price": 119000,
+            "selling_price": 139000,
+            "updated": "22:34 01/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
-          "cost_price": 85000,
+          "cost_price": 119000,
           "stock": 50
         },
         "import_note": "Nhập: @taphoathomap_bot",
@@ -31178,6 +31178,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796139254541",
+      "time": "22:34 - 01/12/2026",
+      "name": "VIP 2.API 100M Token Codex 1 Ngày - BHF",
+      "bot": "taphoathomap_bot",
+      "price": 139000,
+      "costPrice": 119000,
+      "stockAfter": 50,
+      "catKey": "chatgpt",
+      "msgKey": "⭐VIP2.API100MTokenCodex1Ngày-BHF➕Thêm:50📦Tồnkhohiệntại:50💰Giá:119.000đ"
+    },
+    {
       "id": "hist-1796139200214",
       "time": "22:33 - 01/12/2026",
       "name": "CAPCUT PRO CÁ NHÂN  30 Ngày BHF",
@@ -32265,17 +32276,6 @@
       "stockAfter": 14,
       "catKey": "grammarly",
       "msgKey": "⭐GrammarlyAIPro1ThángBHF➕Thêm:8📦Tồnkhohiệntại:4💰Giá:90.000đ"
-    },
-    {
-      "id": "hist-1796072164855",
-      "time": "03:56 - 01/12/2026",
-      "name": "Grammarly AI Pro 1 Tháng BHF",
-      "bot": "sieuthistore_bot",
-      "price": 90000,
-      "costPrice": 80000,
-      "stockAfter": 16,
-      "catKey": "grammarly",
-      "msgKey": "⭐GrammarlyAIPro1ThángBHF➕Thêm:8📦Tồnkhohiệntại:4💰Giá:80.000đ"
     }
   ],
   "vidiq": {
