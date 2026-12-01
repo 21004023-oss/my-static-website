@@ -21209,16 +21209,16 @@
         "id": "p-1792003618063",
         "name": "NordVPN 3 Ngày BHF",
         "price": 35000,
-        "stock": 14,
-        "stock_text": "Còn 14",
+        "stock": 13,
+        "stock_text": "Còn 13",
         "duration": "3 Ngày",
         "detail": "Định dạng: Email|Pass\n✏️",
         "sources": {
           "taphoathomap_bot": {
-            "stock": 7,
+            "stock": 6,
             "cost_price": 15000,
             "selling_price": 25000,
-            "updated": "05:59 01/12/2026"
+            "updated": "00:22 02/12/2026"
           },
           "sieuthistore_bot": {
             "stock": 7,
@@ -21231,7 +21231,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 15000,
-          "stock": 7
+          "stock": 6
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -30889,6 +30889,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796145765212",
+      "time": "00:22 - 02/12/2026",
+      "name": "NordVPN 3 Ngày BHF",
+      "bot": "taphoathomap_bot",
+      "price": 25000,
+      "costPrice": 15000,
+      "stockAfter": 13,
+      "catKey": "nordvpn",
+      "msgKey": "🛡️NordVPN3NgàyBHF➕Thêm:6📦Tồnkhohiệntại:6💰Giá:15.000đ"
+    },
+    {
       "id": "hist-1796145600159",
       "time": "00:20 - 02/12/2026",
       "name": "CHAT GPT PLUS 1 tháng - BH 6H",
@@ -31976,17 +31987,6 @@
       "stockAfter": 29,
       "catKey": "google-veo",
       "msgKey": "CDKGeminiPro3Tháng-BHkíchhoạt24H💲Giá:60.000VND(~$2.3077)Ưuđãitheosốlượng:•Muatừ5"
-    },
-    {
-      "id": "hist-1796135894918",
-      "time": "21:38 - 01/12/2026",
-      "name": "CDK Gemini Pro 3 Tháng - BH kích hoạt 24H",
-      "bot": "khommo_market_bot",
-      "price": 70000,
-      "costPrice": 60000,
-      "stockAfter": 27,
-      "catKey": "google-veo",
-      "msgKey": "🛍️CDKGeminiPro3Tháng-BHkíchhoạt24H💲Giá:60.000VND💚Tồnkho:27tàikhoản📊Đãbán:33tàikh"
     }
   ],
   "vidiq": {
