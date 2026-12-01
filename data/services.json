@@ -375,16 +375,16 @@
         "id": "p-1792094916011",
         "name": "Tài khoản VieON VIP 3 Tháng BHF",
         "price": 140000,
-        "stock": 4,
-        "stock_text": "Còn 4",
+        "stock": 3,
+        "stock_text": "Còn 3",
         "duration": "3 Tháng",
-        "detail": "Tài khoản đăng nhập 2 thiết bị và xem 1 thiết bị đồng thời\nXem tất cả phim VIP và phim PRO\nKhông đảm bảo sẽ xem được một số kênh truyền hình nước ngoài\nBảo hành toàn thời gian trường hợp không xem được phim, sai mật khẩu, quá thiết bị.\n✏️",
+        "detail": "Tài khoản VieON VIP cấp sẵn, đăng nhập 2 thiết bị, xem 1 thiết bị đồng thời\n✏️",
         "sources": {
           "sieuthistore_bot": {
-            "stock": 2,
-            "cost_price": 120000,
-            "selling_price": 140000,
-            "updated": "13:30 30/11/2026"
+            "stock": 1,
+            "cost_price": 90000,
+            "selling_price": 100000,
+            "updated": "04:23 02/12/2026"
           },
           "taphoathomap_bot": {
             "stock": 2,
@@ -30921,6 +30921,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796160230631",
+      "time": "04:23 - 02/12/2026",
+      "name": "Tài khoản VieON VIP 3 Tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 100000,
+      "costPrice": 90000,
+      "stockAfter": 3,
+      "catKey": "vieon",
+      "msgKey": "⭐TàikhoảnVieONVIP3ThángBHF➕Thêm:1📦Tồnkhohiệntại:1💰Giá:90.000đ"
+    },
+    {
       "id": "hist-1796159322573",
       "time": "04:08 - 02/12/2026",
       "name": "Gmail reg tay date 2023-2025 có 2FA",
@@ -32008,17 +32019,6 @@
       "stockAfter": 178,
       "catKey": "chatgpt",
       "msgKey": "🤖ChatGPTPlusGGPay30DBH24H💰Giá:115k📦Tồnkho:152tàikhoản📊Đãbán:23.962tàikhoản💎Môtả:"
-    },
-    {
-      "id": "hist-1796144052278",
-      "time": "23:54 - 01/12/2026",
-      "name": "ChatGPT Plus GGPay 30D BH 24H",
-      "bot": "piggyai99_bot",
-      "price": 135000,
-      "costPrice": 115000,
-      "stockAfter": 226,
-      "catKey": "chatgpt",
-      "msgKey": "🤖ChatGPTPlusGGPay30DBH24H➕Thêm:61📦Tồnkhohiệntại:200💰Giá:115.000đ"
     }
   ],
   "vidiq": {
