@@ -25603,22 +25603,22 @@
         "name": "Gmail reg tay date 2023-2025 có 2FA",
         "price": 45000,
         "cost_price": 35000,
-        "stock": 0,
-        "stock_text": "Hết hàng",
+        "stock": 1,
+        "stock_text": "Còn 1",
         "duration": "1 Tháng",
         "detail": "Định dạng username|pass|2FA\nKhách lấy mail về vui lòng tự bảo mật tài khoản của mình để tránh những phát sinh không cần thiết\nBảo hành 24h, login hết bảo hành",
         "sources": {
           "sieuthistore_bot": {
-            "stock": 0,
+            "stock": 1,
             "cost_price": 35000,
             "selling_price": 45000,
-            "updated": "06:04 01/12/2026"
+            "updated": "22:10 01/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@sieuthistore_bot",
           "cost_price": 35000,
-          "stock": 0
+          "stock": 1
         },
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
@@ -31146,6 +31146,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796137843539",
+      "time": "22:10 - 01/12/2026",
+      "name": "Gmail reg tay date 2023-2025 có 2FA",
+      "bot": "sieuthistore_bot",
+      "price": 45000,
+      "costPrice": 35000,
+      "stockAfter": 1,
+      "catKey": "gmail",
+      "msgKey": "📧Gmailregtaydate2023-2025có2FA➕Thêm:11📦Tồnkhohiệntại:1💰Giá:35.000đ"
+    },
+    {
       "id": "hist-1796137836305",
       "time": "22:10 - 01/12/2026",
       "name": "🔥 Capcut Pro VIP 12 Tháng - BHF",
@@ -32233,17 +32244,6 @@
       "stockAfter": 18,
       "catKey": "wink",
       "msgKey": "⭐WinkVIP+7NgàyBHF➕Thêm:5📦Tồnkhohiệntại:9💰Giá:15.000đ"
-    },
-    {
-      "id": "hist-1796069181640",
-      "time": "03:06 - 01/12/2026",
-      "name": "Wink VIP+ 7 Ngày BHF",
-      "bot": "sieuthistore_bot",
-      "price": 45000,
-      "costPrice": 35000,
-      "stockAfter": 18,
-      "catKey": "wink",
-      "msgKey": "⭐WinkVIP+7NgàyBHF➕Thêm:5📦Tồnkhohiệntại:9💰Giá:35.000đ"
     }
   ],
   "vidiq": {
