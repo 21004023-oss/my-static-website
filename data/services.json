@@ -375,8 +375,8 @@
         "id": "p-1792094916011",
         "name": "Tài khoản VieON VIP 3 Tháng BHF",
         "price": 140000,
-        "stock": 3,
-        "stock_text": "Còn 3",
+        "stock": 2,
+        "stock_text": "Còn 2",
         "duration": "3 Tháng",
         "detail": "Tài khoản VieON VIP cấp sẵn, đăng nhập 2 thiết bị, xem 1 thiết bị đồng thời\n✏️",
         "sources": {
@@ -387,19 +387,19 @@
             "updated": "04:23 02/12/2026"
           },
           "taphoathomap_bot": {
-            "stock": 2,
-            "cost_price": 70000,
-            "selling_price": 80000,
-            "updated": "13:05 30/11/2026"
+            "stock": 1,
+            "cost_price": 55000,
+            "selling_price": 65000,
+            "updated": "04:24 02/12/2026"
           }
         },
         "hidden": false,
-        "cost_price": 70000,
+        "cost_price": 55000,
         "import_note": "Nhập: @taphoathomap_bot",
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
-          "cost_price": 70000,
-          "stock": 2
+          "cost_price": 55000,
+          "stock": 1
         },
         "needs_review": false
       },
@@ -30921,6 +30921,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796160281489",
+      "time": "04:24 - 02/12/2026",
+      "name": "Tài khoản VieON VIP 3 tháng bhf",
+      "bot": "taphoathomap_bot",
+      "price": 65000,
+      "costPrice": 55000,
+      "stockAfter": 2,
+      "catKey": "vieon",
+      "msgKey": "⭐TàikhoảnVieONVIP3thángbhf➕Thêm:1📦Tồnkhohiệntại:1💰Giá:55.000đ"
+    },
+    {
       "id": "hist-1796160230631",
       "time": "04:23 - 02/12/2026",
       "name": "Tài khoản VieON VIP 3 Tháng BHF",
@@ -32008,17 +32019,6 @@
       "stockAfter": 253,
       "catKey": "gmail",
       "msgKey": "📧GMAILUSCỔDATE201X-202X2FA➕Thêm:140📦Tồnkhohiệntại:140💰Giá:45.000đ"
-    },
-    {
-      "id": "hist-1796144066315",
-      "time": "23:54 - 01/12/2026",
-      "name": "ChatGPT Plus GGPay 30D BH 24H",
-      "bot": "piggyai99_bot",
-      "price": 135000,
-      "costPrice": 115000,
-      "stockAfter": 178,
-      "catKey": "chatgpt",
-      "msgKey": "🤖ChatGPTPlusGGPay30DBH24H💰Giá:115k📦Tồnkho:152tàikhoản📊Đãbán:23.962tàikhoản💎Môtả:"
     }
   ],
   "vidiq": {
