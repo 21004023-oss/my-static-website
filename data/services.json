@@ -21072,8 +21072,8 @@
         "name": "Wink Vip 3 Tháng BHF",
         "price": 280000,
         "cost_price": 230000,
-        "stock": 2,
-        "stock_text": "Còn 2",
+        "stock": 0,
+        "stock_text": "Hết hàng",
         "duration": "3 Tháng",
         "detail": "- Tài khoản chỉ dành cho IOS\nMở khóa full kho công cụ làm đẹp AI, tính năng làm nét video, xóa vật thể nâng cao, hiệu ứng chuyển cảnh VIP, xuất file chất lượng cao không logo\nLưu ý:\n- Tài khoản chỉ dành cho IOS\n- Đăng nhập ngay sau khi nhận tài khoản bằng SĐT và mật khẩu (nhớ đổi mã vùng mặc định +86/+852 sang đúng mã vùng shop gửi; nếu lỗi mật khẩu hãy xóa khoảng trắng và nhập tay). Quá hạn sẽ không thể đăng nhập.\n-Mỗi tài khoản chỉ đăng nhập 01 lần trên 01 thiết bị cố định — tuyệt đối không đổi thiết bị hay đăng nhập lại nhiều lần, nếu vi phạm sẽ mất quyền sử dụng và không hỗ trợ bảo hành.",
         "sources": {
@@ -21084,16 +21084,16 @@
             "updated": "06:26 02/12/2026"
           },
           "taphoathomap_bot": {
-            "stock": 2,
+            "stock": 0,
             "cost_price": 230000,
             "selling_price": 260000,
-            "updated": "15:52 30/11/2026"
+            "updated": "06:27 02/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 230000,
-          "stock": 2
+          "stock": 0
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -30953,6 +30953,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796167620273",
+      "time": "06:27 - 02/12/2026",
+      "name": "Wink Vip 90D BHF",
+      "bot": "taphoathomap_bot",
+      "price": 260000,
+      "costPrice": 230000,
+      "stockAfter": 0,
+      "catKey": "wink",
+      "msgKey": "⭐WinkVip90DBHF➕Thêm:1📦Tồnkhohiệntại:0💰Giá:230.000đ"
+    },
+    {
       "id": "hist-1796167578799",
       "time": "06:26 - 02/12/2026",
       "name": "Wink Vip 3 Tháng BHF",
@@ -32040,17 +32051,6 @@
       "stockAfter": 10,
       "catKey": "nordvpn",
       "msgKey": "🛡️NordVPN3NgàyBHF➕Thêm:6📦Tồnkhohiệntại:4💰Giá:25.000đ"
-    },
-    {
-      "id": "hist-1796146391857",
-      "time": "00:33 - 02/12/2026",
-      "name": "Express VPN 3 Ngày BHF",
-      "bot": "taphoathomap_bot",
-      "price": 25000,
-      "costPrice": 15000,
-      "stockAfter": 7,
-      "catKey": "expressvpn",
-      "msgKey": "🚚ExpressVPN3NgàyBHF➕Thêm:1📦Tồnkhohiệntại:1💰Giá:15.000đ"
     }
   ],
   "vidiq": {
