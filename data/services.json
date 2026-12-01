@@ -15303,6 +15303,32 @@
           "bot": "@ntnshopre_bot",
           "cost_price": 120000
         }
+      },
+      {
+        "id": "p-1796167243939",
+        "name": "ELEVENLABS 131K credits 3 tháng ( BH 6 ngày )",
+        "price": 200000,
+        "cost_price": 180000,
+        "stock": 20,
+        "stock_text": "Còn 20",
+        "duration": "3 Tháng",
+        "detail": "Định dạng\nMail|pass 11labs |pass outlook để lấy code\n✏️",
+        "sources": {
+          "taphoathomap_bot": {
+            "stock": 20,
+            "cost_price": 180000,
+            "selling_price": 200000,
+            "updated": "06:20 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@taphoathomap_bot",
+          "cost_price": 180000,
+          "stock": 20
+        },
+        "import_note": "Nhập: @taphoathomap_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -30927,6 +30953,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796167243939",
+      "time": "06:20 - 02/12/2026",
+      "name": "ELEVENLABS 131K credits 3 tháng ( BH 6 ngày )",
+      "bot": "taphoathomap_bot",
+      "price": 200000,
+      "costPrice": 180000,
+      "stockAfter": 20,
+      "catKey": "elevenlabs",
+      "msgKey": "🎙️ELEVENLABS131Kcredits3tháng(BH6ngày)➕Thêm:13📦Tồnkhohiệntại:20💰Giá:180.000đ"
+    },
+    {
       "id": "hist-1796167228408",
       "time": "06:20 - 02/12/2026",
       "name": "Crunchyroll Premium 1 Tháng BHF",
@@ -32014,17 +32051,6 @@
       "stockAfter": 423,
       "catKey": "chatgpt",
       "msgKey": "🤖(💚SoBeautiful)ChatgptPlusApplePay1thángBHF➕Thêm:45📦Tồnkhohiệntại:423💰Giá:145.00"
-    },
-    {
-      "id": "hist-1796146315606",
-      "time": "00:31 - 02/12/2026",
-      "name": "Express VPN 3 Ngày BHF",
-      "bot": "sieuthistore_bot",
-      "price": 40000,
-      "costPrice": 30000,
-      "stockAfter": 10,
-      "catKey": "expressvpn",
-      "msgKey": "🚚ExpressVPN3NgàyBHF➕Thêm:1📦Tồnkhohiệntại:1💰Giá:30.000đ"
     }
   ],
   "vidiq": {
