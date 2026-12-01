@@ -676,9 +676,13 @@
         border-radius: 10px;
       }
       .plan-card-body {
-        padding: 10px 12px;
+        padding: 12px 13px;
         gap: 10px;
-        align-items: center;
+        align-items: stretch;
+      }
+      .plan-card-bottom {
+        width: 100%;
+        justify-content: space-between;
       }
       .plan-card-header-left {
         gap: 10px;
@@ -1113,11 +1117,11 @@
       background: var(--card-bg);
       border-radius: var(--radius);
       border: 1px solid var(--border);
-      padding: 20px;
+      padding: 16px 18px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.03);
       position: sticky;
-      top: 90px;
-      max-height: calc(100vh - 110px);
+      top: 82px;
+      max-height: calc(100vh - 96px);
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -1132,14 +1136,14 @@
       flex-shrink: 0;
     }
     .detail-price-val {
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 900;
       color: #0f172a;
       letter-spacing: -0.02em;
     }
     .detail-price-box {
-      margin: 12px 0 14px;
-      padding: 12px 16px;
+      margin: 10px 0 12px;
+      padding: 10px 14px;
       background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
       border-radius: 10px;
       border: 1px solid #a7f3d0;
@@ -1153,12 +1157,15 @@
       min-height: 0;
       display: flex;
       flex-direction: column;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
     .col-detail .spec-list {
       flex-shrink: 0;
-      margin-bottom: 12px;
-      padding-top: 10px;
+      margin-bottom: 10px;
+      padding-top: 8px;
+    }
+    .col-detail .spec-row {
+      padding: 5px 0;
     }
     .col-detail .action-btn-group {
       flex-shrink: 0;
@@ -1244,6 +1251,125 @@
       background: var(--primary);
       color: #ffffff;
       border-color: var(--primary);
+    }
+
+    /* THANH SẮP XẾP & LỌC TỒN KHO */
+    .sort-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding: 8px 10px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sort-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .sort-pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: #475569;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .sort-pill:hover {
+      background: #e2e8f0;
+      color: var(--text-main);
+    }
+    .sort-pill.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    .stock-filter-btn {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: #475569;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+    .stock-filter-btn.active {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border-color: #6ee7b7;
+    }
+
+    /* BADGE BẢO HÀNH THÂN THIỆN */
+    .tag.tag-warr-full {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+    .tag.tag-warr-part {
+      background: #fefce8;
+      color: #a16207;
+      border: 1px solid #fde68a;
+    }
+    .tag.tag-warr-none {
+      background: #f1f5f9;
+      color: #64748b;
+      border: 1px solid #e2e8f0;
+    }
+
+    /* NÚT LÊN ĐẦU TRANG */
+    .btn-scroll-top {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 998;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.9);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: all 0.22s ease;
+    }
+    .btn-scroll-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    .btn-scroll-top:hover {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+    }
+    @media (max-width: 768px) {
+      .sort-toolbar { padding: 6px 8px; gap: 6px; }
+      .sort-pill, .stock-filter-btn { font-size: 11px; padding: 4px 8.5px; }
+      .btn-scroll-top { bottom: 20px; left: 14px; width: 38px; height: 38px; }
+      .site-footer { padding-bottom: 76px; }
     }
     .desc-box-line {
       display: flex;
@@ -1355,6 +1481,15 @@
       <h2 id="currentCatTitle">...</h2>
       <span id="currentCatCount">0 gói</span>
     </div>
+    <div class="sort-toolbar" id="sortToolbar">
+      <div class="sort-pills">
+        <button class="sort-pill active" data-sort="popular" onclick="setSortMode('popular', this)">✨ Phổ biến</button>
+        <button class="sort-pill" data-sort="price_asc" onclick="setSortMode('price_asc', this)">💰 Giá thấp → cao</button>
+        <button class="sort-pill" data-sort="price_desc" onclick="setSortMode('price_desc', this)">💎 Giá cao → thấp</button>
+        <button class="sort-pill" data-sort="name_asc" onclick="setSortMode('name_asc', this)">🔤 A → Z</button>
+      </div>
+      <button class="stock-filter-btn" id="stockFilterBtn" onclick="toggleInStockOnly()">✓ Chỉ hiện còn hàng</button>
+    </div>
     <div id="plansContainer"></div>
   </section>
 
@@ -1375,9 +1510,14 @@
   </div>
 </footer>
 
+<button id="btnScrollTop" class="btn-scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Lên đầu trang">↑</button>
+<a href="https://zalo.me/0373996379" target="_blank" rel="noopener noreferrer" class="mobile-floating-zalo">💬 Chat Zalo</a>
+
 <script>
 var ZALO = '0373996379';
 var D = {}, curCat = '', selPlan = null, kw = '';
+var sortMode = 'popular';
+var onlyInStock = false;
 
 var OTHER_ICON_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23059669' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='7' height='7' rx='1.5'/%3E%3Crect x='14' y='3' width='7' height='7' rx='1.5'/%3E%3Crect x='14' y='14' width='7' height='7' rx='1.5'/%3E%3Crect x='3' y='14' width='7' height='7' rx='1.5'/%3E%3C/svg%3E";
 
@@ -1541,6 +1681,80 @@ function getPlanDuration(p) {
   return (p && p.duration) ? p.duration : 'Theo gói';
 }
 
+function getPlanWarranty(p) {
+  var name = ((p && p.name) || '');
+  if (/\b(?:bhf|full\s*bh|bh\s*full|bảo\s*hành\s*full|bao\s*hanh\s*full|bảo\s*hành\s*trọn\s*gói)\b/i.test(name)) {
+    return { badge: '🛡️ Bảo hành trọn gói', badgeClass: 'tag-warr-full', text: 'Bảo hành trọn gói (Full)' };
+  }
+  if (/\b(?:kbh|không\s*bảo\s*hành|khong\s*bao\s*hanh|no\s*bh)\b/i.test(name)) {
+    return { badge: 'Không BH', badgeClass: 'tag-warr-none', text: 'Không bảo hành (KBH)' };
+  }
+  var mD = name.match(/(?:bảo\s*hành|bao\s*hanh|bh)\s*(\d+)\s*(?:ngày|ngay|days?|d)\b/i);
+  if (mD) {
+    return { badge: '🛡️ BH ' + mD[1] + ' ngày', badgeClass: 'tag-warr-part', text: 'Bảo hành ' + mD[1] + ' ngày' };
+  }
+  var mH = name.match(/(?:bảo\s*hành|bao\s*hanh|bh)\s*(\d+)\s*(?:giờ|gio|hours?|h)\b/i);
+  if (mH) {
+    return { badge: '🛡️ BH ' + mH[1] + ' giờ', badgeClass: 'tag-warr-part', text: 'Bảo hành ' + mH[1] + ' giờ' };
+  }
+  var mM = name.match(/(?:bảo\s*hành|bao\s*hanh|bh)\s*(\d+)\s*(?:tháng|thang|th|m)\b/i);
+  if (mM) {
+    return { badge: '🛡️ BH ' + mM[1] + ' tháng', badgeClass: 'tag-warr-part', text: 'Bảo hành ' + mM[1] + ' tháng' };
+  }
+  if (/(?:bảo\s*hành|bao\s*hanh|bh)\s*(?:login|đăng\s*nhập)/i.test(name)) {
+    return { badge: '🛡️ BH đăng nhập', badgeClass: 'tag-warr-part', text: 'Bảo hành đăng nhập' };
+  }
+  if (/(?:bảo\s*hành|bao\s*hanh|bh)\s*(?:active|kích\s*hoạt)/i.test(name)) {
+    return { badge: '🛡️ BH kích hoạt', badgeClass: 'tag-warr-part', text: 'Bảo hành kích hoạt' };
+  }
+  return { badge: '', badgeClass: '', text: 'Theo mô tả gói' };
+}
+
+function isPlanInStock(p) {
+  if (!p) return false;
+  var s = p.stock;
+  return s === -1 || s === '∞' || s === '-1' || Number(s || 0) > 0;
+}
+
+function sortPlansList(list, catName) {
+  return list.slice().sort(function(a, b) {
+    var aStock = isPlanInStock(a) ? 0 : 1;
+    var bStock = isPlanInStock(b) ? 0 : 1;
+    if (sortMode === 'popular') {
+      if (aStock !== bStock) return aStock - bStock;
+      var aHot = isHotPlan(a.name, catName) ? 0 : 1;
+      var bHot = isHotPlan(b.name, catName) ? 0 : 1;
+      if (aHot !== bHot) return aHot - bHot;
+      var aClean = (a.name || '').replace(/^[^a-zA-Z0-9\u00C0-\u1EF9]+/, '');
+      var bClean = (b.name || '').replace(/^[^a-zA-Z0-9\u00C0-\u1EF9]+/, '');
+      return aClean.localeCompare(bClean, 'vi', { sensitivity: 'base', numeric: true });
+    }
+    if (sortMode === 'price_asc') {
+      if (aStock !== bStock) return aStock - bStock;
+      return (Number(a.price) || 0) - (Number(b.price) || 0);
+    }
+    if (sortMode === 'price_desc') {
+      if (aStock !== bStock) return aStock - bStock;
+      return (Number(b.price) || 0) - (Number(a.price) || 0);
+    }
+    return (a.name || '').localeCompare(b.name || '', 'vi', { sensitivity: 'base', numeric: true });
+  });
+}
+
+function setSortMode(mode, btn) {
+  sortMode = mode;
+  document.querySelectorAll('.sort-pill').forEach(function(el) { el.classList.remove('active'); });
+  if (btn) btn.classList.add('active');
+  renderPlans();
+}
+
+function toggleInStockOnly() {
+  onlyInStock = !onlyInStock;
+  var btn = document.getElementById('stockFilterBtn');
+  if (btn) btn.classList.toggle('active', onlyInStock);
+  renderPlans();
+}
+
 function cleanSnippet(detail) {
   if (!detail) return '';
   var s = String(detail)
@@ -1614,11 +1828,16 @@ function closeMobileCats() {
 }
 
 function loadData() {
-  fetch('./data/services.json?t=' + new Date().getTime(), { cache: 'no-store' })
+  var ts = new Date().getTime();
+  fetch('./data/services_public.json?t=' + ts, { cache: 'no-store' })
     .then(r => {
-      if (!r.ok) throw new Error("HTTP error " + r.status);
+      if (!r.ok) throw new Error("Fallback to services.json");
       return r.json();
     })
+    .catch(() => fetch('./data/services.json?t=' + ts, { cache: 'no-store' }).then(r => {
+      if (!r.ok) throw new Error("HTTP error " + r.status);
+      return r.json();
+    }))
     .then(data => {
       D = data || {};
       var keys = Object.keys(D).filter(function(k){ return k !== '_history'; });
@@ -1636,7 +1855,7 @@ function loadData() {
         curCat = keys[0];
         var visiblePlans = (D[curCat].plans || []).filter(p => !p.hidden);
         if (visiblePlans.length) {
-          var sortedFirst = visiblePlans.slice().sort((a,b) => (a.name||'').localeCompare(b.name||'', 'vi', { numeric: true }));
+          var sortedFirst = sortPlansList(visiblePlans, D[curCat].name);
           selPlan = sortedFirst[0];
         } else {
           selPlan = null;
@@ -1645,7 +1864,7 @@ function loadData() {
       render();
     })
     .catch(() => {
-      document.getElementById('plansContainer').innerHTML = '<div style="padding:40px;text-align:center;color:#ef4444;font-size:14px;">Chưa tải được dữ liệu data/services.json. Vui lòng kiểm tra lại file!</div>';
+      document.getElementById('plansContainer').innerHTML = '<div style="padding:40px;text-align:center;color:#ef4444;font-size:14px;">Chưa tải được dữ liệu bảng giá. Vui lòng thử tải lại trang!</div>';
     });
 }
 
@@ -1737,7 +1956,7 @@ function renderCategories() {
       curCat = k;
       var visibleK = (D[k].plans || []).filter(p => !p.hidden);
       if (visibleK.length) {
-        var sorted = visibleK.slice().sort((a,b) => (a.name||'').localeCompare(b.name||'', 'vi', { numeric: true }));
+        var sorted = sortPlansList(visibleK, D[k].name);
         selPlan = sorted[0];
       } else {
         selPlan = null;
@@ -1760,20 +1979,38 @@ function renderPlans() {
       (D[k].plans || []).filter(function(p) { return !p.hidden; }).forEach(p => {
         var rawStr = ((p.name || '') + ' ' + (p.detail || '') + ' ' + (p.source || '') + ' ' + (D[k].name || '')).toLowerCase();
         var cleanStr = removeVietnameseTones(rawStr);
-        if (rawStr.indexOf(kw) !== -1 || cleanStr.indexOf(cleanKw) !== -1) {
+        if ((rawStr.indexOf(kw) !== -1 || cleanStr.indexOf(cleanKw) !== -1) && (!onlyInStock || isPlanInStock(p))) {
           found.push({ catKey: k, catName: D[k].name, plan: p });
         }
       });
     });
 
-    // Sắp xếp kết quả tìm kiếm theo tên A-Z
-    found.sort((a, b) => (a.plan.name || '').localeCompare(b.plan.name || '', 'vi', { numeric: true }));
+    // Sắp xếp kết quả tìm kiếm theo chế độ người dùng chọn
+    found.sort(function(a, b) {
+      var aStock = isPlanInStock(a.plan) ? 0 : 1;
+      var bStock = isPlanInStock(b.plan) ? 0 : 1;
+      if (sortMode === 'price_asc') {
+        if (aStock !== bStock) return aStock - bStock;
+        return (Number(a.plan.price) || 0) - (Number(b.plan.price) || 0);
+      }
+      if (sortMode === 'price_desc') {
+        if (aStock !== bStock) return aStock - bStock;
+        return (Number(b.plan.price) || 0) - (Number(a.plan.price) || 0);
+      }
+      if (sortMode === 'popular') {
+        if (aStock !== bStock) return aStock - bStock;
+        var aHot = isHotPlan(a.plan.name, a.catName) ? 0 : 1;
+        var bHot = isHotPlan(b.plan.name, b.catName) ? 0 : 1;
+        if (aHot !== bHot) return aHot - bHot;
+      }
+      return (a.plan.name || '').localeCompare(b.plan.name || '', 'vi', { sensitivity: 'base', numeric: true });
+    });
 
     document.getElementById('currentCatTitle').textContent = `Kết quả: "${kw}"`;
     document.getElementById('currentCatCount').textContent = `${found.length} gói`;
 
     if (!found.length) {
-      container.innerHTML = '<div style="padding:40px;text-align:center;color:#64748b">Không tìm thấy gói nào phù hợp với từ khóa "<b>' + kw + '</b>". Thử tìm không dấu hoặc từ khóa ngắn hơn.</div>';
+      container.innerHTML = '<div style="padding:40px;text-align:center;color:#64748b">Không tìm thấy gói nào phù hợp với từ khóa "<b>' + kw + '</b>". Thử tìm không dấu hoặc bỏ lọc tồn kho.</div>';
       selPlan = null;
       renderDetail('');
       return;
@@ -1796,17 +2033,25 @@ function renderPlans() {
 
   document.getElementById('currentCatTitle').textContent = cat.name;
 
-  // SẮP XẾP SẢN PHẨM THEO TÊN (A -> Z)
-  var plans = (cat.plans || []).filter(function(p) { return !p.hidden; }).slice();
-  plans.sort(function(a, b) {
-    return (a.name || '').localeCompare(b.name || '', 'vi', { sensitivity: 'base', numeric: true });
+  var plans = (cat.plans || []).filter(function(p) {
+    if (p.hidden) return false;
+    if (onlyInStock && !isPlanInStock(p)) return false;
+    return true;
   });
+  plans = sortPlansList(plans, cat.name);
 
   document.getElementById('currentCatCount').textContent = `${plans.length} gói`;
 
   if (!plans.length) {
-    container.innerHTML = '<div style="padding:40px;text-align:center;color:#64748b">Danh mục này hiện chưa có gói nào.</div>';
+    container.innerHTML = '<div style="padding:40px;text-align:center;color:#64748b">Hiện không có gói nào phù hợp bộ lọc.</div>';
+    selPlan = null;
+    renderDetail(cat.name);
     return;
+  }
+
+  if (window.innerWidth > 768 && (!selPlan || !plans.some(function(x) { return x.id === selPlan.id; }))) {
+    selPlan = plans[0];
+    renderDetail(cat.name);
   }
 
   plans.forEach(p => {
@@ -1830,6 +2075,7 @@ function createPlanCard(catName, p, catKey) {
   var stockHtml = `<span class="tag ${stock.isOut ? 'out-stock' : 'in-stock'}">${stock.tag}</span>`;
   var displayDur = getPlanDuration(p);
   var displayForm = getPlanForm(p);
+  var displayWarr = getPlanWarranty(p);
   var snippetText = cleanSnippet(p.detail);
   var zaloMsg = encodeURIComponent(`Chào shop, mình muốn mua gói [${catName}] ${p.name} giá ${money(p.price)}. Còn hàng không shop?`);
 
@@ -1842,7 +2088,7 @@ function createPlanCard(catName, p, catKey) {
           <div class="plan-sub">
             ${isHotPlan(p.name, catName) ? '<span class="tag tag-hot">🔥 Hot</span>' : ''}
             ${displayDur && displayDur !== 'Theo gói' ? `<span class="tag">⏱️ ${displayDur}</span>` : ''}
-            ${p.source ? `<span class="tag">🛡️ ${p.source}</span>` : ''}
+            ${displayWarr.badge ? `<span class="tag ${displayWarr.badgeClass}">${displayWarr.badge}</span>` : ''}
             ${stockHtml}
           </div>
           ${snippetText ? `<div class="plan-snippet">${snippetText}</div>` : ''}
@@ -1866,6 +2112,7 @@ function createPlanCard(catName, p, catKey) {
 
       <div class="spec-list">
         <div class="spec-row"><span>Thời hạn:</span><span>${displayDur}</span></div>
+        <div class="spec-row"><span>Bảo hành:</span><span>${displayWarr.text}</span></div>
         <div class="spec-row"><span>Hình thức:</span><span>${displayForm}</span></div>
       </div>
 
@@ -1921,6 +2168,7 @@ function renderDetail(catName) {
   var stock = getStockInfo(p);
   var displayDur = getPlanDuration(p);
   var displayForm = getPlanForm(p);
+  var displayWarr = getPlanWarranty(p);
   var zaloMsg = encodeURIComponent(`Chào shop, mình muốn mua gói [${catName}] ${p.name} giá ${money(p.price)}. Còn hàng không shop?`);
 
   var detailLogo = getPlanLogo(curCat, p.name);
@@ -1949,6 +2197,7 @@ function renderDetail(catName) {
     <div class="spec-list">
       <div class="spec-row"><span>Danh mục:</span><span>${catName}</span></div>
       <div class="spec-row"><span>Thời hạn:</span><span>${displayDur}</span></div>
+      <div class="spec-row"><span>Bảo hành:</span><span>${displayWarr.text}</span></div>
       <div class="spec-row"><span>Hình thức:</span><span>${displayForm}</span></div>
     </div>
 
@@ -1978,16 +2227,25 @@ function removeVietnameseTones(str) {
 
 function syncSelectedPlanToCurrentCat() {
   if (!D[curCat]) { selPlan = null; return; }
-  var visiblePlans = (D[curCat].plans || []).filter(function(p) { return !p.hidden; });
+  var visiblePlans = (D[curCat].plans || []).filter(function(p) {
+    if (p.hidden) return false;
+    if (onlyInStock && !isPlanInStock(p)) return false;
+    return true;
+  });
   if (!visiblePlans.length) { selPlan = null; return; }
   var stillInCat = selPlan && visiblePlans.some(function(p) { return p.id === selPlan.id; });
   if (!stillInCat) {
-    var sorted = visiblePlans.slice().sort(function(a, b) {
-      return (a.name || '').localeCompare(b.name || '', 'vi', { sensitivity: 'base', numeric: true });
-    });
+    var sorted = sortPlansList(visiblePlans, D[curCat].name);
     selPlan = sorted[0];
   }
 }
+
+window.addEventListener('scroll', function() {
+  var btn = document.getElementById('btnScrollTop');
+  if (btn) {
+    btn.classList.toggle('visible', window.scrollY > 360);
+  }
+}, { passive: true });
 
 function clearSearch() {
   var inp = document.getElementById('searchInp');
@@ -2034,9 +2292,9 @@ document.addEventListener('DOMContentLoaded', loadData);
       -ms-user-select: none;
       user-select: none;
     }
-    input, textarea, select {
-      -webkit-user-select: auto !important;
-      user-select: auto !important;
+    input, textarea, select, .desc-box, .desc-box * {
+      -webkit-user-select: text !important;
+      user-select: text !important;
     }
   </style>
   <script>
