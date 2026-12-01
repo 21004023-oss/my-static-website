@@ -25679,18 +25679,24 @@
       {
         "id": "p-1796138935406",
         "name": "Gmail Vip-Hãy đọc mô tả",
-        "price": 47000,
+        "price": 50000,
         "cost_price": 37000,
-        "stock": 632,
-        "stock_text": "Còn 632",
+        "stock": 1264,
+        "stock_text": "Còn 1264",
         "duration": "1 Tháng",
-        "detail": "➕ Thêm: 500\n📦 Tồn kho hiện tại: 632\n💰 Giá: 37.000đ",
+        "detail": "➕ Thêm: 500\n📦 Tồn kho hiện tại: 632\n💰 Giá: 40.000đ",
         "sources": {
           "taphoathomap_bot": {
             "stock": 632,
             "cost_price": 37000,
             "selling_price": 47000,
             "updated": "22:28 01/12/2026"
+          },
+          "piggyai99_bot": {
+            "stock": 632,
+            "cost_price": 40000,
+            "selling_price": 50000,
+            "updated": "22:29 01/12/2026"
           }
         },
         "cheapest_source": {
@@ -31172,6 +31178,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796138941461",
+      "time": "22:29 - 01/12/2026",
+      "name": "Gmail Vip-Hãy đọc mô tả",
+      "bot": "piggyai99_bot",
+      "price": 50000,
+      "costPrice": 40000,
+      "stockAfter": 1264,
+      "catKey": "gmail",
+      "msgKey": "📧GmailVip-Hãyđọcmôtả➕Thêm:500📦Tồnkhohiệntại:632💰Giá:40.000đ"
+    },
+    {
       "id": "hist-1796138935406",
       "time": "22:28 - 01/12/2026",
       "name": "Gmail Vip-Hãy đọc mô tả",
@@ -32259,17 +32276,6 @@
       "stockAfter": 100,
       "catKey": "chatgpt",
       "msgKey": "⭐APICodexAstra200$1thángBHF➕Thêm:100📦Tồnkhohiệntại:100💰Giá:350.000đ"
-    },
-    {
-      "id": "hist-1796071047072",
-      "time": "03:37 - 01/12/2026",
-      "name": "API Claude 300$ 1 tháng BHF",
-      "bot": "sieuthistore_bot",
-      "price": 540000,
-      "costPrice": 490000,
-      "stockAfter": 300,
-      "catKey": "claude",
-      "msgKey": "🧠APIClaude300$1thángBHF➕Thêm:300📦Tồnkhohiệntại:300💰Giá:490.000đ"
     }
   ],
   "vidiq": {
