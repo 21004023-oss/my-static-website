@@ -11611,6 +11611,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796223845435",
+        "name": "Slot] Gemini Pro , GG 5TB Hạn 5-6 Tháng, Bảo hành Full",
+        "price": 140000,
+        "cost_price": 120000,
+        "stock": 28,
+        "stock_text": "Còn 28",
+        "duration": "6 Tháng",
+        "detail": "Gói Slot] Gemini Pro , GG 5TB Hạn 5-6 Tháng, Bảo hành Full bảo hành uy tín.",
+        "sources": {
+          "khommo_market_bot": {
+            "stock": 28,
+            "cost_price": 120000,
+            "selling_price": 140000,
+            "updated": "22:04 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@khommo_market_bot",
+          "cost_price": 120000,
+          "stock": 28
+        },
+        "import_note": "Nhập: @khommo_market_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31412,6 +31438,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223845435",
+      "time": "22:04 - 02/12/2026",
+      "name": "Slot] Gemini Pro , GG 5TB Hạn 5-6 Tháng, Bảo hành Full",
+      "bot": "khommo_market_bot",
+      "price": 140000,
+      "costPrice": 120000,
+      "stockAfter": 28,
+      "catKey": "google-veo",
+      "msgKey": "[Slot]GeminiPro,GG5TBHạn5-6Tháng,BảohànhFull💲Giá:120.000VND(~$4.6154)➕Thêm:28📦Tồ"
+    },
+    {
       "id": "hist-1796223829655",
       "time": "22:03 - 02/12/2026",
       "name": "Grok Plus 30 ngày KBH",
@@ -32499,17 +32536,6 @@
       "stockAfter": 21,
       "catKey": "muse-ai",
       "msgKey": "⭐MUSE.AI-2TỶTOKEN(KBH)➕Thêm:23📦Tồnkhohiệntại:21💰Giá:12.000đ"
-    },
-    {
-      "id": "hist-1796222271592",
-      "time": "21:37 - 02/12/2026",
-      "name": "ChatGPT có offer PLUS 0$  1 tháng - KBH",
-      "bot": "taphoathomap_bot",
-      "price": 20000,
-      "costPrice": 10000,
-      "stockAfter": 59,
-      "catKey": "chatgpt",
-      "msgKey": "🤖ChatGPTcóofferPLUS0$1tháng-KBH➕Thêm:59📦Tồnkhohiệntại:59💰Giá:10.000đ"
     }
   ],
   "vidiq": {
