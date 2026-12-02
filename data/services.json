@@ -17842,24 +17842,24 @@
       {
         "id": "p-1796031473728",
         "name": "Muse AI",
-        "price": 10500,
-        "cost_price": 500,
-        "stock": 4727,
-        "stock_text": "Còn 4727",
+        "price": 13000,
+        "cost_price": 3000,
+        "stock": -1,
+        "stock_text": "Vô cực (∞)",
         "duration": "1 Tháng",
         "detail": "Gói Muse AI bảo hành uy tín.",
         "sources": {
           "khommo_market_bot": {
-            "stock": 4727,
-            "cost_price": 500,
-            "selling_price": 10500,
-            "updated": "16:37 30/11/2026"
+            "stock": -1,
+            "cost_price": 3000,
+            "selling_price": 13000,
+            "updated": "21:52 02/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@khommo_market_bot",
-          "cost_price": 500,
-          "stock": 4727
+          "cost_price": 3000,
+          "stock": -1
         },
         "import_note": "Nhập: @khommo_market_bot",
         "hidden": false,
@@ -31282,6 +31282,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223171122",
+      "time": "21:52 - 02/12/2026",
+      "name": "Muse AI",
+      "bot": "khommo_market_bot",
+      "price": 13000,
+      "costPrice": 3000,
+      "stockAfter": -1,
+      "catKey": "muse-ai",
+      "msgKey": "📦MuseAIBuffMuse1-30BToken💲Giá:3.000VND(~$0.1154)📦Tồnkhohiệntại:∞MUSEAI2BTOKEN[BH"
+    },
+    {
       "id": "hist-1796223152144",
       "time": "21:52 - 02/12/2026",
       "name": "Suno Pro 1 tháng BH 1 Ngày",
@@ -32369,17 +32380,6 @@
       "stockAfter": 58,
       "catKey": "chatgpt",
       "msgKey": "🤖❤️‍🔥[KING]ChatGPTPlus1Tháng(BH20D)➕Thêm:10📦Tồnkhohiệntại:28💰Giá:120.000đ"
-    },
-    {
-      "id": "hist-1796221606173",
-      "time": "21:26 - 02/12/2026",
-      "name": "❤️‍🔥[KING] Chat GPT Plus 1 Tháng ( BH 20D )",
-      "bot": "sieuthistore_bot",
-      "price": 170000,
-      "costPrice": 150000,
-      "stockAfter": 30,
-      "catKey": "chatgpt",
-      "msgKey": "🤖❤️‍🔥[KING]ChatGPTPlus1Tháng(BH20D)➕Thêm:2📦Tồnkhohiệntại:30💰Giá:150.000đ"
     }
   ],
   "vidiq": {
