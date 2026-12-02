@@ -2490,10 +2490,10 @@
             "updated": "22:30 04/11/2026"
           },
           "taphoathomap_bot": {
-            "stock": 19,
+            "stock": 21,
             "cost_price": 300000,
             "selling_price": 330000,
-            "updated": "06:07 02/12/2026"
+            "updated": "21:29 02/12/2026"
           }
         },
         "needs_review": false,
@@ -2502,7 +2502,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 300000,
-          "stock": 19
+          "stock": 21
         }
       },
       {
@@ -31217,6 +31217,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796221764575",
+      "time": "21:29 - 02/12/2026",
+      "name": "Chatgpt Business Slot (Chính Chủ) 1 THÁNG - BHF",
+      "bot": "taphoathomap_bot",
+      "price": 330000,
+      "costPrice": 300000,
+      "stockAfter": -1,
+      "catKey": "chatgpt",
+      "msgKey": "🤖ChatgptBusinessSlot(ChínhChủ)1THÁNG-BHF➕Thêm:1📦Tồnkhohiệntại:21💰Giá:300.000đ"
+    },
+    {
       "id": "hist-1796221747884",
       "time": "21:29 - 02/12/2026",
       "name": "Slot Youtube Premium 3 Tháng BHF",
@@ -32304,17 +32315,6 @@
       "stockAfter": 467,
       "catKey": "higgsfield",
       "msgKey": "🎬HiggsfieldGenjutsuhạn1tháng-BH24h➕Thêm:110📦Tồnkhohiệntại:135💰Giá:45.000đ"
-    },
-    {
-      "id": "hist-1796171773525",
-      "time": "07:36 - 02/12/2026",
-      "name": "Higgsfield 2 video Genjutsu (Có 1080p) hạn 1 tháng BH 48h",
-      "bot": "piggyai99_bot",
-      "price": 50000,
-      "costPrice": 40000,
-      "stockAfter": 116,
-      "catKey": "higgsfield",
-      "msgKey": "🎬Higgsfield2videoGenjutsu(Có1080p)hạn1thángBH48h➕Thêm:42📦Tồnkhohiệntại:58💰Giá:40"
     }
   ],
   "vidiq": {
