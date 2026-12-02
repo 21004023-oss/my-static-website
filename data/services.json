@@ -21720,16 +21720,16 @@
         "id": "p-1792003618063",
         "name": "NordVPN 3 Ngày BHF",
         "price": 35000,
-        "stock": 14,
-        "stock_text": "Còn 14",
+        "stock": 20,
+        "stock_text": "Còn 20",
         "duration": "3 Ngày",
         "detail": "Định dạng: Email|Pass\n✏️",
         "sources": {
           "taphoathomap_bot": {
-            "stock": 4,
+            "stock": 10,
             "cost_price": 15000,
             "selling_price": 25000,
-            "updated": "02:10 02/12/2026"
+            "updated": "22:08 02/12/2026"
           },
           "sieuthistore_bot": {
             "stock": 10,
@@ -21742,7 +21742,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 15000,
-          "stock": 4
+          "stock": 10
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -31490,6 +31490,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796224096298",
+      "time": "22:08 - 02/12/2026",
+      "name": "NordVPN 3 Ngày BHF",
+      "bot": "taphoathomap_bot",
+      "price": 25000,
+      "costPrice": 15000,
+      "stockAfter": 20,
+      "catKey": "nordvpn",
+      "msgKey": "🛡️NordVPN3NgàyBHF➕Thêm:10📦Tồnkhohiệntại:10💰Giá:15.000đ"
+    },
+    {
       "id": "hist-1796224081750",
       "time": "22:08 - 02/12/2026",
       "name": "Gmail reg tay date 2023-2025 có 2FA",
@@ -32577,17 +32588,6 @@
       "stockAfter": 238,
       "catKey": "capcut",
       "msgKey": "✂️CapCutProVIP6Tháng-BHF➕Thêm:16📦Tồnkhohiệntại:16💰Giá:280.000đ"
-    },
-    {
-      "id": "hist-1796222517817",
-      "time": "21:41 - 02/12/2026",
-      "name": "Open Art 12K credit 30D BH 24H",
-      "bot": "taphoathomap_bot",
-      "price": 330000,
-      "costPrice": 300000,
-      "stockAfter": 4,
-      "catKey": "khac",
-      "msgKey": "⭐OpenArt12Kcredit30DBH24H➕Thêm:3📦Tồnkhohiệntại:4💰Giá:300.000đ"
     }
   ],
   "vidiq": {
