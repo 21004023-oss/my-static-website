@@ -344,22 +344,22 @@
         "name": "Slot Netflix Premium 4K 25-30 Ngày BHF",
         "price": 110000,
         "cost_price": 100000,
-        "stock": 8,
-        "stock_text": "Còn 8",
+        "stock": 40,
+        "stock_text": "Còn 40",
         "duration": "1 Tháng",
         "detail": "Gói Slot Netflix Premium 4K 25-30 Ngày BHF bảo hành uy tín.",
         "sources": {
           "sieuthistore_bot": {
-            "stock": 8,
+            "stock": 40,
             "cost_price": 100000,
             "selling_price": 110000,
-            "updated": "22:01 28/11/2026"
+            "updated": "21:51 02/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@sieuthistore_bot",
           "cost_price": 100000,
-          "stock": 8
+          "stock": 40
         },
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
@@ -31282,6 +31282,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223062272",
+      "time": "21:51 - 02/12/2026",
+      "name": "Slot Netflix Premium 4K 25-30 Ngày BHF",
+      "bot": "sieuthistore_bot",
+      "price": 110000,
+      "costPrice": 100000,
+      "stockAfter": 40,
+      "catKey": "netflix",
+      "msgKey": "🎬SlotNetflixPremium4K25-30NgàyBHF➕Thêm:25📦Tồnkhohiệntại:40💰Giá:100.000đ"
+    },
+    {
       "id": "hist-1796223042256",
       "time": "21:50 - 02/12/2026",
       "name": "Gmail random new",
@@ -32369,17 +32380,6 @@
       "stockAfter": 282,
       "catKey": "higgsfield",
       "msgKey": "🎬HiggsfieldGenjutsuhạn1tháng-BH24h➕Thêm:60📦Tồnkhohiệntại:60💰Giá:20.000đ"
-    },
-    {
-      "id": "hist-1796221487998",
-      "time": "21:24 - 02/12/2026",
-      "name": "Link Gemini Plus 400GB 1 Năm BH 1 Ngày",
-      "bot": "sieuthistore_bot",
-      "price": 65000,
-      "costPrice": 55000,
-      "stockAfter": 0,
-      "catKey": "google-veo",
-      "msgKey": "☁️LinkGeminiPlus400GB1NămBH1Ngày➕Thêm:20📦Tồnkhohiệntại:0💰Giá:55.000đ"
     }
   ],
   "vidiq": {
