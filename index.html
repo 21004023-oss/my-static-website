@@ -1484,7 +1484,7 @@
     .toast-copy-box.show { transform: translateX(-50%) translateY(0) scale(1); opacity: 1; }
 
     .btn-scroll-top {
-      position: fixed; bottom: 22px; right: 22px; z-index: 95; width: 42px; height: 42px;
+      position: fixed; bottom: 86px; right: 22px; z-index: 95; width: 42px; height: 42px;
       border-radius: 50%; border: 1px solid var(--line-strong); background: rgba(255,255,255,0.95);
       color: var(--ink); cursor: pointer; display: flex; align-items: center; justify-content: center;
       box-shadow: var(--shadow-md); opacity: 0; pointer-events: none; transform: translateY(12px);
@@ -1521,11 +1521,13 @@
       .hs-card { padding: 14px; }
       .hs-card:nth-child(2), .hs-card:nth-child(4) { transform: none; }
 
-      .qv-modal { grid-template-columns: 1fr; max-height: 90vh; border-radius: 22px 22px 0 0; }
+      .qv-modal { grid-template-columns: 1fr; max-height: 90vh; border-radius: 22px 22px 0 0; overflow-y: auto; }
       .modal-backdrop { align-items: flex-end; padding: 0; }
       .qv-left { display: none; }
-      .qv-right { padding: 24px 18px 20px; max-height: 88vh; }
-      .qv-title { font-size: 20px; }
+      .qv-right { padding: 14px 18px 20px; max-height: 88vh; }
+      .qv-close { top: 14px; right: 14px; width: 34px; height: 34px; background: var(--stone); border: 1px solid var(--line-strong); box-shadow: 0 2px 8px rgba(17,17,17,0.08); }
+      .qv-grab { display: block; width: 40px; height: 4px; border-radius: 99px; background: #d4d4d8; margin: 0 auto 12px; flex-shrink: 0; }
+      .qv-title { font-size: 19px; padding-right: 40px; }
       .qv-price { font-size: 22px; }
 
       .cats-modal { max-height: 88vh; border-radius: 22px 22px 0 0; }
@@ -1578,6 +1580,7 @@
     }
 
     /* Mobile Quick-View Specs strip */
+    .qv-grab { display: none; }
     .qv-mobile-specs {
       display: none;
     }
@@ -2416,8 +2419,10 @@ function removeVietnameseTones(str) {
 function formatDisplayName(raw) {
   if (!raw) return '';
   var s = String(raw)
-    .replace(/^\s*\([^)]{1,24}(?:love|best|hot|sale|deal|vip|new)[^)]*\)\s*/i, '')
-    .replace(/^\s*(?:🔥|👑|⚡|💎|🌟|✨|🎉|🛒|🛡️)\s*/g, '')
+    // Xóa mọi tiền tố nguồn bot dạng (emoji + chữ) như (💚So Beautiful), (💕LoveV), (🌍Best)...
+    .replace(/^\s*\([^)]*[\u2600-\u27BF\uD83C-\uDBFF\uDC00-\uDFFF][^)]*\)\s*/g, '')
+    .replace(/^\s*\([^)]{1,24}(?:love|best|hot|sale|deal|vip|new|beautiful)[^)]*\)\s*/i, '')
+    .replace(/^\s*(?:🔥|👑|⚡|💎|🌟|✨|🎉|🛒|🛡️|💚|❤️|💙|💜|💛|🤍)\s*/g, '')
     .replace(/^\s*\[(?:bhf|hot|new|sale)\]\s*/i, '')
     .replace(/^\s*VIP\s*[·\.\-]\s*/i, '')
     .replace(/\s{2,}/g, ' ')
@@ -2869,6 +2874,16 @@ function openQuickView(catKey, planId) {
   var inCart = isInCart(p.id);
   var zaloMsg = encodeURIComponent(`Chào shop Quốc Bảo, mình muốn mua gói [${catName}] ${p.name} giá ${money(p.price)}. Còn hàng không shop?`);
 
+  var shortWarrMobile = (displayWarr.short || 'Theo gói').replace('Bảo hành trọn gói', 'Trọn gói');
+  var shortFormMobile = displayForm
+    .replace('Tài khoản dùng chung (Slot)', 'Dùng chung')
+    .replace('Nâng cấp chính chủ', 'Chính chủ')
+    .replace('Tài khoản cấp sẵn (Trial)', 'Cấp sẵn')
+    .replace('Tài khoản cấp sẵn', 'Cấp sẵn')
+    .replace('API Key / Credits', 'API Key')
+    .replace('Key / Mã kích hoạt', 'Mã kích hoạt')
+    .replace('Theo mô tả gói', 'Xem mô tả');
+
   var box = document.getElementById('qvModalContent');
   box.innerHTML = `
     <button class="qv-close" onclick="closeQuickView()" title="Đóng">
@@ -2891,6 +2906,7 @@ function openQuickView(catKey, planId) {
       </div>
     </div>
     <div class="qv-right">
+      <div class="qv-grab"></div>
       <div class="qv-cat-label">${catName}</div>
       <h3 class="qv-title">${displayName}</h3>
       <div class="qv-price-line">
@@ -2899,8 +2915,8 @@ function openQuickView(catKey, planId) {
       </div>
       <div class="qv-mobile-specs">
         <div class="qv-ms-item"><span class="qv-ms-label">Thời hạn</span><span class="qv-ms-val">${displayDur}</span></div>
-        <div class="qv-ms-item"><span class="qv-ms-label">Bảo hành</span><span class="qv-ms-val">${displayWarr.short || 'Theo gói'}</span></div>
-        <div class="qv-ms-item"><span class="qv-ms-label">Hình thức</span><span class="qv-ms-val">${displayForm}</span></div>
+        <div class="qv-ms-item"><span class="qv-ms-label">Bảo hành</span><span class="qv-ms-val">${shortWarrMobile}</span></div>
+        <div class="qv-ms-item"><span class="qv-ms-label">Hình thức</span><span class="qv-ms-val">${shortFormMobile}</span></div>
       </div>
       <div class="qv-desc-label">Mô tả chi tiết sản phẩm</div>
       <div class="qv-desc">${formatDetail(p.detail)}</div>
