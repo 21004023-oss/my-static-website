@@ -11559,6 +11559,32 @@
         "import_note": "Nhập: @khommo_market_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796223436762",
+        "name": "API Gemini 50$ 1 tháng BHF",
+        "price": 169000,
+        "cost_price": 149000,
+        "stock": 500,
+        "stock_text": "Còn 500",
+        "duration": "1 Tháng",
+        "detail": "Gói API Gemini 50$ 1 tháng BHF bảo hành uy tín.",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 500,
+            "cost_price": 149000,
+            "selling_price": 169000,
+            "updated": "21:57 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 149000,
+          "stock": 500
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31360,6 +31386,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223436762",
+      "time": "21:57 - 02/12/2026",
+      "name": "API Gemini 50$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 169000,
+      "costPrice": 149000,
+      "stockAfter": 500,
+      "catKey": "google-veo",
+      "msgKey": "☁️APIGemini50$1thángBHF➕Thêm:500📦Tồnkhohiệntại:500💰Giá:149.000đ"
+    },
+    {
       "id": "hist-1796223419599",
       "time": "21:56 - 02/12/2026",
       "name": "Muse Ai 1B Token KBH <3",
@@ -32447,17 +32484,6 @@
       "stockAfter": 33,
       "catKey": "capcut",
       "msgKey": "✂️CapcutProTEAM30DBH30ngày➕Thêm:30📦Tồnkhohiệntại:28💰Giá:45.000đ"
-    },
-    {
-      "id": "hist-1796221871173",
-      "time": "21:31 - 02/12/2026",
-      "name": "ADMIN CHAT GPT BUSINESS 5 SLOT X2 QUOTA 1 THÁNG BẢO HÀNH 24H",
-      "bot": "ntnshopre_bot",
-      "price": 310000,
-      "costPrice": 280000,
-      "stockAfter": 3,
-      "catKey": "chatgpt",
-      "msgKey": "🤖ADMINCHATGPTBUSINESS5SLOTX2QUOTA1THÁNGBẢOHÀNH24H➕Thêm:1📦Tồnkhohiệntại:3💰Giá:280"
     }
   ],
   "vidiq": {
