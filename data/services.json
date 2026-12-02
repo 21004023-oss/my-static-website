@@ -2288,22 +2288,22 @@
         "name": "Spotify Premium 3 Tháng ( BH 15 Ngày)",
         "price": 40000,
         "cost_price": 30000,
-        "stock": 4,
-        "stock_text": "Còn 4",
+        "stock": 8,
+        "stock_text": "Còn 8",
         "duration": "3 Tháng",
         "detail": "Định  dạng : Mail | Pass ( Spotify)\n- Nhập mail chúng tôi cấp để đăng nhập, khi yêu cầu mã về mail thì chọn dùng mật khẩu đăng nhập vào nhập pass chúng tôi cấp\nSupport : @khommovn\n✏️ Nhập số lượng muốn mua (1–9):",
         "sources": {
           "khommo_market_bot": {
-            "stock": 4,
+            "stock": 8,
             "cost_price": 30000,
             "selling_price": 40000,
-            "updated": "23:59 01/12/2026"
+            "updated": "21:48 02/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@khommo_market_bot",
           "cost_price": 30000,
-          "stock": 4
+          "stock": 8
         },
         "import_note": "Nhập: @khommo_market_bot",
         "hidden": false,
@@ -31282,6 +31282,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796222909019",
+      "time": "21:48 - 02/12/2026",
+      "name": "Spotify Premium 3 Tháng ( BH 15 Ngày)",
+      "bot": "khommo_market_bot",
+      "price": 40000,
+      "costPrice": 30000,
+      "stockAfter": 8,
+      "catKey": "spotify",
+      "msgKey": "SpotifyPremium3Tháng(BH15Ngày)💲Giá:30.000VND(~$1.1538)📦Tồnkhohiệntại:8"
+    },
+    {
       "id": "hist-1796222893175",
       "time": "21:48 - 02/12/2026",
       "name": "Gmail random new",
@@ -32369,17 +32380,6 @@
       "stockAfter": 342,
       "catKey": "deepseek",
       "msgKey": "⭐APIDeepseek100$1thángBHF➕Thêm:100📦Tồnkhohiệntại:94💰Giá:159.000đ"
-    },
-    {
-      "id": "hist-1796221347925",
-      "time": "21:22 - 02/12/2026",
-      "name": "Gói VIP 2. API MUSE - Tạo 2000 video - 1 tháng BH 15 Ngày",
-      "bot": "sieuthistore_bot",
-      "price": 430000,
-      "costPrice": 380000,
-      "stockAfter": 14,
-      "catKey": "muse-ai",
-      "msgKey": "⭐GóiVIP2.APIMUSE-Tạo2000video-1thángBH15Ngày➕Thêm:6📦Tồnkhohiệntại:7💰Giá:380.000đ"
     }
   ],
   "vidiq": {
