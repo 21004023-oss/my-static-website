@@ -13327,6 +13327,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796221640070",
+        "name": "Grok API 30$ 1 tháng BHF",
+        "price": 110000,
+        "cost_price": 100000,
+        "stock": 300,
+        "stock_text": "Còn 300",
+        "duration": "1 Tháng",
+        "detail": "Gói Grok API 30$ 1 tháng BHF bảo hành uy tín.",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 300,
+            "cost_price": 100000,
+            "selling_price": 110000,
+            "updated": "21:27 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 100000,
+          "stock": 300
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31139,6 +31165,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796221640070",
+      "time": "21:27 - 02/12/2026",
+      "name": "Grok API 30$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 110000,
+      "costPrice": 100000,
+      "stockAfter": 300,
+      "catKey": "grok",
+      "msgKey": "⚡GrokAPI30$1thángBHF➕Thêm:300📦Tồnkhohiệntại:300💰Giá:100.000đ"
+    },
+    {
       "id": "hist-1796221622005",
       "time": "21:27 - 02/12/2026",
       "name": "❤️‍🔥[KING] Chat GPT Plus 1 Tháng ( BH 20D )",
@@ -32226,17 +32263,6 @@
       "stockAfter": 658,
       "catKey": "chatgpt",
       "msgKey": "🤖ChatGPTTrialcóoffer1tháng-KBH➕Thêm:212📦Tồnkhohiệntại:658💰Giá:16.000đ"
-    },
-    {
-      "id": "hist-1796170658039",
-      "time": "07:17 - 02/12/2026",
-      "name": "Gmail reg tay date 2023-2025 có 2FA",
-      "bot": "sieuthistore_bot",
-      "price": 45000,
-      "costPrice": 35000,
-      "stockAfter": 47,
-      "catKey": "gmail",
-      "msgKey": "📧Gmailregtaydate2023-2025có2FA➕Thêm:35📦Tồnkhohiệntại:47💰Giá:35.000đ"
     }
   ],
   "vidiq": {
