@@ -24464,16 +24464,16 @@
         "name": "Gmail random new",
         "price": 35000,
         "cost_price": 22000,
-        "stock": 56,
-        "stock_text": "Còn 56",
+        "stock": 63,
+        "stock_text": "Còn 63",
         "duration": "1 Tháng",
         "detail": "Định dạng username|pass\nKhách lấy mail về vui lòng tự bảo mật tài khoản của mình để tránh những phát sinh không cần thiết\nBảo hành 24h login hết bảo hành\n✏️",
         "sources": {
           "sieuthistore_bot": {
-            "stock": 26,
+            "stock": 33,
             "cost_price": 25000,
             "selling_price": 35000,
-            "updated": "21:50 02/12/2026"
+            "updated": "22:01 02/12/2026"
           },
           "taphoathomap_bot": {
             "stock": 11,
@@ -31412,6 +31412,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223704194",
+      "time": "22:01 - 02/12/2026",
+      "name": "Gmail random new",
+      "bot": "sieuthistore_bot",
+      "price": 35000,
+      "costPrice": 25000,
+      "stockAfter": 63,
+      "catKey": "gmail",
+      "msgKey": "📧Gmailrandomnew➕Thêm:14📦Tồnkhohiệntại:33💰Giá:25.000đ"
+    },
+    {
       "id": "hist-1796223688139",
       "time": "22:01 - 02/12/2026",
       "name": "Gói VIP 1. API MUSE - Tạo 333 video - 1 tháng BH 15 Ngày",
@@ -32499,17 +32510,6 @@
       "stockAfter": 126,
       "catKey": "chatgpt",
       "msgKey": "🤖CHATGPTPLUS1tháng-BH6H➕Thêm:1📦Tồnkhohiệntại:71💰Giá:70.000đ"
-    },
-    {
-      "id": "hist-1796222129956",
-      "time": "21:35 - 02/12/2026",
-      "name": "API Vô hạn Unlimit Token Claude 1 Ngày (20rpm) - KBH",
-      "bot": "taphoathomap_bot",
-      "price": 405000,
-      "costPrice": 355000,
-      "stockAfter": 19,
-      "catKey": "claude",
-      "msgKey": "🧠APIVôhạnUnlimitTokenClaude1Ngày(20rpm)-KBH➕Thêm:20📦Tồnkhohiệntại:19💰Giá:355.000"
     }
   ],
   "vidiq": {
