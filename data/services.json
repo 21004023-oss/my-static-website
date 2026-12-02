@@ -27447,6 +27447,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796223311652",
+        "name": "Kênh tiktok có studio và giỏ hàng 800-3k fl thật",
+        "price": 450000,
+        "cost_price": 400000,
+        "stock": 8,
+        "stock_text": "Còn 8",
+        "duration": "1 Tháng",
+        "detail": "Gói Kênh tiktok có studio và giỏ hàng 800-3k fl thật bảo hành uy tín.",
+        "sources": {
+          "taphoathomap_bot": {
+            "stock": 8,
+            "cost_price": 400000,
+            "selling_price": 450000,
+            "updated": "21:55 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@taphoathomap_bot",
+          "cost_price": 400000,
+          "stock": 8
+        },
+        "import_note": "Nhập: @taphoathomap_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31308,6 +31334,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223311652",
+      "time": "21:55 - 02/12/2026",
+      "name": "Kênh tiktok có studio và giỏ hàng 800-3k fl thật",
+      "bot": "taphoathomap_bot",
+      "price": 450000,
+      "costPrice": 400000,
+      "stockAfter": 8,
+      "catKey": "tiktok",
+      "msgKey": "🎵Kênhtiktokcóstudiovàgiỏhàng800-3kflthật➕Thêm:8📦Tồnkhohiệntại:8💰Giá:400.000đ"
+    },
+    {
       "id": "hist-1796223296543",
       "time": "21:54 - 02/12/2026",
       "name": "API Gemini 100$ 1 tháng BHF",
@@ -32395,17 +32432,6 @@
       "stockAfter": -1,
       "catKey": "chatgpt",
       "msgKey": "🤖ChatgptBusinessSlot(ChínhChủ)1THÁNG-BHF➕Thêm:1📦Tồnkhohiệntại:21💰Giá:300.000đ"
-    },
-    {
-      "id": "hist-1796221747884",
-      "time": "21:29 - 02/12/2026",
-      "name": "Slot Youtube Premium 3 Tháng BHF",
-      "bot": "piggyai99_bot",
-      "price": 105000,
-      "costPrice": 95000,
-      "stockAfter": 34995,
-      "catKey": "youtube",
-      "msgKey": "▶️SlotYoutubePremium3ThángBHF➕Thêm:2📦Tồnkhohiệntại:901💰Giá:95.000đ"
     }
   ],
   "vidiq": {
