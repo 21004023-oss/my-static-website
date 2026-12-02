@@ -2872,12 +2872,11 @@ function clearSearch() {
   renderPopularTabs(); renderPlans(); renderSearchSuggestions(''); inp.focus();
 }
 
-/* Boot & Data Fetch */
+/* Boot & Data Fetch (chỉ tải bản công khai sạch, không tham chiếu dữ liệu nội bộ) */
 function loadData() {
   var ts = new Date().getTime();
   fetch('./data/services_public.json?t=' + ts, { cache: 'no-store' })
-    .then(function(r) { if (!r.ok) throw new Error('Fallback'); return r.json(); })
-    .catch(function() { return fetch('./data/services.json?t=' + ts, { cache: 'no-store' }).then(function(r) { return r.json(); }); })
+    .then(function(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function(data) {
       D = data || {};
       var keys = Object.keys(D).filter(function(k){ return k !== '_history'; });
@@ -2961,6 +2960,56 @@ document.addEventListener('click', function(e) {
 });
 
 document.addEventListener('DOMContentLoaded', loadData);
+
+/* ============================================================ */
+/* SECURITY SHIELD: CHẶN F12, DEVTOOLS, VIEW SOURCE, CHUỘT PHẢI */
+/* ============================================================ */
+(function() {
+  // 1. Chặn chuột phải toàn trang
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    return false;
+  });
+
+  // 2. Chặn kéo thả nội dung & hình ảnh
+  document.addEventListener('dragstart', function(e) {
+    e.preventDefault();
+    return false;
+  });
+
+  // 3. Chặn phím tắt kiểm tra mã nguồn (Windows & macOS)
+  document.addEventListener('keydown', function(e) {
+    var key = (e.key || '').toLowerCase();
+    var ctrl = e.ctrlKey || e.metaKey;
+    if (
+      e.key === 'F12' || e.keyCode === 123 ||
+      (ctrl && e.shiftKey && (key === 'i' || key === 'j' || key === 'c' || key === 'k')) ||
+      (e.metaKey && e.altKey && (key === 'i' || key === 'j' || key === 'c' || key === 'u')) ||
+      (ctrl && (key === 'u' || key === 's'))
+    ) {
+      e.preventDefault();
+      e.stopPropagation();
+      return false;
+    }
+  }, true);
+
+  // 4. Phát hiện mở DevTools & tự động khóa hiển thị / xóa console
+  var _dtWarned = false;
+  setInterval(function() {
+    var wDiff = window.outerWidth - window.innerWidth;
+    var hDiff = window.outerHeight - window.innerHeight;
+    if ((wDiff > 170 || hDiff > 170) && window.innerWidth > 500) {
+      try { console.clear(); } catch(e) {}
+      if (!_dtWarned) {
+        _dtWarned = true;
+        try {
+          console.log('%cDỪNG LẠI!', 'color:#dc2626;font-size:32px;font-weight:800;');
+          console.log('%cTính năng dành cho nhà phát triển đã bị giới hạn để bảo vệ dữ liệu hệ thống.', 'font-size:14px;color:#111;');
+        } catch(e) {}
+      }
+    }
+  }, 1200);
+})();
 </script>
 </body>
 </html>
