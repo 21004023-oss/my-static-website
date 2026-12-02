@@ -11507,6 +11507,32 @@
         "import_note": "Nhập: @piggyai99_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796223296543",
+        "name": "API Gemini 100$ 1 tháng BHF",
+        "price": 219000,
+        "cost_price": 199000,
+        "stock": 500,
+        "stock_text": "Còn 500",
+        "duration": "1 Tháng",
+        "detail": "Gói API Gemini 100$ 1 tháng BHF bảo hành uy tín.",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 500,
+            "cost_price": 199000,
+            "selling_price": 219000,
+            "updated": "21:54 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 199000,
+          "stock": 500
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31282,6 +31308,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223296543",
+      "time": "21:54 - 02/12/2026",
+      "name": "API Gemini 100$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 219000,
+      "costPrice": 199000,
+      "stockAfter": 500,
+      "catKey": "google-veo",
+      "msgKey": "☁️APIGemini100$1thángBHF➕Thêm:500📦Tồnkhohiệntại:500💰Giá:199.000đ"
+    },
+    {
       "id": "hist-1796223281123",
       "time": "21:54 - 02/12/2026",
       "name": "TikTok Affiliate Có Giỏ Hàng",
@@ -32369,17 +32406,6 @@
       "stockAfter": 34995,
       "catKey": "youtube",
       "msgKey": "▶️SlotYoutubePremium3ThángBHF➕Thêm:2📦Tồnkhohiệntại:901💰Giá:95.000đ"
-    },
-    {
-      "id": "hist-1796221733654",
-      "time": "21:28 - 02/12/2026",
-      "name": "Grok API 100$ 1 tháng BHF",
-      "bot": "sieuthistore_bot",
-      "price": 240000,
-      "costPrice": 210000,
-      "stockAfter": 100,
-      "catKey": "grok",
-      "msgKey": "⚡GrokAPI100$1thángBHF➕Thêm:100📦Tồnkhohiệntại:100💰Giá:210.000đ"
     }
   ],
   "vidiq": {
