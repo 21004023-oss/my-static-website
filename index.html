@@ -31,7 +31,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -81,7 +81,7 @@
       -webkit-user-select: text !important;
     }
 
-    .serif { font-family: 'Playfair Display', Georgia, serif; }
+    .serif { font-family: 'Be Vietnam Pro', system-ui, sans-serif; }
 
     /* Top scroll progress hairline */
     .scroll-progress {
@@ -132,10 +132,10 @@
       cursor: pointer;
     }
     .brand-wordmark {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 22px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
       line-height: 1;
       color: var(--ink);
     }
@@ -411,18 +411,18 @@
       opacity: 0.4;
     }
     .hero-title {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(30px, 3.6vw, 48px);
-      font-weight: 600;
-      line-height: 1.15;
-      letter-spacing: -0.015em;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      font-size: clamp(28px, 3.3vw, 44px);
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.03em;
       color: var(--ink);
       margin-bottom: 16px;
     }
     .hero-title em {
-      font-style: italic;
-      font-weight: 500;
-      color: var(--ink-2);
+      font-style: normal;
+      font-weight: 800;
+      color: var(--blue);
     }
     .hero-desc {
       font-size: 14.5px;
@@ -675,10 +675,10 @@
       gap: 12px;
     }
     .catalog-title-row h2 {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(24px, 2.5vw, 34px);
-      font-weight: 600;
-      letter-spacing: -0.015em;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      font-size: clamp(22px, 2.3vw, 30px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
       color: var(--ink);
     }
     .catalog-count {
@@ -914,11 +914,11 @@
       position: absolute;
       bottom: 10px;
       right: 14px;
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 26px;
-      font-weight: 700;
-      color: rgba(17, 17, 17, 0.05);
-      letter-spacing: -0.02em;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: rgba(17, 17, 17, 0.045);
+      letter-spacing: -0.03em;
       pointer-events: none;
       line-height: 1;
     }
@@ -1188,10 +1188,11 @@
       margin-bottom: 8px;
     }
     .qv-title {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 24px;
-      font-weight: 600;
-      line-height: 1.28;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
       color: var(--ink);
       padding-right: 36px;
       margin-bottom: 12px;
@@ -1297,7 +1298,7 @@
       align-items: center;
       justify-content: space-between;
     }
-    .modal-head h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 600; }
+    .modal-head h3 { font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
     .icon-close-btn {
       width: 34px;
       height: 34px;
@@ -1579,10 +1580,10 @@
         <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
         <span>Hướng dẫn</span>
       </button>
-      <a href="https://zalo.me/0373996379" target="_blank" rel="noopener noreferrer" class="hdr-link hdr-zalo" title="Nhắn Zalo hỗ trợ">
+      <button class="hdr-link hdr-zalo" onclick="openZaloDirect()" title="Nhắn Zalo hỗ trợ">
         <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        <span>0373.996.379</span>
-      </a>
+        <span>Chat Zalo</span>
+      </button>
       <button class="hdr-link hdr-cart" onclick="openCartModal()" title="Đơn hàng đã chọn">
         <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
         <span class="cart-count-pill" id="hdrCartCount">0</span>
@@ -1605,7 +1606,7 @@
             <span>Khám phá bảng giá</span>
             <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </button>
-          <a href="https://zalo.me/0373996379" target="_blank" rel="noopener noreferrer" class="btn-editorial-ghost">Tư vấn qua Zalo</a>
+          <button class="btn-editorial-ghost" onclick="openZaloDirect()">Tư vấn qua Zalo</button>
         </div>
       </div>
       <div class="hero-visual">
@@ -1764,7 +1765,7 @@
     </div>
     <div class="footer-actions">
       <button class="footer-pill" onclick="openGuideModal()">Cách mua & Bảo hành</button>
-      <a href="https://zalo.me/0373996379" target="_blank" rel="noopener noreferrer" class="footer-pill">Zalo hỗ trợ: 0373.996.379</a>
+      <button class="footer-pill" onclick="openZaloDirect()">Nhắn Zalo hỗ trợ 24/7</button>
     </div>
   </div>
 </footer>
@@ -1855,18 +1856,24 @@
         <div class="guide-num">3</div>
         <div>
           <h4>Kích hoạt trong 5 phút · Bảo hành 1 đổi 1</h4>
-          <p>Gửi tin nhắn sang Zalo <strong>0373.996.379</strong> để nhận tài khoản hoặc nâng cấp chính chủ nhanh chóng, bảo hành minh bạch suốt thời gian sử dụng.</p>
+          <p>Gửi tin nhắn sang <strong>Zalo hỗ trợ của shop</strong> để nhận tài khoản hoặc nâng cấp chính chủ nhanh chóng, bảo hành minh bạch suốt thời gian sử dụng.</p>
         </div>
       </div>
     </div>
     <div class="drawer-footer">
-      <a href="https://zalo.me/0373996379" target="_blank" rel="noopener noreferrer" class="btn-editorial-primary" style="width:100%;justify-content:center;">Nhắn Zalo hỗ trợ ngay (0373.996.379)</a>
+      <button class="btn-editorial-primary" style="width:100%;justify-content:center;" onclick="openZaloDirect()">Nhắn Zalo hỗ trợ ngay</button>
     </div>
   </div>
 </div>
 
 <script>
-var ZALO = '0373996379';
+var _Z_ENC = 'MDM3Mzk5NjM3OQ==';
+function getZaloEndpoint() { try { return atob(_Z_ENC); } catch(e) { return ''; } }
+function openZaloDirect(msg) {
+  var base = 'https://zalo.me/' + getZaloEndpoint();
+  var url = msg ? (base + '?text=' + encodeURIComponent(msg)) : base;
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
 var D = {}, curCat = 'chatgpt', kw = '';
 var sortMode = 'popular';
 var onlyInStock = false;
@@ -2596,10 +2603,10 @@ function openQuickView(catKey, planId) {
       <div class="qv-desc-label">Mô tả chi tiết sản phẩm</div>
       <div class="qv-desc">${formatDetail(p.detail)}</div>
       <div class="qv-actions">
-        <a href="https://zalo.me/${ZALO}?text=${zaloMsg}" target="_blank" rel="noreferrer" class="btn-editorial-primary" style="width:100%;justify-content:center;" onclick="handleAutoCopyAndOpenZalo(event, '${escapeJsString(p.name)}', '${p.price}', '${escapeJsString(catName)}')">
+        <button class="btn-editorial-primary" style="width:100%;justify-content:center;" onclick="handleAutoCopyAndOpenZalo(event, '${escapeJsString(p.name)}', '${p.price}', '${escapeJsString(catName)}')">
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           <span>Đặt mua qua Zalo (${money(p.price)})</span>
-        </a>
+        </button>
         <div class="qv-sub-actions">
           <button class="btn-qv-sec${inCart ? ' in-cart' : ''}" onclick="addToCart(event, '${escapeJsString(catKey)}', '${escapeJsString(catName)}', '${escapeJsString(String(p.id))}')">${inCart ? 'Đã thêm (+1)' : '+ Thêm vào đơn'}</button>
           <button class="btn-qv-sec" onclick="copyPlanLink(event, '${escapeJsString(catKey)}', '${escapeJsString(String(p.id))}', '${escapeJsString(p.name)}')">Sao chép link gói</button>
@@ -2834,7 +2841,7 @@ function checkoutCartZalo() {
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).catch(function() { fallbackCopyText(msg); });
   else fallbackCopyText(msg);
   showToastCopy('Đã sao chép đơn (' + money(total) + ') — Đang mở Zalo...');
-  window.open('https://zalo.me/' + ZALO + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+  openZaloDirect(msg);
 }
 function fallbackCopyText(text) {
   var t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
@@ -2850,10 +2857,12 @@ function showToastCopy(msg) {
   window._toastTimer = setTimeout(function() { toast.classList.remove('show'); }, 3200);
 }
 function handleAutoCopyAndOpenZalo(e, planName, price, catName) {
+  if (e) e.preventDefault();
   var msg = 'Chào shop Quốc Bảo, mình muốn mua gói: [' + catName + '] ' + planName + ' (' + money(price) + '). Tư vấn kích hoạt giúp mình nhé!';
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).catch(function() { fallbackCopyText(msg); });
   else fallbackCopyText(msg);
   showToastCopy('Đã sao chép thông tin gói — Đang mở Zalo...');
+  openZaloDirect(msg);
 }
 function clearSearch() {
   var inp = document.getElementById('searchInp');
