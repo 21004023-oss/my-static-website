@@ -11585,6 +11585,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796223530926",
+        "name": "API Gemini 30$ 1 tháng BHF",
+        "price": 99000,
+        "cost_price": 89000,
+        "stock": 500,
+        "stock_text": "Còn 500",
+        "duration": "1 Tháng",
+        "detail": "Gói API Gemini 30$ 1 tháng BHF bảo hành uy tín.",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 500,
+            "cost_price": 89000,
+            "selling_price": 99000,
+            "updated": "21:58 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 89000,
+          "stock": 500
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31386,6 +31412,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223530926",
+      "time": "21:58 - 02/12/2026",
+      "name": "API Gemini 30$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 99000,
+      "costPrice": 89000,
+      "stockAfter": 500,
+      "catKey": "google-veo",
+      "msgKey": "☁️APIGemini30$1thángBHF➕Thêm:500📦Tồnkhohiệntại:500💰Giá:89.000đ"
+    },
+    {
       "id": "hist-1796223515430",
       "time": "21:58 - 02/12/2026",
       "name": "Dreamina 22k900 credit 1 th bh 2d",
@@ -32473,17 +32510,6 @@
       "stockAfter": 513,
       "catKey": "deepseek",
       "msgKey": "⭐APIDeepseek10$1thángBHF➕Thêm:100📦Tồnkhohiệntại:90💰Giá:65.000đ"
-    },
-    {
-      "id": "hist-1796221964208",
-      "time": "21:32 - 02/12/2026",
-      "name": "API Deepseek 10$ 1 tháng BHF",
-      "bot": "taphoathomap_bot",
-      "price": 49000,
-      "costPrice": 39000,
-      "stockAfter": 473,
-      "catKey": "deepseek",
-      "msgKey": "⭐APIDeepseek10$1thángBHF➕Thêm:100📦Tồnkhohiệntại:90💰Giá:39.000đ"
     }
   ],
   "vidiq": {
