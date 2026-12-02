@@ -3706,8 +3706,8 @@
         "name": "ChatGPT Plus 1 Tháng KBH",
         "price": 110000,
         "cost_price": 65000,
-        "stock": 63,
-        "stock_text": "Còn 63",
+        "stock": 58,
+        "stock_text": "Còn 58",
         "duration": "1 Tháng",
         "detail": "- Định dạng: Email| Pass | 2fa\n- Lấy OTP tại 2fa.live\n- Tài khoản đã được đổi 2fa và bảo quản đầy đủ trước khi gửi\n- Không bảo hành với trường hợp đã đổi 2fa hay đnhap cần mã OTP gửi về Email\n- VUI LÒNG ĐỌC KĨ MÔ TẢ\n✏️",
         "sources": {
@@ -3718,16 +3718,16 @@
             "updated": "18:42 30/10/2026"
           },
           "ntnshopre_bot": {
-            "stock": 10,
+            "stock": 5,
             "cost_price": 65000,
             "selling_price": 75000,
-            "updated": "21:19 02/12/2026"
+            "updated": "22:00 02/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@ntnshopre_bot",
           "cost_price": 65000,
-          "stock": 10
+          "stock": 5
         },
         "import_note": "Nhập: @ntnshopre_bot",
         "hidden": false,
@@ -31412,6 +31412,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223655031",
+      "time": "22:00 - 02/12/2026",
+      "name": "CHAT GPT PLUS 1 THÁNG KBH",
+      "bot": "ntnshopre_bot",
+      "price": 75000,
+      "costPrice": 65000,
+      "stockAfter": 58,
+      "catKey": "chatgpt",
+      "msgKey": "🤖CHATGPTPLUS1THÁNGKBH➕Thêm:5📦Tồnkhohiệntại:5💰Giá:65.000đ"
+    },
+    {
       "id": "hist-1796223640290",
       "time": "22:00 - 02/12/2026",
       "name": "Dreamina 22k900 credit 1 th bh 2d",
@@ -32499,17 +32510,6 @@
       "stockAfter": 59,
       "catKey": "capcut",
       "msgKey": "✂️CAPCUTPROCÁNHÂN30NgàyBHF➕Thêm:13📦Tồnkhohiệntại:5💰Giá:50.000đ"
-    },
-    {
-      "id": "hist-1796222084564",
-      "time": "21:34 - 02/12/2026",
-      "name": "Link Gemini Plus 400GB 1 Năm BH 1 Ngày",
-      "bot": "sieuthistore_bot",
-      "price": 65000,
-      "costPrice": 55000,
-      "stockAfter": 1,
-      "catKey": "google-veo",
-      "msgKey": "☁️LinkGeminiPlus400GB1NămBH1Ngày➕Thêm:2📦Tồnkhohiệntại:1💰Giá:55.000đ"
     }
   ],
   "vidiq": {
