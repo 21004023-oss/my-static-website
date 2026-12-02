@@ -13379,6 +13379,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796221733654",
+        "name": "Grok API 100$ 1 tháng BHF",
+        "price": 240000,
+        "cost_price": 210000,
+        "stock": 100,
+        "stock_text": "Còn 100",
+        "duration": "1 Tháng",
+        "detail": "Gói Grok API 100$ 1 tháng BHF bảo hành uy tín.",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 100,
+            "cost_price": 210000,
+            "selling_price": 240000,
+            "updated": "21:28 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 210000,
+          "stock": 100
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31191,6 +31217,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796221733654",
+      "time": "21:28 - 02/12/2026",
+      "name": "Grok API 100$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 240000,
+      "costPrice": 210000,
+      "stockAfter": 100,
+      "catKey": "grok",
+      "msgKey": "⚡GrokAPI100$1thángBHF➕Thêm:100📦Tồnkhohiệntại:100💰Giá:210.000đ"
+    },
+    {
       "id": "hist-1796221717726",
       "time": "21:28 - 02/12/2026",
       "name": "Nâng chính chủ Gemini Pro 3 tháng KBH",
@@ -32278,17 +32315,6 @@
       "stockAfter": 58,
       "catKey": "higgsfield",
       "msgKey": "🎬Higgsfield2videoGenjutsu(Có1080p)hạn1thángBH48h➕Thêm:42📦Tồnkhohiệntại:58💰Giá:65"
-    },
-    {
-      "id": "hist-1796171011416",
-      "time": "07:23 - 02/12/2026",
-      "name": "CAPCUT PRO 30D BHF",
-      "bot": "sieuthistore_bot",
-      "price": 75000,
-      "costPrice": 65000,
-      "stockAfter": 133,
-      "catKey": "capcut",
-      "msgKey": "✂️CAPCUTPRO30DBHF➕Thêm:10📦Tồnkhohiệntại:5💰Giá:65.000đ"
     }
   ],
   "vidiq": {
