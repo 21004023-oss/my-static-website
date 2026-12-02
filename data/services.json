@@ -11422,6 +11422,32 @@
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796220796841",
+        "name": "Slot Gemini Pro 5TB 1 năm (bh 12h)",
+        "price": 100000,
+        "cost_price": 90000,
+        "stock": 20,
+        "stock_text": "Còn 20",
+        "duration": "1 Năm",
+        "detail": "Gói Slot Gemini Pro 5TB 1 năm (bh 12h) bảo hành uy tín.",
+        "sources": {
+          "piggyai99_bot": {
+            "stock": 20,
+            "cost_price": 90000,
+            "selling_price": 100000,
+            "updated": "21:13 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@piggyai99_bot",
+          "cost_price": 90000,
+          "stock": 20
+        },
+        "import_note": "Nhập: @piggyai99_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31037,6 +31063,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796220796841",
+      "time": "21:13 - 02/12/2026",
+      "name": "Slot Gemini Pro 5TB 1 năm (bh 12h)",
+      "bot": "piggyai99_bot",
+      "price": 100000,
+      "costPrice": 90000,
+      "stockAfter": 20,
+      "catKey": "google-veo",
+      "msgKey": "☁️SlotGeminiPro5TB1năm(bh12h)➕Thêm:8📦Tồnkhohiệntại:20💰Giá:90.000đ"
+    },
+    {
       "id": "hist-1796220781263",
       "time": "21:13 - 02/12/2026",
       "name": "Gmail Random 200X~2025 Có 2FA",
@@ -32124,17 +32161,6 @@
       "stockAfter": 68,
       "catKey": "grok",
       "msgKey": "⚡GrokPlus30ngàyBHLogin➕Thêm:1📦Tồnkhohiệntại:37💰Giá:140.000đ"
-    },
-    {
-      "id": "hist-1796158657313",
-      "time": "03:57 - 02/12/2026",
-      "name": "[CDK] Thuê Số OTP Codex/GPT 30D BH 24H",
-      "bot": "piggyai99_bot",
-      "price": 20000,
-      "costPrice": 10000,
-      "stockAfter": 908,
-      "catKey": "chatgpt",
-      "msgKey": "🤖[CDK]ThuêSốOTPCodex/GPT30DBH24H💰Giá:10k📦Tồnkho:908tàikhoản📊Đãbán:2.520tàikhoản💎"
     }
   ],
   "vidiq": {
