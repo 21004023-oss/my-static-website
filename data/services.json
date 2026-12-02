@@ -31063,9 +31063,9 @@
         "id": "p-1796220812640",
         "name": "API Qwen 100$ 1 tháng BHF",
         "price": 200000,
-        "cost_price": 180000,
-        "stock": 99,
-        "stock_text": "Còn 99",
+        "cost_price": 169000,
+        "stock": 198,
+        "stock_text": "Còn 198",
         "duration": "1 Tháng",
         "detail": "Gói API Qwen 100$ 1 tháng BHF bảo hành uy tín.",
         "sources": {
@@ -31074,20 +31074,37 @@
             "cost_price": 180000,
             "selling_price": 200000,
             "updated": "21:13 02/12/2026"
+          },
+          "taphoathomap_bot": {
+            "stock": 99,
+            "cost_price": 169000,
+            "selling_price": 189000,
+            "updated": "21:18 02/12/2026"
           }
         },
         "cheapest_source": {
-          "bot": "@sieuthistore_bot",
-          "cost_price": 180000,
+          "bot": "@taphoathomap_bot",
+          "cost_price": 169000,
           "stock": 99
         },
-        "import_note": "Nhập: @sieuthistore_bot",
+        "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
         "needs_review": false
       }
     ]
   },
   "_history": [
+    {
+      "id": "hist-1796221109721",
+      "time": "21:18 - 02/12/2026",
+      "name": "API Qwen 100$ 1 tháng BHF",
+      "bot": "taphoathomap_bot",
+      "price": 189000,
+      "costPrice": 169000,
+      "stockAfter": 198,
+      "catKey": "khac",
+      "msgKey": "⭐APIQwen100$1thángBHF➕Thêm:100📦Tồnkhohiệntại:99💰Giá:169.000đ"
+    },
     {
       "id": "hist-1796221092970",
       "time": "21:18 - 02/12/2026",
@@ -32176,17 +32193,6 @@
       "stockAfter": 1,
       "catKey": "khac",
       "msgKey": "ILovePDFPremium1NămBH1Ngày💰Giá:90k📦Tồnkho:1tàikhoản📊Đãbán:3tàikhoản💎Môtả:📄ILOVEP"
-    },
-    {
-      "id": "hist-1796162461510",
-      "time": "05:01 - 02/12/2026",
-      "name": "I LovePDF Premium 1 Năm BH 1 Ngày",
-      "bot": "sieuthistore_bot",
-      "price": 100000,
-      "costPrice": 90000,
-      "stockAfter": 1,
-      "catKey": "khac",
-      "msgKey": "ILovePDFPremium1NămBH1Ngày➕Thêm:1📦Tồnkhohiệntại:1💰Giá:90.000đ"
     }
   ],
   "vidiq": {
