@@ -13405,6 +13405,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796221779833",
+        "name": "Grok API 50$ 1 tháng BHF",
+        "price": 170000,
+        "cost_price": 150000,
+        "stock": 200,
+        "stock_text": "Còn 200",
+        "duration": "1 Tháng",
+        "detail": "Gói Grok API 50$ 1 tháng BHF bảo hành uy tín.",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 200,
+            "cost_price": 150000,
+            "selling_price": 170000,
+            "updated": "21:29 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 150000,
+          "stock": 200
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31217,6 +31243,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796221779833",
+      "time": "21:29 - 02/12/2026",
+      "name": "Grok API 50$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 170000,
+      "costPrice": 150000,
+      "stockAfter": 200,
+      "catKey": "grok",
+      "msgKey": "⚡GrokAPI50$1thángBHF➕Thêm:200📦Tồnkhohiệntại:200💰Giá:150.000đ"
+    },
+    {
       "id": "hist-1796221764575",
       "time": "21:29 - 02/12/2026",
       "name": "Chatgpt Business Slot (Chính Chủ) 1 THÁNG - BHF",
@@ -32304,17 +32341,6 @@
       "stockAfter": 436,
       "catKey": "higgsfield",
       "msgKey": "🎬HiggsfieldGenjutsuhạn1tháng-BH24h➕Thêm:110📦Tồnkhohiệntại:135💰Giá:20.000đ"
-    },
-    {
-      "id": "hist-1796172124639",
-      "time": "07:42 - 02/12/2026",
-      "name": "Higgsfield Genjutsu  hạn 1 tháng - BH 24h",
-      "bot": "sieuthistore_bot",
-      "price": 55000,
-      "costPrice": 45000,
-      "stockAfter": 467,
-      "catKey": "higgsfield",
-      "msgKey": "🎬HiggsfieldGenjutsuhạn1tháng-BH24h➕Thêm:110📦Tồnkhohiệntại:135💰Giá:45.000đ"
     }
   ],
   "vidiq": {
