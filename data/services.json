@@ -11689,6 +11689,32 @@
         "import_note": "Nhập: @khommo_market_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796233044516",
+        "name": "Sale CDK Gemini",
+        "price": 59000,
+        "cost_price": 49000,
+        "stock": 86,
+        "stock_text": "Còn 86",
+        "duration": "1 Tháng",
+        "detail": "Gói Sale CDK Gemini bảo hành uy tín.",
+        "sources": {
+          "khommo_market_bot": {
+            "stock": 86,
+            "cost_price": 49000,
+            "selling_price": 59000,
+            "updated": "00:37 03/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@khommo_market_bot",
+          "cost_price": 49000,
+          "stock": 86
+        },
+        "import_note": "Nhập: @khommo_market_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31568,6 +31594,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796233044516",
+      "time": "00:37 - 03/12/2026",
+      "name": "Sale CDK Gemini",
+      "bot": "khommo_market_bot",
+      "price": 59000,
+      "costPrice": 49000,
+      "stockAfter": 86,
+      "catKey": "google-veo",
+      "msgKey": "📦SaleCDKGeminiCDKGeminiPro3Tháng-BảoHànhKíchHoạt24H💲Giá:49.000VND(~$1.8846)Ưuđãi"
+    },
+    {
       "id": "hist-1796233029591",
       "time": "00:37 - 03/12/2026",
       "name": "Muse AI 1B Token - Gmail [ BH 12H]",
@@ -32655,17 +32692,6 @@
       "stockAfter": 10,
       "catKey": "meitu",
       "msgKey": "✨MeituSVip+7NgàyBHF➕Thêm:7📦Tồnkhohiệntại:7💰Giá:35.000đ"
-    },
-    {
-      "id": "hist-1796222954058",
-      "time": "21:49 - 02/12/2026",
-      "name": "(💚So Beautiful) Chatgpt Plus Apple Pay 1 tháng BHF",
-      "bot": "piggyai99_bot",
-      "price": 165000,
-      "costPrice": 145000,
-      "stockAfter": 173,
-      "catKey": "chatgpt",
-      "msgKey": "🤖(💚SoBeautiful)ChatgptPlusApplePay1thángBHF➕Thêm:31📦Tồnkhohiệntại:173💰Giá:145.00"
     }
   ],
   "vidiq": {
