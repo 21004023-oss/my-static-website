@@ -6154,7 +6154,26 @@ body, button, input, select, textarea, table {
 
     const REPO_NAME = 'my-static-website';
 
+    const PRIVATE_REPO = 'my-store-private-vault';
+
     const FILE_PATH = 'data/services.json';
+
+    async function fetchPrivateGithubJson(filePath, token) {
+      const headers = { 'Authorization': `token ${token}`, 'Accept': 'application/vnd.github.v3+json' };
+      const res = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${PRIVATE_REPO}/contents/${filePath}?_=${Date.now()}`, { headers });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const info = await res.json();
+      let b64 = info.content;
+      if (!b64 && info.git_url) {
+        const blobRes = await fetch(info.git_url, { headers });
+        if (!blobRes.ok) throw new Error(`Blob HTTP ${blobRes.status}`);
+        b64 = (await blobRes.json()).content;
+      }
+      const bin = atob((b64 || '').replace(/\s/g, ''));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return JSON.parse(new TextDecoder('utf-8').decode(bytes));
+    }
 
 
 
@@ -6251,17 +6270,15 @@ body, button, input, select, textarea, table {
 
 
       try {
-
-        const res = await fetch(`./data/services.json?t=${Date.now()}`);
-
-        if (!res.ok) throw new Error("Chưa tải được file services.json");
-
-        servicesData = await res.json();
-
+        if (token) {
+          servicesData = await fetchPrivateGithubJson(FILE_PATH, token);
+        } else {
+          const res = await fetch(`./data/services_public.json?t=${Date.now()}`);
+          if (!res.ok) throw new Error("Cần nhập GitHub Token để tải kho nội bộ Private!");
+          servicesData = await res.json();
+        }
       } catch (err) {
-
         console.warn("Dùng dữ liệu hiện có:", err);
-
       }
 
 
@@ -9151,13 +9168,13 @@ body, button, input, select, textarea, table {
 
       try {
 
-        const getRes = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${REPO_NAME}/contents/${FILE_PATH}?_=${Date.now()}`, {
+        const getRes = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${PRIVATE_REPO}/contents/${FILE_PATH}?_=${Date.now()}`, {
 
           headers: { 'Authorization': `token ${token}`, 'Accept': 'application/vnd.github.v3+json' }
 
         });
 
-        if (!getRes.ok) throw new Error("Kết nối GitHub thất bại (" + getRes.status + ")! Kiểm tra lại Token.");
+        if (!getRes.ok) throw new Error("Kết nối GitHub Private Vault thất bại (" + getRes.status + ")! Kiểm tra lại Token.");
 
         const fileData = await getRes.json();
 
@@ -9165,7 +9182,7 @@ body, button, input, select, textarea, table {
 
         const newContent = btoa(unescape(encodeURIComponent(JSON.stringify(servicesData, null, 2))));
 
-        const putRes = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${REPO_NAME}/contents/${FILE_PATH}`, {
+        const putRes = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${PRIVATE_REPO}/contents/${FILE_PATH}`, {
 
           method: 'PUT',
 
@@ -9504,12 +9521,12 @@ body, button, input, select, textarea, table {
     async function loadOrdersData() {
 
       try {
-
-        const res = await fetch(`./data/orders.json?t=${Date.now()}`);
-
-        if (res.ok) {
-
-          const raw = await res.json();
+        const ordToken = (localStorage.getItem('gh_token') || '').trim();
+        let raw = null;
+        if (ordToken) {
+          raw = await fetchPrivateGithubJson(ORDERS_FILE_PATH, ordToken);
+        }
+        if (raw) {
 
           if (raw && raw.encrypted === true) {
 
@@ -12776,7 +12793,7 @@ body, button, input, select, textarea, table {
 
       try {
 
-        const getRes = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${REPO_NAME}/contents/${ORDERS_FILE_PATH}?_=${Date.now()}`, {
+        const getRes = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${PRIVATE_REPO}/contents/${ORDERS_FILE_PATH}?_=${Date.now()}`, {
 
           headers: { 'Authorization': `token ${token}`, 'Accept': 'application/vnd.github.v3+json' }
 
@@ -12816,7 +12833,7 @@ body, button, input, select, textarea, table {
 
 
 
-        const putRes = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${REPO_NAME}/contents/${ORDERS_FILE_PATH}`, {
+        const putRes = await fetch(`https://api.github.com/repos/${GITHUB_USERNAME}/${PRIVATE_REPO}/contents/${ORDERS_FILE_PATH}`, {
 
           method: 'PUT',
 

@@ -1551,6 +1551,202 @@
       .sort-pill { font-size: 11.5px; padding: 5px 10px; }
       .btn-editorial-primary, .btn-editorial-ghost { height: 42px; padding: 0 18px; font-size: 13px; }
     }
+
+    /* ============================================================ */
+    /* 9. 4 NÂNG CẤP UX: MOBILE SPECS, TIER TAG, TRUST+FAQ, FLOATING ZALO */
+    /* ============================================================ */
+    .p-tier-tag {
+      position: absolute;
+      left: 11px;
+      bottom: 11px;
+      z-index: 3;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3.5px 8.5px;
+      border-radius: 6px;
+      background: rgba(17, 17, 17, 0.78);
+      color: #ffffff;
+      backdrop-filter: blur(6px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.25s var(--ease);
+    }
+    .product-card:hover .p-tier-tag {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    /* Mobile Quick-View Specs strip */
+    .qv-mobile-specs {
+      display: none;
+    }
+    @media (max-width: 900px) {
+      .qv-mobile-specs {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      .qv-ms-item {
+        background: var(--stone);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 8px 10px;
+      }
+      .qv-ms-label {
+        font-size: 10px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--muted);
+        display: block;
+      }
+      .qv-ms-val {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--ink);
+        margin-top: 2px;
+        display: block;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+
+    /* Trust Commitments + Minimalist FAQ Section */
+    .trust-faq-wrap {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 16px 28px 68px;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    .trust-card {
+      background: var(--stone);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 22px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+    .trust-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+    .trust-ico {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+    .trust-card h3 { font-size: 14.5px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+    .trust-card p { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+
+    .faq-box {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px 30px;
+    }
+    .faq-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .faq-head h3 {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .faq-head span { font-size: 12.5px; color: var(--muted); }
+    .faq-list { display: flex; flex-direction: column; }
+    .faq-item { border-top: 1px solid var(--line); }
+    .faq-item:last-child { border-bottom: 1px solid var(--line); }
+    .faq-q {
+      width: 100%;
+      padding: 15px 4px;
+      background: transparent;
+      border: none;
+      text-align: left;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .faq-q svg {
+      color: var(--muted);
+      flex-shrink: 0;
+      transition: transform 0.26s var(--ease);
+    }
+    .faq-item.open .faq-q svg { transform: rotate(180deg); color: var(--ink); }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s var(--ease), padding 0.3s var(--ease);
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.7;
+      padding: 0 4px;
+    }
+    .faq-item.open .faq-a {
+      max-height: 200px;
+      padding: 0 4px 16px;
+    }
+
+    /* Mobile Floating Zalo Button */
+    .mobile-zalo-fab { display: none; }
+    @media (max-width: 768px) {
+      .trust-faq-wrap { padding: 8px 14px 48px; }
+      .trust-grid { grid-template-columns: 1fr; gap: 10px; margin-bottom: 24px; }
+      .trust-card { padding: 16px; border-radius: 14px; }
+      .faq-box { padding: 20px 16px; border-radius: 16px; }
+      .faq-head h3 { font-size: 17px; }
+      .faq-q { font-size: 13.5px; padding: 13px 2px; }
+      .mobile-zalo-fab {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        position: fixed;
+        bottom: 18px;
+        left: 14px;
+        z-index: 96;
+        height: 42px;
+        padding: 0 16px;
+        border-radius: 999px;
+        border: none;
+        background: var(--ink);
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 10px 26px rgba(17, 17, 17, 0.25);
+        transition: transform 0.2s var(--ease);
+      }
+      .mobile-zalo-fab:active { transform: scale(0.96); }
+      .btn-scroll-top { bottom: 18px; right: 14px; }
+      .site-footer { padding-bottom: 84px; }
+    }
   </style>
 </head>
 <body>
@@ -1756,6 +1952,76 @@
   </div>
 </main>
 
+<!-- TRUST COMMITMENTS & FAQ -->
+<section class="trust-faq-wrap" id="trustFaqSection">
+  <div class="trust-grid">
+    <div class="trust-card">
+      <div class="trust-ico">
+        <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </div>
+      <div>
+        <h3>Kích hoạt nhanh trong 5 phút</h3>
+        <p>Đội ngũ trực Zalo liên tục, bàn giao tài khoản hoặc nâng cấp chính chủ ngay sau khi xác nhận đơn.</p>
+      </div>
+    </div>
+    <div class="trust-card">
+      <div class="trust-ico">
+        <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <div>
+        <h3>Bảo hành 1 đổi 1 minh bạch</h3>
+        <p>Rõ ràng thời hạn và điều kiện từng gói ngay trên trang. Lỗi phát sinh được đổi mới hoặc hoàn tiền theo ngày còn lại.</p>
+      </div>
+    </div>
+    <div class="trust-card">
+      <div class="trust-ico">
+        <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div>
+        <h3>Hỗ trợ trực tiếp 1-1</h3>
+        <p>Tư vấn đúng gói phù hợp với thiết bị iOS, Android, máy tính hoặc nhu cầu API/đội nhóm — không bán ép.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="faq-box">
+    <div class="faq-head">
+      <h3>Câu hỏi thường gặp</h3>
+      <span>Giải đáp nhanh trước khi đặt mua</span>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+          <span>Tài khoản nâng chính chủ hay cấp sẵn?</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">Shop có đủ cả 2 loại (nâng trực tiếp lên email cá nhân của bạn hoặc tài khoản cấp sẵn giá tiết kiệm). Bạn chỉ cần bấm vào từng thẻ sản phẩm để xem rõ mục <strong>Hình thức</strong> và hướng dẫn chi tiết.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+          <span>Thanh toán xong bao lâu thì nhận được hàng?</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">Thông thường chỉ mất từ <strong>2 đến 5 phút</strong> sau khi bạn nhắn Zalo xác nhận đơn. Các gói nâng chính chủ có thể mất 5–15 phút tùy nền tảng.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+          <span>Đang sử dụng bị lỗi giữa chừng thì xử lý thế nào?</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">Với các gói ghi <strong>Bảo hành trọn gói</strong> (hoặc còn trong hạn bảo hành), bạn chỉ cần nhắn lại Zalo kèm mã đơn, shop sẽ đổi tài khoản mới hoặc hỗ trợ khắc phục ngay trong ngày.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+          <span>Mình muốn mua combo nhiều gói cùng lúc có được không?</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">Hoàn toàn được! Bạn bấm dấu <strong>+</strong> (hoặc <strong>+ Thêm vào đơn</strong>) trên từng gói muốn mua, hệ thống sẽ tự cộng tổng tiền và gửi gọn toàn bộ danh sách sang Zalo chỉ với 1 chạm.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer class="site-footer">
   <div class="site-footer-inner">
@@ -1772,6 +2038,10 @@
 
 <button id="btnScrollTop" class="btn-scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Lên đầu trang">
   <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+<button class="mobile-zalo-fab" onclick="openZaloDirect()" title="Nhắn Zalo hỗ trợ">
+  <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  <span>Chat Zalo</span>
 </button>
 
 <!-- PRODUCT QUICK-VIEW MODAL -->
@@ -1890,6 +2160,7 @@ try { cartItems = JSON.parse(localStorage.getItem('qb_cart_v1') || '[]') || []; 
 
 var OTHER_ICON_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111111' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='7' height='7' rx='1.5'/%3E%3Crect x='14' y='3' width='7' height='7' rx='1.5'/%3E%3Crect x='14' y='14' width='7' height='7' rx='1.5'/%3E%3Crect x='3' y='14' width='7' height='7' rx='1.5'/%3E%3C/svg%3E";
 var BANK_ICON_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d4ed8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3'/%3E%3C/svg%3E";
+var SPOTIFY_ICON_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%231DB954'/%3E%3Cpath d='M16.9 10.5c-2.7-1.6-7.2-1.8-9.8-1-.4.1-.9-.1-1-.5-.1-.4.1-.9.5-1 3-.9 8-.7 11.1 1.1.4.2.5.7.3 1.1-.2.4-.7.5-1.1.3zm-.1 2.7c-.2.3-.6.4-.9.2-2.3-1.4-5.7-1.8-8.4-1-.4.1-.7-.1-.8-.5-.1-.4.1-.7.5-.8 3.1-.9 6.9-.5 9.5 1.1.3.2.4.7.1 1zm-1 2.6c-.2.3-.5.3-.8.2-2-1.2-4.5-1.5-7.4-.8-.3.1-.6-.1-.7-.4-.1-.3.1-.6.4-.7 3.2-.7 6-.4 8.2.9.3.2.4.5.3.8z' fill='%23fff'/%3E%3C/svg%3E";
 
 var LOGO = {
   "netflix": "https://www.google.com/s2/favicons?domain=netflix.com&sz=64",
@@ -1898,7 +2169,7 @@ var LOGO = {
   "youku": "https://www.google.com/s2/favicons?domain=youku.com&sz=64",
   "youtube": "https://www.google.com/s2/favicons?domain=youtube.com&sz=64",
   "vidiq": "https://www.google.com/s2/favicons?domain=vidiq.com&sz=64",
-  "spotify": "https://www.google.com/s2/favicons?domain=spotify.com&sz=64",
+  "spotify": SPOTIFY_ICON_SVG,
   "chatgpt": "https://www.google.com/s2/favicons?domain=openai.com&sz=64",
   "claude": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=64",
   "google-veo": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=64",
@@ -2042,12 +2313,18 @@ function jumpToCategory(catKey) {
 }
 
 /* Marquee */
+function getBrandLogoUrl(k) {
+  if (k === 'spotify') return SPOTIFY_ICON_SVG;
+  if (D[k] && D[k].logo && D[k].logo.indexOf('producthunt.com') === -1 && D[k].logo.indexOf('spotify.com') === -1) return D[k].logo;
+  return LOGO[k] || OTHER_ICON_SVG;
+}
+
 function renderMarquee() {
   var track = document.getElementById('marqueeTrack');
   if (!track) return;
   var items = MARQUEE_BRANDS.filter(function(b) { return D[b.key]; });
   var onePass = items.map(function(b) {
-    var logo = (D[b.key].logo && D[b.key].logo.indexOf('producthunt.com') === -1) ? D[b.key].logo : (LOGO[b.key] || OTHER_ICON_SVG);
+    var logo = getBrandLogoUrl(b.key);
     return `<button class="mq-item" onclick="jumpToCategory('${b.key}')"><img src="${logo}" alt="${b.label}" onerror="this.style.display='none'" /><span>${b.label}</span></button>`;
   }).join('');
   track.innerHTML = onePass + onePass;
@@ -2266,7 +2543,7 @@ function renderPopularTabs() {
   var tabs = POPULAR_CATS.filter(function(k) { return D[k]; }).slice(0, 10);
   if (curCat && D[curCat] && !tabs.includes(curCat)) tabs.unshift(curCat);
   bar.innerHTML = tabs.map(function(k) {
-    var logo = (D[k].logo && D[k].logo.indexOf('producthunt.com') === -1) ? D[k].logo : (LOGO[k] || OTHER_ICON_SVG);
+    var logo = getBrandLogoUrl(k);
     var shortName = (D[k].name || k).split('/')[0].split('&')[0].split('(')[0].trim();
     var act = (!kw && curCat === k) ? ' active' : '';
     return `<button class="cat-tab${act}" onclick="selectCategory('${k}')"><img src="${logo}" alt="${shortName}" onerror="this.style.display='none'" /><span>${shortName}</span></button>`;
@@ -2322,7 +2599,7 @@ function renderAllCatsGrid() {
   }
   grid.innerHTML = ordered.map(function(k) {
     var it = D[k];
-    var logo = (it.logo && it.logo.indexOf('producthunt.com') === -1) ? it.logo : (LOGO[k] || OTHER_ICON_SVG);
+    var logo = getBrandLogoUrl(k);
     var cnt = (it.plans || []).filter(function(p){ return !p.hidden; }).length;
     return `<button class="cat-grid-btn${k === curCat && !kw ? ' active' : ''}" onclick="selectCategory('${k}'); closeAllCatsModal();"><div class="cat-grid-left"><img src="${logo}" onerror="this.style.display='none'" /><span>${it.name}</span></div><span class="cat-grid-cnt">${cnt}</span></button>`;
   }).join('');
@@ -2507,6 +2784,24 @@ function loadMorePlans() {
   }
 }
 
+function getPlanTierTag(name) {
+  var n = (name || '').toLowerCase();
+  if (/\b(api|token|credit|credits)\b/i.test(n)) return 'API';
+  if (/\b(ultra)\b/i.test(n)) return 'ULTRA';
+  if (/\b(max|x20|x5)\b/i.test(n)) return 'MAX';
+  if (/\b(chính chủ|chinh chu|nâng cấp|nang cap|add mail)\b/i.test(n)) return 'CHÍNH CHỦ';
+  if (/\b(family|fam|team)\b/i.test(n)) return 'FAMILY';
+  if (/\b(slot|profile)\b/i.test(n)) return 'SLOT';
+  if (/\b(key|cdk|code)\b/i.test(n)) return 'KEY';
+  if (/\b(svip)\b/i.test(n)) return 'SVIP';
+  if (/\b(4k)\b/i.test(n)) return '4K UHD';
+  if (/\b(pro)\b/i.test(n)) return 'PRO';
+  if (/\b(plus)\b/i.test(n)) return 'PLUS';
+  if (/\b(premium)\b/i.test(n)) return 'PREMIUM';
+  if (/\b(vip)\b/i.test(n)) return 'VIP';
+  return '';
+}
+
 function createProductCard(catName, p, catKey, idx) {
   var card = document.createElement('article');
   card.className = 'product-card';
@@ -2519,6 +2814,7 @@ function createProductCard(catName, p, catKey, idx) {
   var displayName = formatDisplayName(p.name);
   var displayDur = getPlanDuration(p);
   var displayWarr = getPlanWarranty(p);
+  var tierTag = getPlanTierTag(p.name);
   var shortBrand = (catName || catKey).split('/')[0].split('&')[0].split('(')[0].trim();
 
   card.innerHTML = `
@@ -2534,6 +2830,7 @@ function createProductCard(catName, p, catKey, idx) {
           <img src="${logoUrl}" alt="${shortBrand}" loading="lazy" onerror="this.style.display='none'" />
         </div>
       </div>
+      ${tierTag ? `<span class="p-tier-tag">${tierTag}</span>` : ''}
       <span class="p-cover-wm">${shortBrand.slice(0, 10)}</span>
       <div class="p-quick-bar">
         <button class="pq-view-btn" onclick="event.stopPropagation(); openQuickView('${escapeJsString(catKey)}', '${escapeJsString(String(p.id))}')">Xem chi tiết</button>
@@ -2599,6 +2896,11 @@ function openQuickView(catKey, planId) {
       <div class="qv-price-line">
         <span class="qv-price">${money(p.price)}</span>
         <span class="qv-stock-pill${stock.isOut ? ' out' : ''}"><span class="p-stk-dot" style="background:${stock.isOut ? '#ef4444' : '#22c55e'};"></span>${stock.badgeText}</span>
+      </div>
+      <div class="qv-mobile-specs">
+        <div class="qv-ms-item"><span class="qv-ms-label">Thời hạn</span><span class="qv-ms-val">${displayDur}</span></div>
+        <div class="qv-ms-item"><span class="qv-ms-label">Bảo hành</span><span class="qv-ms-val">${displayWarr.short || 'Theo gói'}</span></div>
+        <div class="qv-ms-item"><span class="qv-ms-label">Hình thức</span><span class="qv-ms-val">${displayForm}</span></div>
       </div>
       <div class="qv-desc-label">Mô tả chi tiết sản phẩm</div>
       <div class="qv-desc">${formatDetail(p.detail)}</div>
