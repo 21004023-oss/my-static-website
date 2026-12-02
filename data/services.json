@@ -25002,17 +25002,17 @@
         "id": "p-1795206349989",
         "name": "Gmail Random 200X~2025 Có 2FA",
         "price": 55000,
-        "cost_price": 35000,
-        "stock": 0,
-        "stock_text": "Hết hàng",
+        "cost_price": 45000,
+        "stock": 30,
+        "stock_text": "Còn 30",
         "duration": "1 Tháng",
         "detail": "Định dạng : Gmail | Pass | 2FA\nBẢO HÀNH LOGIN LẦN ĐẦU 24H - Login thành công hết bảo hành\n- Gmail đã nuôi khá lâu rồi nên gmail khá khoẻ\n+ Lưu ý:\n- Hãy dùng proxy , và IP máy riêng để login Gmail , tránh tình trạng GG quét hàng loạt.\n-Sau 48H hãy thay đổi thông , đá thiết bị cũ, Để bảo mật tài sản của mình. ( Gmail cổ điều bảo mật thông tin là quan trọng nhất )\n-Login GPM + proxy bên mình đang login thấy an toàn sống khỏe MN tham khảo https://www.smartproxy.vn/user/residential/product/",
         "sources": {
           "sieuthistore_bot": {
-            "stock": 0,
+            "stock": 30,
             "cost_price": 45000,
             "selling_price": 55000,
-            "updated": "21:04 30/11/2026"
+            "updated": "21:13 02/12/2026"
           },
           "taphoathomap_bot": {
             "stock": 0,
@@ -25022,11 +25022,11 @@
           }
         },
         "cheapest_source": {
-          "bot": "@taphoathomap_bot",
-          "cost_price": 35000,
-          "stock": 0
+          "bot": "@sieuthistore_bot",
+          "cost_price": 45000,
+          "stock": 30
         },
-        "import_note": "Nhập: @taphoathomap_bot",
+        "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
       },
@@ -31037,6 +31037,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796220781263",
+      "time": "21:13 - 02/12/2026",
+      "name": "Gmail Random 200X~2025 Có 2FA",
+      "bot": "sieuthistore_bot",
+      "price": 55000,
+      "costPrice": 45000,
+      "stockAfter": 30,
+      "catKey": "gmail",
+      "msgKey": "📧GmailRandom200X~2025Có2FA➕Thêm:138📦Tồnkhohiệntại:30💰Giá:45.000đ"
+    },
+    {
       "id": "hist-1796220766824",
       "time": "21:12 - 02/12/2026",
       "name": "Gmail Vip-Hãy đọc mô tả",
@@ -32124,17 +32135,6 @@
       "stockAfter": 908,
       "catKey": "chatgpt",
       "msgKey": "🤖[CDK]ThuêSốOTPCodex/GPT30DBH24H💰Giá:10k📦Tồnkho:908tàikhoản📊Đãbán:2.520tàikhoản💎"
-    },
-    {
-      "id": "hist-1796158642479",
-      "time": "03:57 - 02/12/2026",
-      "name": "[CDK] Thuê Số OTP Codex/GPT 30D BH 24H",
-      "bot": "piggyai99_bot",
-      "price": 20000,
-      "costPrice": 10000,
-      "stockAfter": 908,
-      "catKey": "chatgpt",
-      "msgKey": "🤖[CDK]ThuêSốOTPCodex/GPT30DBH24H➕Thêm:200📦Tồnkhohiệntại:908💰Giá:10.000đ"
     }
   ],
   "vidiq": {
