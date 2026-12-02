@@ -11396,6 +11396,32 @@
           "cost_price": 14800
         },
         "import_note": "🛒 @shopxoainon_bot"
+      },
+      {
+        "id": "p-1796220322939",
+        "name": "Nâng chính chủ Gemini Pro 3 tháng KBH",
+        "price": 80000,
+        "cost_price": 70000,
+        "stock": 78,
+        "stock_text": "Còn 78",
+        "duration": "3 Tháng",
+        "detail": "Định dạng: Mail | Pass. Hàng reg tay,CÓ TRIAL VỀ CHỈ PAY LÀ LỤM, chất lượng tốt, hoạt động ổn định. Không phone ẩn. Bảo hành LOGIN + LIVE trong vòng 24H. Hàng chất lượng, đảm bảo uy tín, giao dịch nhanh chóng. 💯\n✏️",
+        "sources": {
+          "taphoathomap_bot": {
+            "stock": 78,
+            "cost_price": 70000,
+            "selling_price": 80000,
+            "updated": "21:05 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@taphoathomap_bot",
+          "cost_price": 70000,
+          "stock": 78
+        },
+        "import_note": "Nhập: @taphoathomap_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31011,6 +31037,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796220322939",
+      "time": "21:05 - 02/12/2026",
+      "name": "Nâng chính chủ Gemini Pro 3 tháng KBH",
+      "bot": "taphoathomap_bot",
+      "price": 80000,
+      "costPrice": 70000,
+      "stockAfter": 78,
+      "catKey": "google-veo",
+      "msgKey": "☁️NângchínhchủGeminiPro3thángKBH➕Thêm:30📦Tồnkhohiệntại:78💰Giá:70.000đ"
+    },
+    {
       "id": "hist-1796220308725",
       "time": "21:05 - 02/12/2026",
       "name": "Acc cấp Zoom Pro 28 Ngày BHF",
@@ -32098,17 +32135,6 @@
       "stockAfter": 6,
       "catKey": "zoom",
       "msgKey": "⭐AcccấpZoomPro28NgàyBHF➕Thêm:6📦Tồnkhohiệntại:6💰Giá:65.000đ"
-    },
-    {
-      "id": "hist-1796150953159",
-      "time": "01:49 - 02/12/2026",
-      "name": "Scribd Premium 1 Tháng  BHF",
-      "bot": "sieuthistore_bot",
-      "price": 55000,
-      "costPrice": 45000,
-      "stockAfter": 56,
-      "catKey": "khac",
-      "msgKey": "⭐ScribdPremium1ThángBHF➕Thêm:6📦Tồnkhohiệntại:6💰Giá:45.000đ"
     }
   ],
   "vidiq": {
