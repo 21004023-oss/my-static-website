@@ -13353,6 +13353,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796221672197",
+        "name": "Grok API 10$ 1 tháng BHF",
+        "price": 60000,
+        "cost_price": 50000,
+        "stock": 200,
+        "stock_text": "Còn 200",
+        "duration": "1 Tháng",
+        "detail": "Gói Grok API 10$ 1 tháng BHF bảo hành uy tín.",
+        "sources": {
+          "sieuthistore_bot": {
+            "stock": 200,
+            "cost_price": 50000,
+            "selling_price": 60000,
+            "updated": "21:27 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@sieuthistore_bot",
+          "cost_price": 50000,
+          "stock": 200
+        },
+        "import_note": "Nhập: @sieuthistore_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31165,6 +31191,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796221672197",
+      "time": "21:27 - 02/12/2026",
+      "name": "Grok API 10$ 1 tháng BHF",
+      "bot": "sieuthistore_bot",
+      "price": 60000,
+      "costPrice": 50000,
+      "stockAfter": 200,
+      "catKey": "grok",
+      "msgKey": "⚡GrokAPI10$1thángBHF➕Thêm:200📦Tồnkhohiệntại:200💰Giá:50.000đ"
+    },
+    {
       "id": "hist-1796221655838",
       "time": "21:27 - 02/12/2026",
       "name": "❤️‍🔥[KING] Chat GPT Plus 1 Tháng ( BH 20D )",
@@ -32252,17 +32289,6 @@
       "stockAfter": 138,
       "catKey": "gmail",
       "msgKey": "⭐AppleID2FAGmail➕Thêm:25📦Tồnkhohiệntại:51💰Giá:50.000đ"
-    },
-    {
-      "id": "hist-1796170791416",
-      "time": "07:19 - 02/12/2026",
-      "name": "Apple ID 2FA Gmail",
-      "bot": "sieuthistore_bot",
-      "price": 59000,
-      "costPrice": 49000,
-      "stockAfter": 123,
-      "catKey": "gmail",
-      "msgKey": "⭐AppleID2FAGmail➕Thêm:25📦Tồnkhohiệntại:51💰Giá:49.000đ"
     }
   ],
   "vidiq": {
