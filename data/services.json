@@ -28099,8 +28099,8 @@
         "name": "PIA VPN 7 Ngày BHF",
         "price": 45000,
         "cost_price": 15000,
-        "stock": 21,
-        "stock_text": "Còn 21",
+        "stock": 22,
+        "stock_text": "Còn 22",
         "duration": "7 Ngày",
         "detail": "Định dạng: Username|Pass\n✏️",
         "sources": {
@@ -28111,16 +28111,16 @@
             "updated": "00:35 03/12/2026"
           },
           "taphoathomap_bot": {
-            "stock": 10,
+            "stock": 11,
             "cost_price": 15000,
             "selling_price": 25000,
-            "updated": "23:47 30/11/2026"
+            "updated": "00:36 03/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 15000,
-          "stock": 10
+          "stock": 11
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -31516,6 +31516,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796232971806",
+      "time": "00:36 - 03/12/2026",
+      "name": "PIA VPN 7 Ngày BHF",
+      "bot": "taphoathomap_bot",
+      "price": 25000,
+      "costPrice": 15000,
+      "stockAfter": 22,
+      "catKey": "khac",
+      "msgKey": "⭐PIAVPN7NgàyBHF➕Thêm:10📦Tồnkhohiệntại:11💰Giá:15.000đ"
+    },
+    {
       "id": "hist-1796232957253",
       "time": "00:35 - 03/12/2026",
       "name": "Express VPN 3 Ngày BHF",
@@ -32603,17 +32614,6 @@
       "stockAfter": 73,
       "catKey": "gmail",
       "msgKey": "📧Gmailrandomnew➕Thêm:30📦Tồnkhohiệntại:43💰Giá:25.000đ"
-    },
-    {
-      "id": "hist-1796222877977",
-      "time": "21:47 - 02/12/2026",
-      "name": "Muse Ai 1B Token KBH <3",
-      "bot": "taphoathomap_bot",
-      "price": 18000,
-      "costPrice": 8000,
-      "stockAfter": 190,
-      "catKey": "muse-ai",
-      "msgKey": "⭐MuseAi1BTokenKBH<3➕Thêm:93📦Tồnkhohiệntại:94💰Giá:8.000đ"
     }
   ],
   "vidiq": {
