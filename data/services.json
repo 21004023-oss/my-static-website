@@ -1894,22 +1894,22 @@
         "name": "GMAIL CỔ DATE 201X-202X CÓ TRIAL YTB",
         "price": 50000,
         "cost_price": 40000,
-        "stock": 90,
-        "stock_text": "Còn 90",
+        "stock": 155,
+        "stock_text": "Còn 155",
         "duration": "1 Tháng",
         "detail": "Gói GMAIL CỔ DATE 201X-202X CÓ TRIAL YTB bảo hành uy tín.",
         "sources": {
           "ntnshopre_bot": {
-            "stock": 90,
+            "stock": 155,
             "cost_price": 40000,
             "selling_price": 50000,
-            "updated": "00:33 03/12/2026"
+            "updated": "00:34 03/12/2026"
           }
         },
         "cheapest_source": {
           "bot": "@ntnshopre_bot",
           "cost_price": 40000,
-          "stock": 90
+          "stock": 155
         },
         "import_note": "Nhập: @ntnshopre_bot",
         "hidden": false,
@@ -31490,6 +31490,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796232863493",
+      "time": "00:34 - 03/12/2026",
+      "name": "GMAIL CỔ DATE 201X-202X CÓ TRIAL YTB",
+      "bot": "ntnshopre_bot",
+      "price": 50000,
+      "costPrice": 40000,
+      "stockAfter": 155,
+      "catKey": "youtube",
+      "msgKey": "📧GMAILCỔDATE201X-202XCÓTRIALYTB➕Thêm:68📦Tồnkhohiệntại:155💰Giá:40.000đ"
+    },
+    {
       "id": "hist-1796232849661",
       "time": "00:34 - 03/12/2026",
       "name": "CHATGPT PLUS GGPAY 1 THÁNG BẢO HÀNH 24H",
@@ -32577,17 +32588,6 @@
       "stockAfter": 273,
       "catKey": "chatgpt",
       "msgKey": "🤖CHATGPTPLUS1THÁNGBẢOHÀNHFULL➕Thêm:30📦Tồnkhohiệntại:60💰Giá:145.000đ"
-    },
-    {
-      "id": "hist-1796222753967",
-      "time": "21:45 - 02/12/2026",
-      "name": "Microsoft Copilot 1 Tháng BHF",
-      "bot": "sieuthistore_bot",
-      "price": 100000,
-      "costPrice": 90000,
-      "stockAfter": 10,
-      "catKey": "microsoft",
-      "msgKey": "⭐MicrosoftCopilot1ThángBHF➕Thêm:5📦Tồnkhohiệntại:5💰Giá:90.000đ"
     }
   ],
   "vidiq": {
