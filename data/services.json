@@ -11533,6 +11533,32 @@
         "import_note": "Nhập: @sieuthistore_bot",
         "hidden": false,
         "needs_review": false
+      },
+      {
+        "id": "p-1796223357553",
+        "name": "Gemini",
+        "price": 65000,
+        "cost_price": 55000,
+        "stock": 40,
+        "stock_text": "Còn 40",
+        "duration": "1 Tháng",
+        "detail": "Gói Gemini bảo hành uy tín.",
+        "sources": {
+          "khommo_market_bot": {
+            "stock": 40,
+            "cost_price": 55000,
+            "selling_price": 65000,
+            "updated": "21:55 02/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@khommo_market_bot",
+          "cost_price": 55000,
+          "stock": 40
+        },
+        "import_note": "Nhập: @khommo_market_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31334,6 +31360,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796223357553",
+      "time": "21:55 - 02/12/2026",
+      "name": "Gemini",
+      "bot": "khommo_market_bot",
+      "price": 65000,
+      "costPrice": 55000,
+      "stockAfter": 40,
+      "catKey": "google-veo",
+      "msgKey": "📦GeminiCDKGeminiPro3Tháng-BảoHànhKíchHoạt24H💲Giá:55.000VND(~$2.1154)Ưuđãimuanhiề"
+    },
+    {
       "id": "hist-1796223342438",
       "time": "21:55 - 02/12/2026",
       "name": "Higgsfield Genjutsu  hạn 1 tháng - BH 24h",
@@ -32421,17 +32458,6 @@
       "stockAfter": 1,
       "catKey": "google-veo",
       "msgKey": "☁️LinkGeminiPlus400GB1NămBH1Ngày➕Thêm:1📦Tồnkhohiệntại:1💰Giá:55.000đ"
-    },
-    {
-      "id": "hist-1796221794338",
-      "time": "21:29 - 02/12/2026",
-      "name": "Acc cấp Zoom Pro 28 Ngày BHF",
-      "bot": "sieuthistore_bot",
-      "price": 75000,
-      "costPrice": 65000,
-      "stockAfter": 2,
-      "catKey": "zoom",
-      "msgKey": "⭐AcccấpZoomPro28NgàyBHF➕Thêm:2📦Tồnkhohiệntại:2💰Giá:65.000đ"
     }
   ],
   "vidiq": {
