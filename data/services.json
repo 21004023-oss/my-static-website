@@ -2490,10 +2490,10 @@
             "updated": "22:30 04/11/2026"
           },
           "taphoathomap_bot": {
-            "stock": 21,
+            "stock": 20,
             "cost_price": 300000,
             "selling_price": 330000,
-            "updated": "21:29 02/12/2026"
+            "updated": "22:07 02/12/2026"
           }
         },
         "needs_review": false,
@@ -2502,7 +2502,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 300000,
-          "stock": 21
+          "stock": 20
         }
       },
       {
@@ -31490,6 +31490,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796224065981",
+      "time": "22:07 - 02/12/2026",
+      "name": "Chatgpt Business Slot (Chính Chủ) 1 THÁNG - BHF",
+      "bot": "taphoathomap_bot",
+      "price": 330000,
+      "costPrice": 300000,
+      "stockAfter": -1,
+      "catKey": "chatgpt",
+      "msgKey": "🤖ChatgptBusinessSlot(ChínhChủ)1THÁNG-BHF➕Thêm:1📦Tồnkhohiệntại:20💰Giá:300.000đ"
+    },
+    {
       "id": "hist-1796224050422",
       "time": "22:07 - 02/12/2026",
       "name": "API Cursor Pro 400 Credits/ngày 1 tháng BHF",
@@ -32577,17 +32588,6 @@
       "stockAfter": 129,
       "catKey": "capcut",
       "msgKey": "✂️CAPCUTPROCÁNHÂN30NgàyBHF➕Thêm:29📦Tồnkhohiệntại:75💰Giá:50.000đ"
-    },
-    {
-      "id": "hist-1796222482647",
-      "time": "21:41 - 02/12/2026",
-      "name": "Gmail Random 2010~2022-Có TRial",
-      "bot": "taphoathomap_bot",
-      "price": 46000,
-      "costPrice": 36000,
-      "stockAfter": 363,
-      "catKey": "gmail",
-      "msgKey": "📧GmailRandom2010~2022-CóTRial➕Thêm:31📦Tồnkhohiệntại:31💰Giá:36.000đ"
     }
   ],
   "vidiq": {
