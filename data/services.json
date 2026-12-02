@@ -25506,16 +25506,16 @@
         "name": "Gmail Vip-Hãy đọc mô tả",
         "price": 50000,
         "cost_price": 37000,
-        "stock": 1270,
-        "stock_text": "Còn 1270",
+        "stock": 1298,
+        "stock_text": "Còn 1298",
         "duration": "1 Tháng",
-        "detail": "➕ Thêm: 500\n📦 Tồn kho hiện tại: 635\n💰 Giá: 40.000đ",
+        "detail": "➕ Thêm: 500\n📦 Tồn kho hiện tại: 663\n💰 Giá: 37.000đ",
         "sources": {
           "taphoathomap_bot": {
-            "stock": 635,
+            "stock": 663,
             "cost_price": 37000,
             "selling_price": 47000,
-            "updated": "21:12 02/12/2026"
+            "updated": "21:40 02/12/2026"
           },
           "piggyai99_bot": {
             "stock": 635,
@@ -25527,7 +25527,7 @@
         "cheapest_source": {
           "bot": "@taphoathomap_bot",
           "cost_price": 37000,
-          "stock": 635
+          "stock": 663
         },
         "import_note": "Nhập: @taphoathomap_bot",
         "hidden": false,
@@ -31282,6 +31282,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796222422643",
+      "time": "21:40 - 02/12/2026",
+      "name": "Gmail Vip-Hãy đọc mô tả",
+      "bot": "taphoathomap_bot",
+      "price": 47000,
+      "costPrice": 37000,
+      "stockAfter": 1298,
+      "catKey": "gmail",
+      "msgKey": "📧GmailVip-Hãyđọcmôtả➕Thêm:500📦Tồnkhohiệntại:663💰Giá:37.000đ"
+    },
+    {
       "id": "hist-1796222407839",
       "time": "21:40 - 02/12/2026",
       "name": "ChatGPT Plus ( Apple Pay ) 1 Tháng BHF",
@@ -32369,17 +32380,6 @@
       "stockAfter": 44,
       "catKey": "youtube",
       "msgKey": "📧GmailNgâm6TCóTrialYTB➕Thêm:62📦Tồnkhohiệntại:22💰Giá:32.000đ"
-    },
-    {
-      "id": "hist-1796220827926",
-      "time": "21:13 - 02/12/2026",
-      "name": "CAPCUT PRO CÁ NHÂN  30 Ngày BHF",
-      "bot": "piggyai99_bot",
-      "price": 60000,
-      "costPrice": 50000,
-      "stockAfter": 111,
-      "catKey": "capcut",
-      "msgKey": "✂️CAPCUTPROCÁNHÂN30NgàyBHF➕Thêm:20📦Tồnkhohiệntại:23💰Giá:50.000đ"
     }
   ],
   "vidiq": {
