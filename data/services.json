@@ -18173,6 +18173,32 @@
           "bot": "@ntnshopre_bot",
           "cost_price": 100000
         }
+      },
+      {
+        "id": "p-1796233029591",
+        "name": "Muse AI 1B Token - Gmail [ BH 12H]",
+        "price": 12000,
+        "cost_price": 2000,
+        "stock": 346,
+        "stock_text": "Còn 346",
+        "duration": "1 Tháng",
+        "detail": "Gói Muse AI 1B Token - Gmail [ BH 12H] bảo hành uy tín.",
+        "sources": {
+          "khommo_market_bot": {
+            "stock": 346,
+            "cost_price": 2000,
+            "selling_price": 12000,
+            "updated": "00:37 03/12/2026"
+          }
+        },
+        "cheapest_source": {
+          "bot": "@khommo_market_bot",
+          "cost_price": 2000,
+          "stock": 346
+        },
+        "import_note": "Nhập: @khommo_market_bot",
+        "hidden": false,
+        "needs_review": false
       }
     ]
   },
@@ -31542,6 +31568,17 @@
   },
   "_history": [
     {
+      "id": "hist-1796233029591",
+      "time": "00:37 - 03/12/2026",
+      "name": "Muse AI 1B Token - Gmail [ BH 12H]",
+      "bot": "khommo_market_bot",
+      "price": 12000,
+      "costPrice": 2000,
+      "stockAfter": 346,
+      "catKey": "muse-ai",
+      "msgKey": "MuseAI1BToken-Gmail[BH12H]💲Giá:2.000VND(~$0.0769)📦Tồnkhohiệntại:346"
+    },
+    {
       "id": "hist-1796233014820",
       "time": "00:36 - 03/12/2026",
       "name": "Gmail 10 tháng - 2FA - BH log đầu 24h",
@@ -32629,17 +32666,6 @@
       "stockAfter": 173,
       "catKey": "chatgpt",
       "msgKey": "🤖(💚SoBeautiful)ChatgptPlusApplePay1thángBHF➕Thêm:31📦Tồnkhohiệntại:173💰Giá:145.00"
-    },
-    {
-      "id": "hist-1796222939727",
-      "time": "21:48 - 02/12/2026",
-      "name": "PRE - SLOT ULTRA X20 Radom 25K CRE  30D BHF",
-      "bot": "piggyai99_bot",
-      "price": 500000,
-      "costPrice": 450000,
-      "stockAfter": 40,
-      "catKey": "khac",
-      "msgKey": "🚀PRE-SLOTULTRAX20Radom25KCRE30DBHF➕Thêm:2📦Tồnkhohiệntại:40💰Giá:450.000đ"
     }
   ],
   "vidiq": {
