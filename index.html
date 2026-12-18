@@ -33,6 +33,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XT0N8SEP1Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XT0N8SEP1Z');
+  </script>
+
   <style>
     :root {
       --bg: #ffffff;
@@ -83,34 +92,34 @@
 
     .serif { font-family: 'Be Vietnam Pro', system-ui, sans-serif; }
 
-    /* Top scroll progress hairline */
+    /* Top scroll progress hairline (GPU transform, zero layout thrash) */
     .scroll-progress {
       position: fixed;
       top: 0;
       left: 0;
       height: 2px;
-      width: 0%;
+      width: 100%;
       background: var(--ink);
       z-index: 300;
-      transition: width 0.08s linear;
+      transform-origin: left;
+      transform: scaleX(0);
+      will-change: transform;
     }
 
     /* ============================================================ */
-    /* 1. EDITORIAL GLASS HEADER (EVA STYLE)                        */
+    /* 1. EDITORIAL HEADER (CRISP & ZERO-LAG 60FPS)                 */
     /* ============================================================ */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 120;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, 0.97);
       border-bottom: 1px solid var(--line);
-      transition: box-shadow 0.3s var(--ease);
+      transition: box-shadow 0.25s var(--ease);
     }
     .topbar.scrolled {
-      background: rgba(255, 255, 255, 0.96);
-      box-shadow: 0 6px 24px rgba(17, 17, 17, 0.045);
+      background: #ffffff;
+      box-shadow: 0 6px 24px rgba(17, 17, 17, 0.05);
     }
     .topbar-inner {
       max-width: 1380px;
@@ -498,12 +507,9 @@
       height: 100%;
       object-fit: cover;
       display: block;
-      animation: kenBurns 14s ease-in-out infinite alternate;
+      transition: transform 0.7s var(--ease);
     }
-    @keyframes kenBurns {
-      from { transform: scale(1); }
-      to { transform: scale(1.07); }
-    }
+    .hero-stage:hover .hero-img { transform: scale(1.03); }
 
     /* Sculptural Brand Cards Showcase for Slide 2 & Slide 3 */
     .hero-showcase-grid {
@@ -515,8 +521,7 @@
       max-width: 470px;
     }
     .hs-card {
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.96);
       border: 1px solid rgba(17, 17, 17, 0.08);
       border-radius: 18px;
       padding: 20px 18px;
@@ -593,8 +598,7 @@
       height: 36px;
       border-radius: 50%;
       border: 1px solid rgba(17, 17, 17, 0.12);
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.94);
       color: var(--ink);
       cursor: pointer;
       display: flex;
@@ -840,8 +844,9 @@
       cursor: pointer;
       display: flex;
       flex-direction: column;
-      animation: cardReveal 0.48s var(--ease) both;
-      animation-delay: calc(var(--i, 0) * 28ms);
+      contain: layout style;
+      animation: cardReveal 0.32s var(--ease) both;
+      animation-delay: calc(var(--i, 0) * 18ms);
     }
 
     /* Visual Editorial Cover Frame (4:3) */
@@ -856,11 +861,11 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: border-color 0.3s ease, box-shadow 0.4s var(--ease);
+      transition: border-color 0.22s ease, box-shadow 0.25s var(--ease);
     }
     .product-card:hover .p-cover {
       border-color: rgba(17, 17, 17, 0.22);
-      box-shadow: var(--shadow-md);
+      box-shadow: var(--shadow-sm);
     }
 
     /* Architectural Soft Glow & Geometric Rings inside Cover */
@@ -870,9 +875,9 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: transform 0.6s var(--ease);
+      transition: transform 0.35s var(--ease);
     }
-    .product-card:hover .p-cover-art { transform: scale(1.08); }
+    .product-card:hover .p-cover-art { transform: scale(1.06); }
 
     .p-cover-ring {
       position: absolute;
@@ -895,10 +900,9 @@
       width: 72px;
       height: 72px;
       border-radius: 20px;
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.9);
-      box-shadow: 0 12px 28px rgba(17, 17, 17, 0.09);
+      background: #ffffff;
+      border: 1px solid rgba(17, 17, 17, 0.06);
+      box-shadow: 0 8px 20px rgba(17, 17, 17, 0.07);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -923,7 +927,7 @@
       line-height: 1;
     }
 
-    /* Corner subtle tags on cover */
+    /* Corner subtle tags on cover (ZERO backdrop-filter for 60-120fps scrolling!) */
     .p-cover-top {
       position: absolute;
       top: 11px;
@@ -940,8 +944,7 @@
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 99px;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.94);
       color: var(--ink);
       border: 1px solid rgba(17, 17, 17, 0.06);
     }
@@ -953,8 +956,7 @@
       font-weight: 600;
       padding: 4px 9px;
       border-radius: 99px;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.94);
       color: var(--ok);
     }
     .p-stk-tag.out { color: var(--danger); }
@@ -973,7 +975,7 @@
       gap: 6px;
       opacity: 0;
       transform: translateY(10px);
-      transition: opacity 0.26s var(--ease), transform 0.32s var(--ease);
+      transition: opacity 0.22s var(--ease), transform 0.25s var(--ease);
     }
     .product-card:hover .p-quick-bar {
       opacity: 1;
@@ -983,8 +985,7 @@
       height: 36px;
       border-radius: 999px;
       border: none;
-      background: rgba(17, 17, 17, 0.92);
-      backdrop-filter: blur(8px);
+      background: rgba(17, 17, 17, 0.94);
       color: #ffffff;
       font-size: 12px;
       font-weight: 600;
@@ -1568,9 +1569,8 @@
       text-transform: uppercase;
       padding: 3.5px 8.5px;
       border-radius: 6px;
-      background: rgba(17, 17, 17, 0.78);
+      background: rgba(17, 17, 17, 0.84);
       color: #ffffff;
-      backdrop-filter: blur(6px);
       pointer-events: none;
       transition: opacity 0.2s ease, transform 0.25s var(--ease);
     }
@@ -2943,6 +2943,16 @@ function closeQuickView() {
 }
 
 /* Search Autocomplete */
+function buildSearchIndex() {
+  Object.keys(D).forEach(function(k) {
+    if (k === '_history' || !D[k]) return;
+    D[k]._cleanCat = removeVietnameseTones((D[k].name || '') + ' ' + k);
+    (D[k].plans || []).forEach(function(p) {
+      p._cleanTitle = removeVietnameseTones((p.name || '').toLowerCase());
+      p._cleanDetail = removeVietnameseTones((p.detail || '').toLowerCase());
+    });
+  });
+}
 function expandSearchKeywords(rawKw) {
   var k = removeVietnameseTones((rawKw || '').trim().toLowerCase());
   var list = [k];
@@ -2950,9 +2960,9 @@ function expandSearchKeywords(rawKw) {
   return { full: list, tokens: k.split(/\s+/).filter(Boolean) };
 }
 function scorePlanMatch(p, catKey, catName, expanded) {
-  var titleClean = removeVietnameseTones((p.name || '').toLowerCase());
-  var catClean = removeVietnameseTones((catName || '') + ' ' + (catKey || ''));
-  var detailClean = removeVietnameseTones((p.detail || '').toLowerCase());
+  var titleClean = p._cleanTitle !== undefined ? p._cleanTitle : removeVietnameseTones((p.name || '').toLowerCase());
+  var catClean = (D[catKey] && D[catKey]._cleanCat) || removeVietnameseTones((catName || '') + ' ' + (catKey || ''));
+  var detailClean = p._cleanDetail !== undefined ? p._cleanDetail : removeVietnameseTones((p.detail || '').toLowerCase());
   for (var i = 0; i < expanded.full.length; i++) {
     var q = expanded.full[i];
     if (!q) continue;
@@ -3197,6 +3207,7 @@ function loadData() {
     .then(function(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function(data) {
       D = data || {};
+      buildSearchIndex();
       var keys = Object.keys(D).filter(function(k){ return k !== '_history'; });
       var totalVisible = 0;
       keys.forEach(function(k) { totalVisible += ((D[k] && D[k].plans) || []).filter(function(p) { return !p.hidden; }).length; });
@@ -3239,23 +3250,44 @@ function loadData() {
     });
 }
 
-/* Global Listeners */
+/* Global Listeners (rAF GPU scroll + debounced search) */
+var _scrollTick = false, _topbarEl = null, _scrollTopBtn = null, _scrollProgEl = null, _cachedDocH = 0;
+function _refreshDocH() { _cachedDocH = Math.max(0, document.documentElement.scrollHeight - window.innerHeight); }
+window.addEventListener('resize', _refreshDocH, { passive: true });
+if (window.ResizeObserver) { document.addEventListener('DOMContentLoaded', function() { if (document.body) new ResizeObserver(_refreshDocH).observe(document.body); }); }
 window.addEventListener('scroll', function() {
-  var y = window.scrollY || 0;
-  document.getElementById('topbar').classList.toggle('scrolled', y > 10);
-  document.getElementById('btnScrollTop').classList.toggle('visible', y > 400);
-  var docH = document.documentElement.scrollHeight - window.innerHeight;
-  document.getElementById('scrollProgress').style.width = docH > 0 ? Math.min(100, (y / docH) * 100) + '%' : '0%';
+  if (_scrollTick) return;
+  _scrollTick = true;
+  requestAnimationFrame(function() {
+    _scrollTick = false;
+    var y = window.scrollY || 0;
+    if (!_topbarEl) _topbarEl = document.getElementById('topbar');
+    if (!_scrollTopBtn) _scrollTopBtn = document.getElementById('btnScrollTop');
+    if (!_scrollProgEl) _scrollProgEl = document.getElementById('scrollProgress');
+    if (_topbarEl) _topbarEl.classList.toggle('scrolled', y > 10);
+    if (_scrollTopBtn) _scrollTopBtn.classList.toggle('visible', y > 400);
+    if (!_cachedDocH) _refreshDocH();
+    if (_scrollProgEl) {
+      var ratio = _cachedDocH > 0 ? Math.min(1, Math.max(0, y / _cachedDocH)) : 0;
+      _scrollProgEl.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+    }
+  });
 }, { passive: true });
 
+var _searchTimer = null;
 document.getElementById('searchInp').addEventListener('focus', function(e) { renderSearchSuggestions(e.target.value); });
 document.getElementById('searchInp').addEventListener('input', function(e) {
-  kw = e.target.value.trim().toLowerCase();
+  var val = e.target.value;
+  kw = val.trim().toLowerCase();
   visibleLimit = 24;
   document.getElementById('searchClearBtn').style.display = kw.length > 0 ? 'flex' : 'none';
-  renderSearchSuggestions(kw);
-  renderPopularTabs();
-  renderPlans();
+  if (_searchTimer) clearTimeout(_searchTimer);
+  _searchTimer = setTimeout(function() {
+    renderSearchSuggestions(kw);
+    renderPopularTabs();
+    renderPlans();
+    _refreshDocH();
+  }, 80);
 });
 document.getElementById('searchInp').addEventListener('keydown', function(e) {
   if (e.key === 'Escape') {
