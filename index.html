@@ -1551,7 +1551,9 @@
       .p-name { font-size: 13px; }
       .p-price { font-size: 14.5px; }
       .p-warr-note { display: none; }
-      .sort-pill { font-size: 11.5px; padding: 5px 10px; }
+      .sort-pills { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+      .sort-pills::-webkit-scrollbar { display: none; }
+      .sort-pill { flex-shrink: 0; font-size: 11.5px; padding: 5px 10px; }
       .btn-editorial-primary, .btn-editorial-ghost { height: 42px; padding: 0 18px; font-size: 13px; }
     }
 
@@ -1717,8 +1719,8 @@
       padding: 0 4px 16px;
     }
 
-    /* Mobile Floating Zalo Button */
-    .mobile-zalo-fab { display: none; }
+    /* Mobile Floating Zalo Button (ẩn vì thanh trên cùng luôn có nút Chat Zalo, tránh đè lên thẻ sản phẩm) */
+    .mobile-zalo-fab { display: none !important; }
     @media (max-width: 768px) {
       .trust-faq-wrap { padding: 8px 14px 48px; }
       .trust-grid { grid-template-columns: 1fr; gap: 10px; margin-bottom: 24px; }
@@ -1726,29 +1728,8 @@
       .faq-box { padding: 20px 16px; border-radius: 16px; }
       .faq-head h3 { font-size: 17px; }
       .faq-q { font-size: 13.5px; padding: 13px 2px; }
-      .mobile-zalo-fab {
-        display: inline-flex;
-        align-items: center;
-        gap: 7px;
-        position: fixed;
-        bottom: 18px;
-        left: 14px;
-        z-index: 96;
-        height: 42px;
-        padding: 0 16px;
-        border-radius: 999px;
-        border: none;
-        background: var(--ink);
-        color: #ffffff;
-        font-size: 13px;
-        font-weight: 700;
-        cursor: pointer;
-        box-shadow: 0 10px 26px rgba(17, 17, 17, 0.25);
-        transition: transform 0.2s var(--ease);
-      }
-      .mobile-zalo-fab:active { transform: scale(0.96); }
       .btn-scroll-top { bottom: 18px; right: 14px; }
-      .site-footer { padding-bottom: 84px; }
+      .site-footer { padding-bottom: 56px; }
     }
   </style>
 </head>
@@ -1935,7 +1916,7 @@
       <button class="sort-pill" data-sort="price_desc" onclick="setSortMode('price_desc', this)">Giá cao → thấp</button>
       <button class="sort-pill" data-sort="name_asc" onclick="setSortMode('name_asc', this)">A → Z</button>
     </div>
-    <button class="stock-filter-btn" id="stockFilterBtn" onclick="toggleInStockOnly()">
+    <button class="stock-filter-btn active" id="stockFilterBtn" onclick="toggleInStockOnly()">
       <span class="sf-dot"></span>Chỉ hiện còn hàng
     </button>
   </div>
@@ -2149,7 +2130,7 @@ function openZaloDirect(msg) {
 }
 var D = {}, curCat = 'chatgpt', kw = '';
 var sortMode = 'popular';
-var onlyInStock = false;
+var onlyInStock = true;
 var curSubFilter = 'all';
 var curGroup = 'all';
 var catFilterKw = '';
@@ -2487,7 +2468,15 @@ function getPlanDuration(p) {
   var mY = cleaned.match(/\b(\d+)\s*(?:năm|nam|years?|y)\b/i);
   if (mY) return mY[1] + ' Năm';
   var mM = cleaned.match(/\b(\d+)\s*(?:tháng|thang|th|months?)\b/i);
-  if (mM) return mM[1] + ' Tháng';
+  if (mM) {
+    var mNum = parseInt(mM[1], 10);
+    return mNum === 12 ? '1 Năm' : (mNum === 24 ? '2 Năm' : (mNum + ' Tháng'));
+  }
+  var mShortM = cleaned.match(/\b(1|2|3|4|6|9|12|18|24)\s*m\b(?!\s*(?:credit|cre|token|tỷ|ty|vnd))/i);
+  if (mShortM) {
+    var smNum = parseInt(mShortM[1], 10);
+    return smNum === 12 ? '1 Năm' : (smNum === 24 ? '2 Năm' : (smNum + ' Tháng'));
+  }
   var mD = cleaned.match(/\b(\d+)\s*(?:ngày|ngay|days?|d)\b/i);
   if (mD) {
     var dNum = parseInt(mD[1], 10);
@@ -2754,7 +2743,8 @@ function renderPlans() {
   document.getElementById('currentCatCount').textContent = items.length + ' gói';
 
   if (!items.length) {
-    container.innerHTML = '<div style="grid-column:1/-1;padding:64px 20px;text-align:center;color:var(--muted);background:var(--stone);border-radius:20px;">Không tìm thấy sản phẩm phù hợp. Thử đổi từ khóa hoặc bỏ bộ lọc.</div>';
+    var extraBtn = onlyInStock ? '<div style="margin-top:14px;"><button class="btn-editorial-ghost" style="height:36px;padding:0 16px;font-size:12.5px;" onclick="toggleInStockOnly()">Hiển thị cả gói tạm hết hàng</button></div>' : '';
+    container.innerHTML = '<div style="grid-column:1/-1;padding:64px 20px;text-align:center;color:var(--muted);background:var(--stone);border-radius:20px;">Không tìm thấy sản phẩm đang còn hàng phù hợp.' + extraBtn + '</div>';
     if (loadMoreWrap) loadMoreWrap.style.display = 'none';
     return;
   }
